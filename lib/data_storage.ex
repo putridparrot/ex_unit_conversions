@@ -15,9 +15,19 @@ defmodule PutridParrot.Units.Bits do
   def to_kilobits(value), do: value / 1000.0
 
   @doc """
+  Converts the supplied Bits value to Kibibits
+  """
+  def to_kibibits(value), do: value / 1024.0
+
+  @doc """
   Converts the supplied Bits value to Megabits
   """
   def to_megabits(value), do: value / 1.0e+6
+
+  @doc """
+  Converts the supplied Bits value to Mebibits
+  """
+  def to_mebibits(value), do: value / 1_048_576.0
 
   @doc """
   Converts the supplied Bits value to Gigabits
@@ -25,9 +35,34 @@ defmodule PutridParrot.Units.Bits do
   def to_gigabits(value), do: value / 1.0e+9
 
   @doc """
+  Converts the supplied Bits value to Gibibits
+  """
+  def to_gibibits(value), do: value / 1_073_741_824.0
+
+  @doc """
   Converts the supplied Bits value to Terabits
   """
   def to_terabits(value), do: value / 1.0e+12
+
+  @doc """
+  Converts the supplied Bits value to Tebibits
+  """
+  def to_tebibits(value), do: value / 1_099_511_627_776.0
+
+  @doc """
+  Converts the supplied Bits value to Petabits
+  """
+  def to_petabits(value), do: value / 1.0e+15
+
+  @doc """
+  Converts the supplied Bits value to Pebibits
+  """
+  def to_pebibits(value), do: value / 1_125_899_906_842_624.0
+
+  @doc """
+  Converts the supplied Bits value to Bytes
+  """
+  def to_bytes(value), do: value / 8.0
 
   @doc """
   Converts the supplied Bits value to Kilobytes
@@ -35,9 +70,19 @@ defmodule PutridParrot.Units.Bits do
   def to_kilobytes(value), do: value / 8000.0
 
   @doc """
+  Converts the supplied Bits value to Kibibytes
+  """
+  def to_kibibytes(value), do: value / 8192.0
+
+  @doc """
   Converts the supplied Bits value to Megabytes
   """
   def to_megabytes(value), do: value / 8.0e+6
+
+  @doc """
+  Converts the supplied Bits value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 8_388_608.0
 
   @doc """
   Converts the supplied Bits value to Gigabytes
@@ -45,19 +90,362 @@ defmodule PutridParrot.Units.Bits do
   def to_gigabytes(value), do: value / 8.0e+9
 
   @doc """
+  Converts the supplied Bits value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 8_589_934_592.0
+
+  @doc """
   Converts the supplied Bits value to Terabytes
   """
   def to_terabytes(value), do: value / 8.0e+12
 
   @doc """
-  Converts the supplied Bits value to Kibibits
+  Converts the supplied Bits value to Tebibytes
   """
-  def to_kibibits(value), do: value / 1024.0
+  def to_tebibytes(value), do: value / 8_796_093_022_208.0
 
   @doc """
-  Converts the supplied Bits value to Mebibits
+  Converts the supplied Bits value to Petabytes
   """
-  def to_mebibits(value), do: value / 1_048_576.0
+  def to_petabytes(value), do: value / 8.0e+15
+
+  @doc """
+  Converts the supplied Bits value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 9_007_199_254_740_992.0
+end
+
+defmodule PutridParrot.Units.Bytes do
+  @moduledoc """
+  Bytes conversion functions
+  """
+
+  @doc """
+  Converts the supplied Bytes value to Bits
+  """
+  def to_bits(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied Bytes value to Kilobits
+  """
+  def to_kilobits(value), do: value / 125.0
+
+  @doc """
+  Converts the supplied Bytes value to Kibibits
+  """
+  def to_kibibits(value), do: value / 128.0
+
+  @doc """
+  Converts the supplied Bytes value to Megabits
+  """
+  def to_megabits(value), do: value / 125_000.0
+
+  @doc """
+  Converts the supplied Bytes value to Mebibits
+  """
+  def to_mebibits(value), do: value / 131_072.0
+
+  @doc """
+  Converts the supplied Bytes value to Gigabits
+  """
+  def to_gigabits(value), do: value / 1.25e+8
+
+  @doc """
+  Converts the supplied Bytes value to Gibibits
+  """
+  def to_gibibits(value), do: value / 134_217_728.0
+
+  @doc """
+  Converts the supplied Bytes value to Terabits
+  """
+  def to_terabits(value), do: value / 1.25e+11
+
+  @doc """
+  Converts the supplied Bytes value to Tebibits
+  """
+  def to_tebibits(value), do: value / 137_438_953_472.0
+
+  @doc """
+  Converts the supplied Bytes value to Petabits
+  """
+  def to_petabits(value), do: value / 1.25e+14
+
+  @doc """
+  Converts the supplied Bytes value to Pebibits
+  """
+  def to_pebibits(value), do: value / 140_737_488_355_328.0
+
+  @doc """
+  Converts the supplied Bytes value to Kilobytes
+  """
+  def to_kilobytes(value), do: value / 1000.0
+
+  @doc """
+  Converts the supplied Bytes value to Kibibytes
+  """
+  def to_kibibytes(value), do: value / 1024.0
+
+  @doc """
+  Converts the supplied Bytes value to Megabytes
+  """
+  def to_megabytes(value), do: value / 1.0e+6
+
+  @doc """
+  Converts the supplied Bytes value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 1_048_576.0
+
+  @doc """
+  Converts the supplied Bytes value to Gigabytes
+  """
+  def to_gigabytes(value), do: value / 1.0e+9
+
+  @doc """
+  Converts the supplied Bytes value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Bytes value to Terabytes
+  """
+  def to_terabytes(value), do: value / 1.0e+12
+
+  @doc """
+  Converts the supplied Bytes value to Tebibytes
+  """
+  def to_tebibytes(value), do: value / 1_099_511_627_776.0
+
+  @doc """
+  Converts the supplied Bytes value to Petabytes
+  """
+  def to_petabytes(value), do: value / 1.0e+15
+
+  @doc """
+  Converts the supplied Bytes value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 1_125_899_906_842_624.0
+end
+
+defmodule PutridParrot.Units.Gibibits do
+  @moduledoc """
+  Gibibits conversion functions
+  """
+
+  @doc """
+  Converts the supplied Gibibits value to Bits
+  """
+  def to_bits(value), do: value * 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Gibibits value to Kilobits
+  """
+  def to_kilobits(value), do: value * 1_073_741.824
+
+  @doc """
+  Converts the supplied Gibibits value to Kibibits
+  """
+  def to_kibibits(value), do: value * 1_048_576.0
+
+  @doc """
+  Converts the supplied Gibibits value to Megabits
+  """
+  def to_megabits(value), do: value * 1073.741824
+
+  @doc """
+  Converts the supplied Gibibits value to Mebibits
+  """
+  def to_mebibits(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Gibibits value to Gigabits
+  """
+  def to_gigabits(value), do: value * 1.073741824
+
+  @doc """
+  Converts the supplied Gibibits value to Terabits
+  """
+  def to_terabits(value), do: value * 0.001073741824
+
+  @doc """
+  Converts the supplied Gibibits value to Tebibits
+  """
+  def to_tebibits(value), do: value / 1024.0
+
+  @doc """
+  Converts the supplied Gibibits value to Petabits
+  """
+  def to_petabits(value), do: value * 0.000001073741824
+
+  @doc """
+  Converts the supplied Gibibits value to Pebibits
+  """
+  def to_pebibits(value), do: value / 1_048_576.0
+
+  @doc """
+  Converts the supplied Gibibits value to Bytes
+  """
+  def to_bytes(value), do: value * 134_217_728.0
+
+  @doc """
+  Converts the supplied Gibibits value to Kilobytes
+  """
+  def to_kilobytes(value), do: value * 134_217.728
+
+  @doc """
+  Converts the supplied Gibibits value to Kibibytes
+  """
+  def to_kibibytes(value), do: value * 131_072.0
+
+  @doc """
+  Converts the supplied Gibibits value to Megabytes
+  """
+  def to_megabytes(value), do: value * 134.217728
+
+  @doc """
+  Converts the supplied Gibibits value to Mebibytes
+  """
+  def to_mebibytes(value), do: value * 128.0
+
+  @doc """
+  Converts the supplied Gibibits value to Gigabytes
+  """
+  def to_gigabytes(value), do: value * 0.134217728
+
+  @doc """
+  Converts the supplied Gibibits value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 8.0
+
+  @doc """
+  Converts the supplied Gibibits value to Terabytes
+  """
+  def to_terabytes(value), do: value * 0.000134217728
+
+  @doc """
+  Converts the supplied Gibibits value to Tebibytes
+  """
+  def to_tebibytes(value), do: value / 8192.0
+
+  @doc """
+  Converts the supplied Gibibits value to Petabytes
+  """
+  def to_petabytes(value), do: value * 1.34217728e-7
+
+  @doc """
+  Converts the supplied Gibibits value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 8_388_608.0
+end
+
+defmodule PutridParrot.Units.Gibibytes do
+  @moduledoc """
+  Gibibytes conversion functions
+  """
+
+  @doc """
+  Converts the supplied Gibibytes value to Bits
+  """
+  def to_bits(value), do: value * 8_589_934_592.0
+
+  @doc """
+  Converts the supplied Gibibytes value to Kilobits
+  """
+  def to_kilobits(value), do: value * 8_589_934.592
+
+  @doc """
+  Converts the supplied Gibibytes value to Kibibits
+  """
+  def to_kibibits(value), do: value * 8_388_608.0
+
+  @doc """
+  Converts the supplied Gibibytes value to Megabits
+  """
+  def to_megabits(value), do: value * 8589.934592
+
+  @doc """
+  Converts the supplied Gibibytes value to Mebibits
+  """
+  def to_mebibits(value), do: value * 8192.0
+
+  @doc """
+  Converts the supplied Gibibytes value to Gigabits
+  """
+  def to_gigabits(value), do: value * 8.589934592
+
+  @doc """
+  Converts the supplied Gibibytes value to Gibibits
+  """
+  def to_gibibits(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied Gibibytes value to Terabits
+  """
+  def to_terabits(value), do: value * 0.008589934592
+
+  @doc """
+  Converts the supplied Gibibytes value to Tebibits
+  """
+  def to_tebibits(value), do: value / 128.0
+
+  @doc """
+  Converts the supplied Gibibytes value to Petabits
+  """
+  def to_petabits(value), do: value * 0.000008589934592
+
+  @doc """
+  Converts the supplied Gibibytes value to Pebibits
+  """
+  def to_pebibits(value), do: value / 131_072.0
+
+  @doc """
+  Converts the supplied Gibibytes value to Bytes
+  """
+  def to_bytes(value), do: value * 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Gibibytes value to Kilobytes
+  """
+  def to_kilobytes(value), do: value * 1_073_741.824
+
+  @doc """
+  Converts the supplied Gibibytes value to Kibibytes
+  """
+  def to_kibibytes(value), do: value * 1_048_576.0
+
+  @doc """
+  Converts the supplied Gibibytes value to Megabytes
+  """
+  def to_megabytes(value), do: value * 1073.741824
+
+  @doc """
+  Converts the supplied Gibibytes value to Mebibytes
+  """
+  def to_mebibytes(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Gibibytes value to Gigabytes
+  """
+  def to_gigabytes(value), do: value * 1.073741824
+
+  @doc """
+  Converts the supplied Gibibytes value to Terabytes
+  """
+  def to_terabytes(value), do: value * 0.001073741824
+
+  @doc """
+  Converts the supplied Gibibytes value to Tebibytes
+  """
+  def to_tebibytes(value), do: value / 1024.0
+
+  @doc """
+  Converts the supplied Gibibytes value to Petabytes
+  """
+  def to_petabytes(value), do: value * 0.000001073741824
+
+  @doc """
+  Converts the supplied Gibibytes value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 1_048_576.0
 end
 
 defmodule PutridParrot.Units.Gigabits do
@@ -76,9 +464,24 @@ defmodule PutridParrot.Units.Gigabits do
   def to_kilobits(value), do: value * 1.0e+6
 
   @doc """
+  Converts the supplied Gigabits value to Kibibits
+  """
+  def to_kibibits(value), do: value * 976_562.5
+
+  @doc """
   Converts the supplied Gigabits value to Megabits
   """
   def to_megabits(value), do: value * 1000.0
+
+  @doc """
+  Converts the supplied Gigabits value to Mebibits
+  """
+  def to_mebibits(value), do: value * 953.67431640625
+
+  @doc """
+  Converts the supplied Gigabits value to Gibibits
+  """
+  def to_gibibits(value), do: value / 1.073741824
 
   @doc """
   Converts the supplied Gigabits value to Terabits
@@ -86,9 +489,34 @@ defmodule PutridParrot.Units.Gigabits do
   def to_terabits(value), do: value / 1000.0
 
   @doc """
+  Converts the supplied Gigabits value to Tebibits
+  """
+  def to_tebibits(value), do: value / 1099.511627776
+
+  @doc """
+  Converts the supplied Gigabits value to Petabits
+  """
+  def to_petabits(value), do: value / 1.0e+6
+
+  @doc """
+  Converts the supplied Gigabits value to Pebibits
+  """
+  def to_pebibits(value), do: value / 1_125_899.906842624
+
+  @doc """
+  Converts the supplied Gigabits value to Bytes
+  """
+  def to_bytes(value), do: value * 1.25e+8
+
+  @doc """
   Converts the supplied Gigabits value to Kilobytes
   """
   def to_kilobytes(value), do: value * 125_000.0
+
+  @doc """
+  Converts the supplied Gigabits value to Kibibytes
+  """
+  def to_kibibytes(value), do: value / 0.000008192
 
   @doc """
   Converts the supplied Gigabits value to Megabytes
@@ -96,9 +524,19 @@ defmodule PutridParrot.Units.Gigabits do
   def to_megabytes(value), do: value * 125.0
 
   @doc """
+  Converts the supplied Gigabits value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 0.008388608
+
+  @doc """
   Converts the supplied Gigabits value to Gigabytes
   """
   def to_gigabytes(value), do: value / 8.0
+
+  @doc """
+  Converts the supplied Gigabits value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 8.589934592
 
   @doc """
   Converts the supplied Gigabits value to Terabytes
@@ -106,14 +544,19 @@ defmodule PutridParrot.Units.Gigabits do
   def to_terabytes(value), do: value / 8000.0
 
   @doc """
-  Converts the supplied Gigabits value to Kibibits
+  Converts the supplied Gigabits value to Tebibytes
   """
-  def to_kibibits(value), do: value * 976_562.5
+  def to_tebibytes(value), do: value / 8796.093022208
 
   @doc """
-  Converts the supplied Gigabits value to Mebibits
+  Converts the supplied Gigabits value to Petabytes
   """
-  def to_mebibits(value), do: value * 953.67431640625
+  def to_petabytes(value), do: value / 8.0e+6
+
+  @doc """
+  Converts the supplied Gigabits value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 9_007_199.254740992
 end
 
 defmodule PutridParrot.Units.Gigabytes do
@@ -132,9 +575,19 @@ defmodule PutridParrot.Units.Gigabytes do
   def to_kilobits(value), do: value * 8.0e+6
 
   @doc """
+  Converts the supplied Gigabytes value to Kibibits
+  """
+  def to_kibibits(value), do: value * 7_812_500.0
+
+  @doc """
   Converts the supplied Gigabytes value to Megabits
   """
   def to_megabits(value), do: value * 8000.0
+
+  @doc """
+  Converts the supplied Gigabytes value to Mebibits
+  """
+  def to_mebibits(value), do: value / 0.000131072
 
   @doc """
   Converts the supplied Gigabytes value to Gigabits
@@ -142,9 +595,34 @@ defmodule PutridParrot.Units.Gigabytes do
   def to_gigabits(value), do: value * 8.0
 
   @doc """
+  Converts the supplied Gigabytes value to Gibibits
+  """
+  def to_gibibits(value), do: value / 0.134217728
+
+  @doc """
   Converts the supplied Gigabytes value to Terabits
   """
   def to_terabits(value), do: value / 125.0
+
+  @doc """
+  Converts the supplied Gigabytes value to Tebibits
+  """
+  def to_tebibits(value), do: value / 137.438953472
+
+  @doc """
+  Converts the supplied Gigabytes value to Petabits
+  """
+  def to_petabits(value), do: value / 125_000.0
+
+  @doc """
+  Converts the supplied Gigabytes value to Pebibits
+  """
+  def to_pebibits(value), do: value / 140_737.488355328
+
+  @doc """
+  Converts the supplied Gigabytes value to Bytes
+  """
+  def to_bytes(value), do: value * 1.0e+9
 
   @doc """
   Converts the supplied Gigabytes value to Kilobytes
@@ -152,9 +630,24 @@ defmodule PutridParrot.Units.Gigabytes do
   def to_kilobytes(value), do: value * 1.0e+6
 
   @doc """
+  Converts the supplied Gigabytes value to Kibibytes
+  """
+  def to_kibibytes(value), do: value / 0.000001024
+
+  @doc """
   Converts the supplied Gigabytes value to Megabytes
   """
   def to_megabytes(value), do: value * 1000.0
+
+  @doc """
+  Converts the supplied Gigabytes value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 0.001048576
+
+  @doc """
+  Converts the supplied Gigabytes value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 1.073741824
 
   @doc """
   Converts the supplied Gigabytes value to Terabytes
@@ -162,14 +655,19 @@ defmodule PutridParrot.Units.Gigabytes do
   def to_terabytes(value), do: value / 1000.0
 
   @doc """
-  Converts the supplied Gigabytes value to Kibibits
+  Converts the supplied Gigabytes value to Tebibytes
   """
-  def to_kibibits(value), do: value * 7_812_500.0
+  def to_tebibytes(value), do: value / 1099.511627776
 
   @doc """
-  Converts the supplied Gigabytes value to Mebibits
+  Converts the supplied Gigabytes value to Petabytes
   """
-  def to_mebibits(value), do: value * 7629.39
+  def to_petabytes(value), do: value / 1.0e+6
+
+  @doc """
+  Converts the supplied Gigabytes value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 1_125_899.906842624
 end
 
 defmodule PutridParrot.Units.Kibibits do
@@ -190,7 +688,12 @@ defmodule PutridParrot.Units.Kibibits do
   @doc """
   Converts the supplied Kibibits value to Megabits
   """
-  def to_megabits(value), do: value / 976.563
+  def to_megabits(value), do: value * 0.001024
+
+  @doc """
+  Converts the supplied Kibibits value to Mebibits
+  """
+  def to_mebibits(value), do: value / 1024.0
 
   @doc """
   Converts the supplied Kibibits value to Gigabits
@@ -198,9 +701,34 @@ defmodule PutridParrot.Units.Kibibits do
   def to_gigabits(value), do: value / 976_562.5
 
   @doc """
+  Converts the supplied Kibibits value to Gibibits
+  """
+  def to_gibibits(value), do: value / 1_048_576.0
+
+  @doc """
   Converts the supplied Kibibits value to Terabits
   """
   def to_terabits(value), do: value / 976_562_500.0
+
+  @doc """
+  Converts the supplied Kibibits value to Tebibits
+  """
+  def to_tebibits(value), do: value / 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Kibibits value to Petabits
+  """
+  def to_petabits(value), do: value / 976_562_500_000.0
+
+  @doc """
+  Converts the supplied Kibibits value to Pebibits
+  """
+  def to_pebibits(value), do: value / 1_099_511_627_776.0
+
+  @doc """
+  Converts the supplied Kibibits value to Bytes
+  """
+  def to_bytes(value), do: value * 128.0
 
   @doc """
   Converts the supplied Kibibits value to Kilobytes
@@ -208,9 +736,19 @@ defmodule PutridParrot.Units.Kibibits do
   def to_kilobytes(value), do: value / 7.8125
 
   @doc """
+  Converts the supplied Kibibits value to Kibibytes
+  """
+  def to_kibibytes(value), do: value / 8.0
+
+  @doc """
   Converts the supplied Kibibits value to Megabytes
   """
   def to_megabytes(value), do: value / 7812.5
+
+  @doc """
+  Converts the supplied Kibibits value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 8192.0
 
   @doc """
   Converts the supplied Kibibits value to Gigabytes
@@ -218,14 +756,140 @@ defmodule PutridParrot.Units.Kibibits do
   def to_gigabytes(value), do: value / 7_812_500.0
 
   @doc """
+  Converts the supplied Kibibits value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 8_388_608.0
+
+  @doc """
   Converts the supplied Kibibits value to Terabytes
   """
   def to_terabytes(value), do: value / 7_812_500_000.0
 
   @doc """
-  Converts the supplied Kibibits value to Mebibits
+  Converts the supplied Kibibits value to Tebibytes
   """
-  def to_mebibits(value), do: value / 1024.0
+  def to_tebibytes(value), do: value / 8_589_934_592.0
+
+  @doc """
+  Converts the supplied Kibibits value to Petabytes
+  """
+  def to_petabytes(value), do: value / 7_812_500_000_000.0
+
+  @doc """
+  Converts the supplied Kibibits value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 8_796_093_022_208.0
+end
+
+defmodule PutridParrot.Units.Kibibytes do
+  @moduledoc """
+  Kibibytes conversion functions
+  """
+
+  @doc """
+  Converts the supplied Kibibytes value to Bits
+  """
+  def to_bits(value), do: value * 8192.0
+
+  @doc """
+  Converts the supplied Kibibytes value to Kilobits
+  """
+  def to_kilobits(value), do: value * 8.192
+
+  @doc """
+  Converts the supplied Kibibytes value to Kibibits
+  """
+  def to_kibibits(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied Kibibytes value to Megabits
+  """
+  def to_megabits(value), do: value * 0.008192
+
+  @doc """
+  Converts the supplied Kibibytes value to Mebibits
+  """
+  def to_mebibits(value), do: value / 128.0
+
+  @doc """
+  Converts the supplied Kibibytes value to Gigabits
+  """
+  def to_gigabits(value), do: value * 0.000008192
+
+  @doc """
+  Converts the supplied Kibibytes value to Gibibits
+  """
+  def to_gibibits(value), do: value / 131_072.0
+
+  @doc """
+  Converts the supplied Kibibytes value to Terabits
+  """
+  def to_terabits(value), do: value * 8.192e-9
+
+  @doc """
+  Converts the supplied Kibibytes value to Tebibits
+  """
+  def to_tebibits(value), do: value / 134_217_728.0
+
+  @doc """
+  Converts the supplied Kibibytes value to Petabits
+  """
+  def to_petabits(value), do: value / 122_070_312_500.0
+
+  @doc """
+  Converts the supplied Kibibytes value to Pebibits
+  """
+  def to_pebibits(value), do: value / 137_438_953_472.0
+
+  @doc """
+  Converts the supplied Kibibytes value to Bytes
+  """
+  def to_bytes(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Kibibytes value to Kilobytes
+  """
+  def to_kilobytes(value), do: value * 1.024
+
+  @doc """
+  Converts the supplied Kibibytes value to Megabytes
+  """
+  def to_megabytes(value), do: value * 0.001024
+
+  @doc """
+  Converts the supplied Kibibytes value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 1024.0
+
+  @doc """
+  Converts the supplied Kibibytes value to Gigabytes
+  """
+  def to_gigabytes(value), do: value * 0.000001024
+
+  @doc """
+  Converts the supplied Kibibytes value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 1_048_576.0
+
+  @doc """
+  Converts the supplied Kibibytes value to Terabytes
+  """
+  def to_terabytes(value), do: value / 976_562_500.0
+
+  @doc """
+  Converts the supplied Kibibytes value to Tebibytes
+  """
+  def to_tebibytes(value), do: value / 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Kibibytes value to Petabytes
+  """
+  def to_petabytes(value), do: value / 976_562_500_000.0
+
+  @doc """
+  Converts the supplied Kibibytes value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 1_099_511_627_776.0
 end
 
 defmodule PutridParrot.Units.Kilobits do
@@ -239,9 +903,19 @@ defmodule PutridParrot.Units.Kilobits do
   def to_bits(value), do: value * 1000.0
 
   @doc """
+  Converts the supplied Kilobits value to Kibibits
+  """
+  def to_kibibits(value), do: value / 1.024
+
+  @doc """
   Converts the supplied Kilobits value to Megabits
   """
   def to_megabits(value), do: value / 1000.0
+
+  @doc """
+  Converts the supplied Kilobits value to Mebibits
+  """
+  def to_mebibits(value), do: value / 1048.576
 
   @doc """
   Converts the supplied Kilobits value to Gigabits
@@ -249,9 +923,34 @@ defmodule PutridParrot.Units.Kilobits do
   def to_gigabits(value), do: value / 1.0e+6
 
   @doc """
+  Converts the supplied Kilobits value to Gibibits
+  """
+  def to_gibibits(value), do: value / 1_073_741.824
+
+  @doc """
   Converts the supplied Kilobits value to Terabits
   """
   def to_terabits(value), do: value / 1.0e+9
+
+  @doc """
+  Converts the supplied Kilobits value to Tebibits
+  """
+  def to_tebibits(value), do: value / 1_099_511_627.776
+
+  @doc """
+  Converts the supplied Kilobits value to Petabits
+  """
+  def to_petabits(value), do: value / 1.0e+12
+
+  @doc """
+  Converts the supplied Kilobits value to Pebibits
+  """
+  def to_pebibits(value), do: value / 1_125_899_906_842.624
+
+  @doc """
+  Converts the supplied Kilobits value to Bytes
+  """
+  def to_bytes(value), do: value * 125.0
 
   @doc """
   Converts the supplied Kilobits value to Kilobytes
@@ -259,9 +958,19 @@ defmodule PutridParrot.Units.Kilobits do
   def to_kilobytes(value), do: value / 8.0
 
   @doc """
+  Converts the supplied Kilobits value to Kibibytes
+  """
+  def to_kibibytes(value), do: value / 8.192
+
+  @doc """
   Converts the supplied Kilobits value to Megabytes
   """
   def to_megabytes(value), do: value / 8000.0
+
+  @doc """
+  Converts the supplied Kilobits value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 8388.608
 
   @doc """
   Converts the supplied Kilobits value to Gigabytes
@@ -269,19 +978,29 @@ defmodule PutridParrot.Units.Kilobits do
   def to_gigabytes(value), do: value / 8.0e+6
 
   @doc """
+  Converts the supplied Kilobits value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 8_589_934.592
+
+  @doc """
   Converts the supplied Kilobits value to Terabytes
   """
   def to_terabytes(value), do: value / 8.0e+9
 
   @doc """
-  Converts the supplied Kilobits value to Kibibits
+  Converts the supplied Kilobits value to Tebibytes
   """
-  def to_kibibits(value), do: value / 1.024
+  def to_tebibytes(value), do: value / 8_796_093_022.208
 
   @doc """
-  Converts the supplied Kilobits value to Mebibits
+  Converts the supplied Kilobits value to Petabytes
   """
-  def to_mebibits(value), do: value / 1048.58
+  def to_petabytes(value), do: value / 8.0e+12
+
+  @doc """
+  Converts the supplied Kilobits value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 9_007_199_254_740.992
 end
 
 defmodule PutridParrot.Units.Kilobytes do
@@ -300,9 +1019,19 @@ defmodule PutridParrot.Units.Kilobytes do
   def to_kilobits(value), do: value * 8.0
 
   @doc """
+  Converts the supplied Kilobytes value to Kibibits
+  """
+  def to_kibibits(value), do: value * 7.8125
+
+  @doc """
   Converts the supplied Kilobytes value to Megabits
   """
   def to_megabits(value), do: value / 125.0
+
+  @doc """
+  Converts the supplied Kilobytes value to Mebibits
+  """
+  def to_mebibits(value), do: value / 131.072
 
   @doc """
   Converts the supplied Kilobytes value to Gigabits
@@ -310,9 +1039,39 @@ defmodule PutridParrot.Units.Kilobytes do
   def to_gigabits(value), do: value / 125_000.0
 
   @doc """
+  Converts the supplied Kilobytes value to Gibibits
+  """
+  def to_gibibits(value), do: value / 134_217.728
+
+  @doc """
   Converts the supplied Kilobytes value to Terabits
   """
   def to_terabits(value), do: value / 1.25e+8
+
+  @doc """
+  Converts the supplied Kilobytes value to Tebibits
+  """
+  def to_tebibits(value), do: value / 137_438_953.472
+
+  @doc """
+  Converts the supplied Kilobytes value to Petabits
+  """
+  def to_petabits(value), do: value / 1.25e+11
+
+  @doc """
+  Converts the supplied Kilobytes value to Pebibits
+  """
+  def to_pebibits(value), do: value / 140_737_488_355.328
+
+  @doc """
+  Converts the supplied Kilobytes value to Bytes
+  """
+  def to_bytes(value), do: value * 1000.0
+
+  @doc """
+  Converts the supplied Kilobytes value to Kibibytes
+  """
+  def to_kibibytes(value), do: value / 1.024
 
   @doc """
   Converts the supplied Kilobytes value to Megabytes
@@ -320,9 +1079,19 @@ defmodule PutridParrot.Units.Kilobytes do
   def to_megabytes(value), do: value / 1000.0
 
   @doc """
+  Converts the supplied Kilobytes value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 1048.576
+
+  @doc """
   Converts the supplied Kilobytes value to Gigabytes
   """
   def to_gigabytes(value), do: value / 1.0e+6
+
+  @doc """
+  Converts the supplied Kilobytes value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 1_073_741.824
 
   @doc """
   Converts the supplied Kilobytes value to Terabytes
@@ -330,14 +1099,19 @@ defmodule PutridParrot.Units.Kilobytes do
   def to_terabytes(value), do: value / 1.0e+9
 
   @doc """
-  Converts the supplied Kilobytes value to Kibibits
+  Converts the supplied Kilobytes value to Tebibytes
   """
-  def to_kibibits(value), do: value * 7.8125
+  def to_tebibytes(value), do: value / 1_099_511_627.776
 
   @doc """
-  Converts the supplied Kilobytes value to Mebibits
+  Converts the supplied Kilobytes value to Petabytes
   """
-  def to_mebibits(value), do: value * 0.00762939
+  def to_petabytes(value), do: value / 1.0e+12
+
+  @doc """
+  Converts the supplied Kilobytes value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 1_125_899_906_842.624
 end
 
 defmodule PutridParrot.Units.Mebibits do
@@ -353,12 +1127,17 @@ defmodule PutridParrot.Units.Mebibits do
   @doc """
   Converts the supplied Mebibits value to Kilobits
   """
-  def to_kilobits(value), do: value * 1048.58
+  def to_kilobits(value), do: value * 1048.576
+
+  @doc """
+  Converts the supplied Mebibits value to Kibibits
+  """
+  def to_kibibits(value), do: value * 1024.0
 
   @doc """
   Converts the supplied Mebibits value to Megabits
   """
-  def to_megabits(value), do: value * 1.04858
+  def to_megabits(value), do: value * 1.048576
 
   @doc """
   Converts the supplied Mebibits value to Gigabits
@@ -366,24 +1145,64 @@ defmodule PutridParrot.Units.Mebibits do
   def to_gigabits(value), do: value / 953.67431640625
 
   @doc """
+  Converts the supplied Mebibits value to Gibibits
+  """
+  def to_gibibits(value), do: value / 1024.0
+
+  @doc """
   Converts the supplied Mebibits value to Terabits
   """
-  def to_terabits(value), do: value / 953_674.0
+  def to_terabits(value), do: value * 0.000001048576
+
+  @doc """
+  Converts the supplied Mebibits value to Tebibits
+  """
+  def to_tebibits(value), do: value / 1_048_576.0
+
+  @doc """
+  Converts the supplied Mebibits value to Petabits
+  """
+  def to_petabits(value), do: value * 1.048576e-9
+
+  @doc """
+  Converts the supplied Mebibits value to Pebibits
+  """
+  def to_pebibits(value), do: value / 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Mebibits value to Bytes
+  """
+  def to_bytes(value), do: value * 131_072.0
 
   @doc """
   Converts the supplied Mebibits value to Kilobytes
   """
-  def to_kilobytes(value), do: value / 0.00762939
+  def to_kilobytes(value), do: value * 131.072
+
+  @doc """
+  Converts the supplied Mebibits value to Kibibytes
+  """
+  def to_kibibytes(value), do: value * 128.0
 
   @doc """
   Converts the supplied Mebibits value to Megabytes
   """
-  def to_megabytes(value), do: value / 7.62939
+  def to_megabytes(value), do: value * 0.131072
+
+  @doc """
+  Converts the supplied Mebibits value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 8.0
 
   @doc """
   Converts the supplied Mebibits value to Gigabytes
   """
-  def to_gigabytes(value), do: value / 7629.39
+  def to_gigabytes(value), do: value * 0.000131072
+
+  @doc """
+  Converts the supplied Mebibits value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 8192.0
 
   @doc """
   Converts the supplied Mebibits value to Terabytes
@@ -391,9 +1210,130 @@ defmodule PutridParrot.Units.Mebibits do
   def to_terabytes(value), do: value * 0.000000131072
 
   @doc """
-  Converts the supplied Mebibits value to Kibibits
+  Converts the supplied Mebibits value to Tebibytes
   """
-  def to_kibibits(value), do: value * 1024.0
+  def to_tebibytes(value), do: value / 8_388_608.0
+
+  @doc """
+  Converts the supplied Mebibits value to Petabytes
+  """
+  def to_petabytes(value), do: value * 1.31072e-10
+
+  @doc """
+  Converts the supplied Mebibits value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 8_589_934_592.0
+end
+
+defmodule PutridParrot.Units.Mebibytes do
+  @moduledoc """
+  Mebibytes conversion functions
+  """
+
+  @doc """
+  Converts the supplied Mebibytes value to Bits
+  """
+  def to_bits(value), do: value * 8_388_608.0
+
+  @doc """
+  Converts the supplied Mebibytes value to Kilobits
+  """
+  def to_kilobits(value), do: value * 8388.608
+
+  @doc """
+  Converts the supplied Mebibytes value to Kibibits
+  """
+  def to_kibibits(value), do: value * 8192.0
+
+  @doc """
+  Converts the supplied Mebibytes value to Megabits
+  """
+  def to_megabits(value), do: value * 8.388608
+
+  @doc """
+  Converts the supplied Mebibytes value to Mebibits
+  """
+  def to_mebibits(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied Mebibytes value to Gigabits
+  """
+  def to_gigabits(value), do: value * 0.008388608
+
+  @doc """
+  Converts the supplied Mebibytes value to Gibibits
+  """
+  def to_gibibits(value), do: value / 128.0
+
+  @doc """
+  Converts the supplied Mebibytes value to Terabits
+  """
+  def to_terabits(value), do: value * 0.000008388608
+
+  @doc """
+  Converts the supplied Mebibytes value to Tebibits
+  """
+  def to_tebibits(value), do: value / 131_072.0
+
+  @doc """
+  Converts the supplied Mebibytes value to Petabits
+  """
+  def to_petabits(value), do: value * 8.388608e-9
+
+  @doc """
+  Converts the supplied Mebibytes value to Pebibits
+  """
+  def to_pebibits(value), do: value / 134_217_728.0
+
+  @doc """
+  Converts the supplied Mebibytes value to Bytes
+  """
+  def to_bytes(value), do: value * 1_048_576.0
+
+  @doc """
+  Converts the supplied Mebibytes value to Kilobytes
+  """
+  def to_kilobytes(value), do: value * 1048.576
+
+  @doc """
+  Converts the supplied Mebibytes value to Kibibytes
+  """
+  def to_kibibytes(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Mebibytes value to Megabytes
+  """
+  def to_megabytes(value), do: value * 1.048576
+
+  @doc """
+  Converts the supplied Mebibytes value to Gigabytes
+  """
+  def to_gigabytes(value), do: value * 0.001048576
+
+  @doc """
+  Converts the supplied Mebibytes value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 1024.0
+
+  @doc """
+  Converts the supplied Mebibytes value to Terabytes
+  """
+  def to_terabytes(value), do: value * 0.000001048576
+
+  @doc """
+  Converts the supplied Mebibytes value to Tebibytes
+  """
+  def to_tebibytes(value), do: value / 1_048_576.0
+
+  @doc """
+  Converts the supplied Mebibytes value to Petabytes
+  """
+  def to_petabytes(value), do: value * 1.048576e-9
+
+  @doc """
+  Converts the supplied Mebibytes value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 1_073_741_824.0
 end
 
 defmodule PutridParrot.Units.Megabits do
@@ -412,9 +1352,24 @@ defmodule PutridParrot.Units.Megabits do
   def to_kilobits(value), do: value * 1000.0
 
   @doc """
+  Converts the supplied Megabits value to Kibibits
+  """
+  def to_kibibits(value), do: value / 0.001024
+
+  @doc """
+  Converts the supplied Megabits value to Mebibits
+  """
+  def to_mebibits(value), do: value / 1.048576
+
+  @doc """
   Converts the supplied Megabits value to Gigabits
   """
   def to_gigabits(value), do: value / 1000.0
+
+  @doc """
+  Converts the supplied Megabits value to Gibibits
+  """
+  def to_gibibits(value), do: value / 1073.741824
 
   @doc """
   Converts the supplied Megabits value to Terabits
@@ -422,9 +1377,34 @@ defmodule PutridParrot.Units.Megabits do
   def to_terabits(value), do: value / 1.0e+6
 
   @doc """
+  Converts the supplied Megabits value to Tebibits
+  """
+  def to_tebibits(value), do: value / 1_099_511.627776
+
+  @doc """
+  Converts the supplied Megabits value to Petabits
+  """
+  def to_petabits(value), do: value / 1.0e+9
+
+  @doc """
+  Converts the supplied Megabits value to Pebibits
+  """
+  def to_pebibits(value), do: value / 1_125_899_906.842624
+
+  @doc """
+  Converts the supplied Megabits value to Bytes
+  """
+  def to_bytes(value), do: value * 125_000.0
+
+  @doc """
   Converts the supplied Megabits value to Kilobytes
   """
   def to_kilobytes(value), do: value * 125.0
+
+  @doc """
+  Converts the supplied Megabits value to Kibibytes
+  """
+  def to_kibibytes(value), do: value / 0.008192
 
   @doc """
   Converts the supplied Megabits value to Megabytes
@@ -432,9 +1412,19 @@ defmodule PutridParrot.Units.Megabits do
   def to_megabytes(value), do: value / 8.0
 
   @doc """
+  Converts the supplied Megabits value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 8.388608
+
+  @doc """
   Converts the supplied Megabits value to Gigabytes
   """
   def to_gigabytes(value), do: value / 8000.0
+
+  @doc """
+  Converts the supplied Megabits value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 8589.934592
 
   @doc """
   Converts the supplied Megabits value to Terabytes
@@ -442,14 +1432,19 @@ defmodule PutridParrot.Units.Megabits do
   def to_terabytes(value), do: value / 8.0e+6
 
   @doc """
-  Converts the supplied Megabits value to Kibibits
+  Converts the supplied Megabits value to Tebibytes
   """
-  def to_kibibits(value), do: value * 976.563
+  def to_tebibytes(value), do: value / 8_796_093.022208
 
   @doc """
-  Converts the supplied Megabits value to Mebibits
+  Converts the supplied Megabits value to Petabytes
   """
-  def to_mebibits(value), do: value / 1.04858
+  def to_petabytes(value), do: value / 8.0e+9
+
+  @doc """
+  Converts the supplied Megabits value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 9_007_199_254.740992
 end
 
 defmodule PutridParrot.Units.Megabytes do
@@ -468,9 +1463,19 @@ defmodule PutridParrot.Units.Megabytes do
   def to_kilobits(value), do: value * 8000.0
 
   @doc """
+  Converts the supplied Megabytes value to Kibibits
+  """
+  def to_kibibits(value), do: value * 7812.5
+
+  @doc """
   Converts the supplied Megabytes value to Megabits
   """
   def to_megabits(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied Megabytes value to Mebibits
+  """
+  def to_mebibits(value), do: value / 0.131072
 
   @doc """
   Converts the supplied Megabytes value to Gigabits
@@ -478,9 +1483,34 @@ defmodule PutridParrot.Units.Megabytes do
   def to_gigabits(value), do: value / 125.0
 
   @doc """
+  Converts the supplied Megabytes value to Gibibits
+  """
+  def to_gibibits(value), do: value / 134.217728
+
+  @doc """
   Converts the supplied Megabytes value to Terabits
   """
   def to_terabits(value), do: value / 125_000.0
+
+  @doc """
+  Converts the supplied Megabytes value to Tebibits
+  """
+  def to_tebibits(value), do: value / 137_438.953472
+
+  @doc """
+  Converts the supplied Megabytes value to Petabits
+  """
+  def to_petabits(value), do: value / 1.25e+8
+
+  @doc """
+  Converts the supplied Megabytes value to Pebibits
+  """
+  def to_pebibits(value), do: value / 140_737_488.355328
+
+  @doc """
+  Converts the supplied Megabytes value to Bytes
+  """
+  def to_bytes(value), do: value * 1.0e+6
 
   @doc """
   Converts the supplied Megabytes value to Kilobytes
@@ -488,9 +1518,24 @@ defmodule PutridParrot.Units.Megabytes do
   def to_kilobytes(value), do: value * 1000.0
 
   @doc """
+  Converts the supplied Megabytes value to Kibibytes
+  """
+  def to_kibibytes(value), do: value / 0.001024
+
+  @doc """
+  Converts the supplied Megabytes value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 1.048576
+
+  @doc """
   Converts the supplied Megabytes value to Gigabytes
   """
   def to_gigabytes(value), do: value / 1000.0
+
+  @doc """
+  Converts the supplied Megabytes value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 1073.741824
 
   @doc """
   Converts the supplied Megabytes value to Terabytes
@@ -498,14 +1543,685 @@ defmodule PutridParrot.Units.Megabytes do
   def to_terabytes(value), do: value / 1.0e+6
 
   @doc """
-  Converts the supplied Megabytes value to Kibibits
+  Converts the supplied Megabytes value to Tebibytes
   """
-  def to_kibibits(value), do: value * 7812.5
+  def to_tebibytes(value), do: value / 1_099_511.627776
 
   @doc """
-  Converts the supplied Megabytes value to Mebibits
+  Converts the supplied Megabytes value to Petabytes
   """
-  def to_mebibits(value), do: value * 7.62939
+  def to_petabytes(value), do: value / 1.0e+9
+
+  @doc """
+  Converts the supplied Megabytes value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 1_125_899_906.842624
+end
+
+defmodule PutridParrot.Units.Pebibits do
+  @moduledoc """
+  Pebibits conversion functions
+  """
+
+  @doc """
+  Converts the supplied Pebibits value to Bits
+  """
+  def to_bits(value), do: value * 1_125_899_906_842_624.0
+
+  @doc """
+  Converts the supplied Pebibits value to Kilobits
+  """
+  def to_kilobits(value), do: value * 1_125_899_906_842.624
+
+  @doc """
+  Converts the supplied Pebibits value to Kibibits
+  """
+  def to_kibibits(value), do: value * 1_099_511_627_776.0
+
+  @doc """
+  Converts the supplied Pebibits value to Megabits
+  """
+  def to_megabits(value), do: value * 1_125_899_906.842624
+
+  @doc """
+  Converts the supplied Pebibits value to Mebibits
+  """
+  def to_mebibits(value), do: value * 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Pebibits value to Gigabits
+  """
+  def to_gigabits(value), do: value * 1_125_899.906842624
+
+  @doc """
+  Converts the supplied Pebibits value to Gibibits
+  """
+  def to_gibibits(value), do: value * 1_048_576.0
+
+  @doc """
+  Converts the supplied Pebibits value to Terabits
+  """
+  def to_terabits(value), do: value * 1125.899906842624
+
+  @doc """
+  Converts the supplied Pebibits value to Tebibits
+  """
+  def to_tebibits(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Pebibits value to Petabits
+  """
+  def to_petabits(value), do: value * 1.125899906842624
+
+  @doc """
+  Converts the supplied Pebibits value to Bytes
+  """
+  def to_bytes(value), do: value * 140_737_488_355_328.0
+
+  @doc """
+  Converts the supplied Pebibits value to Kilobytes
+  """
+  def to_kilobytes(value), do: value * 140_737_488_355.328
+
+  @doc """
+  Converts the supplied Pebibits value to Kibibytes
+  """
+  def to_kibibytes(value), do: value * 137_438_953_472.0
+
+  @doc """
+  Converts the supplied Pebibits value to Megabytes
+  """
+  def to_megabytes(value), do: value * 140_737_488.355328
+
+  @doc """
+  Converts the supplied Pebibits value to Mebibytes
+  """
+  def to_mebibytes(value), do: value * 134_217_728.0
+
+  @doc """
+  Converts the supplied Pebibits value to Gigabytes
+  """
+  def to_gigabytes(value), do: value * 140_737.488355328
+
+  @doc """
+  Converts the supplied Pebibits value to Gibibytes
+  """
+  def to_gibibytes(value), do: value * 131_072.0
+
+  @doc """
+  Converts the supplied Pebibits value to Terabytes
+  """
+  def to_terabytes(value), do: value * 140.737488355328
+
+  @doc """
+  Converts the supplied Pebibits value to Tebibytes
+  """
+  def to_tebibytes(value), do: value * 128.0
+
+  @doc """
+  Converts the supplied Pebibits value to Petabytes
+  """
+  def to_petabytes(value), do: value * 0.140737488355328
+
+  @doc """
+  Converts the supplied Pebibits value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 8.0
+end
+
+defmodule PutridParrot.Units.Pebibytes do
+  @moduledoc """
+  Pebibytes conversion functions
+  """
+
+  @doc """
+  Converts the supplied Pebibytes value to Bits
+  """
+  def to_bits(value), do: value * 9_007_199_254_740_992.0
+
+  @doc """
+  Converts the supplied Pebibytes value to Kilobits
+  """
+  def to_kilobits(value), do: value * 9_007_199_254_740.992
+
+  @doc """
+  Converts the supplied Pebibytes value to Kibibits
+  """
+  def to_kibibits(value), do: value * 8_796_093_022_208.0
+
+  @doc """
+  Converts the supplied Pebibytes value to Megabits
+  """
+  def to_megabits(value), do: value * 9_007_199_254.740992
+
+  @doc """
+  Converts the supplied Pebibytes value to Mebibits
+  """
+  def to_mebibits(value), do: value * 8_589_934_592.0
+
+  @doc """
+  Converts the supplied Pebibytes value to Gigabits
+  """
+  def to_gigabits(value), do: value * 9_007_199.254740992
+
+  @doc """
+  Converts the supplied Pebibytes value to Gibibits
+  """
+  def to_gibibits(value), do: value * 8_388_608.0
+
+  @doc """
+  Converts the supplied Pebibytes value to Terabits
+  """
+  def to_terabits(value), do: value * 9007.199254740992
+
+  @doc """
+  Converts the supplied Pebibytes value to Tebibits
+  """
+  def to_tebibits(value), do: value * 8192.0
+
+  @doc """
+  Converts the supplied Pebibytes value to Petabits
+  """
+  def to_petabits(value), do: value * 9.007199254740992
+
+  @doc """
+  Converts the supplied Pebibytes value to Pebibits
+  """
+  def to_pebibits(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied Pebibytes value to Bytes
+  """
+  def to_bytes(value), do: value * 1_125_899_906_842_624.0
+
+  @doc """
+  Converts the supplied Pebibytes value to Kilobytes
+  """
+  def to_kilobytes(value), do: value * 1_125_899_906_842.624
+
+  @doc """
+  Converts the supplied Pebibytes value to Kibibytes
+  """
+  def to_kibibytes(value), do: value * 1_099_511_627_776.0
+
+  @doc """
+  Converts the supplied Pebibytes value to Megabytes
+  """
+  def to_megabytes(value), do: value * 1_125_899_906.842624
+
+  @doc """
+  Converts the supplied Pebibytes value to Mebibytes
+  """
+  def to_mebibytes(value), do: value * 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Pebibytes value to Gigabytes
+  """
+  def to_gigabytes(value), do: value * 1_125_899.906842624
+
+  @doc """
+  Converts the supplied Pebibytes value to Gibibytes
+  """
+  def to_gibibytes(value), do: value * 1_048_576.0
+
+  @doc """
+  Converts the supplied Pebibytes value to Terabytes
+  """
+  def to_terabytes(value), do: value * 1125.899906842624
+
+  @doc """
+  Converts the supplied Pebibytes value to Tebibytes
+  """
+  def to_tebibytes(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Pebibytes value to Petabytes
+  """
+  def to_petabytes(value), do: value * 1.125899906842624
+end
+
+defmodule PutridParrot.Units.Petabits do
+  @moduledoc """
+  Petabits conversion functions
+  """
+
+  @doc """
+  Converts the supplied Petabits value to Bits
+  """
+  def to_bits(value), do: value * 1.0e+15
+
+  @doc """
+  Converts the supplied Petabits value to Kilobits
+  """
+  def to_kilobits(value), do: value * 1.0e+12
+
+  @doc """
+  Converts the supplied Petabits value to Kibibits
+  """
+  def to_kibibits(value), do: value * 976_562_500_000.0
+
+  @doc """
+  Converts the supplied Petabits value to Megabits
+  """
+  def to_megabits(value), do: value * 1.0e+9
+
+  @doc """
+  Converts the supplied Petabits value to Mebibits
+  """
+  def to_mebibits(value), do: value / 1.048576e-9
+
+  @doc """
+  Converts the supplied Petabits value to Gigabits
+  """
+  def to_gigabits(value), do: value * 1.0e+6
+
+  @doc """
+  Converts the supplied Petabits value to Gibibits
+  """
+  def to_gibibits(value), do: value / 0.000001073741824
+
+  @doc """
+  Converts the supplied Petabits value to Terabits
+  """
+  def to_terabits(value), do: value * 1000.0
+
+  @doc """
+  Converts the supplied Petabits value to Tebibits
+  """
+  def to_tebibits(value), do: value / 0.001099511627776
+
+  @doc """
+  Converts the supplied Petabits value to Pebibits
+  """
+  def to_pebibits(value), do: value / 1.125899906842624
+
+  @doc """
+  Converts the supplied Petabits value to Bytes
+  """
+  def to_bytes(value), do: value * 1.25e+14
+
+  @doc """
+  Converts the supplied Petabits value to Kilobytes
+  """
+  def to_kilobytes(value), do: value * 1.25e+11
+
+  @doc """
+  Converts the supplied Petabits value to Kibibytes
+  """
+  def to_kibibytes(value), do: value * 122_070_312_500.0
+
+  @doc """
+  Converts the supplied Petabits value to Megabytes
+  """
+  def to_megabytes(value), do: value * 1.25e+8
+
+  @doc """
+  Converts the supplied Petabits value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 8.388608e-9
+
+  @doc """
+  Converts the supplied Petabits value to Gigabytes
+  """
+  def to_gigabytes(value), do: value * 125_000.0
+
+  @doc """
+  Converts the supplied Petabits value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 0.000008589934592
+
+  @doc """
+  Converts the supplied Petabits value to Terabytes
+  """
+  def to_terabytes(value), do: value * 125.0
+
+  @doc """
+  Converts the supplied Petabits value to Tebibytes
+  """
+  def to_tebibytes(value), do: value / 0.008796093022208
+
+  @doc """
+  Converts the supplied Petabits value to Petabytes
+  """
+  def to_petabytes(value), do: value / 8.0
+
+  @doc """
+  Converts the supplied Petabits value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 9.007199254740992
+end
+
+defmodule PutridParrot.Units.Petabytes do
+  @moduledoc """
+  Petabytes conversion functions
+  """
+
+  @doc """
+  Converts the supplied Petabytes value to Bits
+  """
+  def to_bits(value), do: value * 8.0e+15
+
+  @doc """
+  Converts the supplied Petabytes value to Kilobits
+  """
+  def to_kilobits(value), do: value * 8.0e+12
+
+  @doc """
+  Converts the supplied Petabytes value to Kibibits
+  """
+  def to_kibibits(value), do: value * 7_812_500_000_000.0
+
+  @doc """
+  Converts the supplied Petabytes value to Megabits
+  """
+  def to_megabits(value), do: value * 8.0e+9
+
+  @doc """
+  Converts the supplied Petabytes value to Mebibits
+  """
+  def to_mebibits(value), do: value / 1.31072e-10
+
+  @doc """
+  Converts the supplied Petabytes value to Gigabits
+  """
+  def to_gigabits(value), do: value * 8.0e+6
+
+  @doc """
+  Converts the supplied Petabytes value to Gibibits
+  """
+  def to_gibibits(value), do: value / 1.34217728e-7
+
+  @doc """
+  Converts the supplied Petabytes value to Terabits
+  """
+  def to_terabits(value), do: value * 8000.0
+
+  @doc """
+  Converts the supplied Petabytes value to Tebibits
+  """
+  def to_tebibits(value), do: value / 0.000137438953472
+
+  @doc """
+  Converts the supplied Petabytes value to Petabits
+  """
+  def to_petabits(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied Petabytes value to Pebibits
+  """
+  def to_pebibits(value), do: value / 0.140737488355328
+
+  @doc """
+  Converts the supplied Petabytes value to Bytes
+  """
+  def to_bytes(value), do: value * 1.0e+15
+
+  @doc """
+  Converts the supplied Petabytes value to Kilobytes
+  """
+  def to_kilobytes(value), do: value * 1.0e+12
+
+  @doc """
+  Converts the supplied Petabytes value to Kibibytes
+  """
+  def to_kibibytes(value), do: value * 976_562_500_000.0
+
+  @doc """
+  Converts the supplied Petabytes value to Megabytes
+  """
+  def to_megabytes(value), do: value * 1.0e+9
+
+  @doc """
+  Converts the supplied Petabytes value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 1.048576e-9
+
+  @doc """
+  Converts the supplied Petabytes value to Gigabytes
+  """
+  def to_gigabytes(value), do: value * 1.0e+6
+
+  @doc """
+  Converts the supplied Petabytes value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 0.000001073741824
+
+  @doc """
+  Converts the supplied Petabytes value to Terabytes
+  """
+  def to_terabytes(value), do: value * 1000.0
+
+  @doc """
+  Converts the supplied Petabytes value to Tebibytes
+  """
+  def to_tebibytes(value), do: value / 0.001099511627776
+
+  @doc """
+  Converts the supplied Petabytes value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 1.125899906842624
+end
+
+defmodule PutridParrot.Units.Tebibits do
+  @moduledoc """
+  Tebibits conversion functions
+  """
+
+  @doc """
+  Converts the supplied Tebibits value to Bits
+  """
+  def to_bits(value), do: value * 1_099_511_627_776.0
+
+  @doc """
+  Converts the supplied Tebibits value to Kilobits
+  """
+  def to_kilobits(value), do: value * 1_099_511_627.776
+
+  @doc """
+  Converts the supplied Tebibits value to Kibibits
+  """
+  def to_kibibits(value), do: value * 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Tebibits value to Megabits
+  """
+  def to_megabits(value), do: value * 1_099_511.627776
+
+  @doc """
+  Converts the supplied Tebibits value to Mebibits
+  """
+  def to_mebibits(value), do: value * 1_048_576.0
+
+  @doc """
+  Converts the supplied Tebibits value to Gigabits
+  """
+  def to_gigabits(value), do: value * 1099.511627776
+
+  @doc """
+  Converts the supplied Tebibits value to Gibibits
+  """
+  def to_gibibits(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Tebibits value to Terabits
+  """
+  def to_terabits(value), do: value * 1.099511627776
+
+  @doc """
+  Converts the supplied Tebibits value to Petabits
+  """
+  def to_petabits(value), do: value * 0.001099511627776
+
+  @doc """
+  Converts the supplied Tebibits value to Pebibits
+  """
+  def to_pebibits(value), do: value / 1024.0
+
+  @doc """
+  Converts the supplied Tebibits value to Bytes
+  """
+  def to_bytes(value), do: value * 137_438_953_472.0
+
+  @doc """
+  Converts the supplied Tebibits value to Kilobytes
+  """
+  def to_kilobytes(value), do: value * 137_438_953.472
+
+  @doc """
+  Converts the supplied Tebibits value to Kibibytes
+  """
+  def to_kibibytes(value), do: value * 134_217_728.0
+
+  @doc """
+  Converts the supplied Tebibits value to Megabytes
+  """
+  def to_megabytes(value), do: value * 137_438.953472
+
+  @doc """
+  Converts the supplied Tebibits value to Mebibytes
+  """
+  def to_mebibytes(value), do: value * 131_072.0
+
+  @doc """
+  Converts the supplied Tebibits value to Gigabytes
+  """
+  def to_gigabytes(value), do: value * 137.438953472
+
+  @doc """
+  Converts the supplied Tebibits value to Gibibytes
+  """
+  def to_gibibytes(value), do: value * 128.0
+
+  @doc """
+  Converts the supplied Tebibits value to Terabytes
+  """
+  def to_terabytes(value), do: value * 0.137438953472
+
+  @doc """
+  Converts the supplied Tebibits value to Tebibytes
+  """
+  def to_tebibytes(value), do: value / 8.0
+
+  @doc """
+  Converts the supplied Tebibits value to Petabytes
+  """
+  def to_petabytes(value), do: value * 0.000137438953472
+
+  @doc """
+  Converts the supplied Tebibits value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 8192.0
+end
+
+defmodule PutridParrot.Units.Tebibytes do
+  @moduledoc """
+  Tebibytes conversion functions
+  """
+
+  @doc """
+  Converts the supplied Tebibytes value to Bits
+  """
+  def to_bits(value), do: value * 8_796_093_022_208.0
+
+  @doc """
+  Converts the supplied Tebibytes value to Kilobits
+  """
+  def to_kilobits(value), do: value * 8_796_093_022.208
+
+  @doc """
+  Converts the supplied Tebibytes value to Kibibits
+  """
+  def to_kibibits(value), do: value * 8_589_934_592.0
+
+  @doc """
+  Converts the supplied Tebibytes value to Megabits
+  """
+  def to_megabits(value), do: value * 8_796_093.022208
+
+  @doc """
+  Converts the supplied Tebibytes value to Mebibits
+  """
+  def to_mebibits(value), do: value * 8_388_608.0
+
+  @doc """
+  Converts the supplied Tebibytes value to Gigabits
+  """
+  def to_gigabits(value), do: value * 8796.093022208
+
+  @doc """
+  Converts the supplied Tebibytes value to Gibibits
+  """
+  def to_gibibits(value), do: value * 8192.0
+
+  @doc """
+  Converts the supplied Tebibytes value to Terabits
+  """
+  def to_terabits(value), do: value * 8.796093022208
+
+  @doc """
+  Converts the supplied Tebibytes value to Tebibits
+  """
+  def to_tebibits(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied Tebibytes value to Petabits
+  """
+  def to_petabits(value), do: value * 0.008796093022208
+
+  @doc """
+  Converts the supplied Tebibytes value to Pebibits
+  """
+  def to_pebibits(value), do: value / 128.0
+
+  @doc """
+  Converts the supplied Tebibytes value to Bytes
+  """
+  def to_bytes(value), do: value * 1_099_511_627_776.0
+
+  @doc """
+  Converts the supplied Tebibytes value to Kilobytes
+  """
+  def to_kilobytes(value), do: value * 1_099_511_627.776
+
+  @doc """
+  Converts the supplied Tebibytes value to Kibibytes
+  """
+  def to_kibibytes(value), do: value * 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Tebibytes value to Megabytes
+  """
+  def to_megabytes(value), do: value * 1_099_511.627776
+
+  @doc """
+  Converts the supplied Tebibytes value to Mebibytes
+  """
+  def to_mebibytes(value), do: value * 1_048_576.0
+
+  @doc """
+  Converts the supplied Tebibytes value to Gigabytes
+  """
+  def to_gigabytes(value), do: value * 1099.511627776
+
+  @doc """
+  Converts the supplied Tebibytes value to Gibibytes
+  """
+  def to_gibibytes(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Tebibytes value to Terabytes
+  """
+  def to_terabytes(value), do: value * 1.099511627776
+
+  @doc """
+  Converts the supplied Tebibytes value to Petabytes
+  """
+  def to_petabytes(value), do: value * 0.001099511627776
+
+  @doc """
+  Converts the supplied Tebibytes value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 1024.0
 end
 
 defmodule PutridParrot.Units.Terabits do
@@ -524,9 +2240,19 @@ defmodule PutridParrot.Units.Terabits do
   def to_kilobits(value), do: value * 1.0e+9
 
   @doc """
+  Converts the supplied Terabits value to Kibibits
+  """
+  def to_kibibits(value), do: value * 976_562_500.0
+
+  @doc """
   Converts the supplied Terabits value to Megabits
   """
   def to_megabits(value), do: value * 1.0e+6
+
+  @doc """
+  Converts the supplied Terabits value to Mebibits
+  """
+  def to_mebibits(value), do: value / 0.000001048576
 
   @doc """
   Converts the supplied Terabits value to Gigabits
@@ -534,9 +2260,39 @@ defmodule PutridParrot.Units.Terabits do
   def to_gigabits(value), do: value * 1000.0
 
   @doc """
+  Converts the supplied Terabits value to Gibibits
+  """
+  def to_gibibits(value), do: value / 0.001073741824
+
+  @doc """
+  Converts the supplied Terabits value to Tebibits
+  """
+  def to_tebibits(value), do: value / 1.099511627776
+
+  @doc """
+  Converts the supplied Terabits value to Petabits
+  """
+  def to_petabits(value), do: value / 1000.0
+
+  @doc """
+  Converts the supplied Terabits value to Pebibits
+  """
+  def to_pebibits(value), do: value / 1125.899906842624
+
+  @doc """
+  Converts the supplied Terabits value to Bytes
+  """
+  def to_bytes(value), do: value * 1.25e+11
+
+  @doc """
   Converts the supplied Terabits value to Kilobytes
   """
   def to_kilobytes(value), do: value * 1.25e+8
+
+  @doc """
+  Converts the supplied Terabits value to Kibibytes
+  """
+  def to_kibibytes(value), do: value / 8.192e-9
 
   @doc """
   Converts the supplied Terabits value to Megabytes
@@ -544,9 +2300,19 @@ defmodule PutridParrot.Units.Terabits do
   def to_megabytes(value), do: value * 125_000.0
 
   @doc """
+  Converts the supplied Terabits value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 0.000008388608
+
+  @doc """
   Converts the supplied Terabits value to Gigabytes
   """
   def to_gigabytes(value), do: value * 125.0
+
+  @doc """
+  Converts the supplied Terabits value to Gibibytes
+  """
+  def to_gibibytes(value), do: value / 0.008589934592
 
   @doc """
   Converts the supplied Terabits value to Terabytes
@@ -554,14 +2320,19 @@ defmodule PutridParrot.Units.Terabits do
   def to_terabytes(value), do: value / 8.0
 
   @doc """
-  Converts the supplied Terabits value to Kibibits
+  Converts the supplied Terabits value to Tebibytes
   """
-  def to_kibibits(value), do: value * 976_562_500.0
+  def to_tebibytes(value), do: value / 8.796093022208
 
   @doc """
-  Converts the supplied Terabits value to Mebibits
+  Converts the supplied Terabits value to Petabytes
   """
-  def to_mebibits(value), do: value * 953_674.0
+  def to_petabytes(value), do: value / 8000.0
+
+  @doc """
+  Converts the supplied Terabits value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 9007.199254740992
 end
 
 defmodule PutridParrot.Units.Terabytes do
@@ -580,9 +2351,19 @@ defmodule PutridParrot.Units.Terabytes do
   def to_kilobits(value), do: value * 8.0e+9
 
   @doc """
+  Converts the supplied Terabytes value to Kibibits
+  """
+  def to_kibibits(value), do: value * 7_812_500_000.0
+
+  @doc """
   Converts the supplied Terabytes value to Megabits
   """
   def to_megabits(value), do: value * 8.0e+6
+
+  @doc """
+  Converts the supplied Terabytes value to Mebibits
+  """
+  def to_mebibits(value), do: value / 0.000000131072
 
   @doc """
   Converts the supplied Terabytes value to Gigabits
@@ -590,9 +2371,34 @@ defmodule PutridParrot.Units.Terabytes do
   def to_gigabits(value), do: value * 8000.0
 
   @doc """
+  Converts the supplied Terabytes value to Gibibits
+  """
+  def to_gibibits(value), do: value / 0.000134217728
+
+  @doc """
   Converts the supplied Terabytes value to Terabits
   """
   def to_terabits(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied Terabytes value to Tebibits
+  """
+  def to_tebibits(value), do: value / 0.137438953472
+
+  @doc """
+  Converts the supplied Terabytes value to Petabits
+  """
+  def to_petabits(value), do: value / 125.0
+
+  @doc """
+  Converts the supplied Terabytes value to Pebibits
+  """
+  def to_pebibits(value), do: value / 140.737488355328
+
+  @doc """
+  Converts the supplied Terabytes value to Bytes
+  """
+  def to_bytes(value), do: value * 1.0e+12
 
   @doc """
   Converts the supplied Terabytes value to Kilobytes
@@ -600,9 +2406,19 @@ defmodule PutridParrot.Units.Terabytes do
   def to_kilobytes(value), do: value * 1.0e+9
 
   @doc """
+  Converts the supplied Terabytes value to Kibibytes
+  """
+  def to_kibibytes(value), do: value * 976_562_500.0
+
+  @doc """
   Converts the supplied Terabytes value to Megabytes
   """
   def to_megabytes(value), do: value * 1.0e+6
+
+  @doc """
+  Converts the supplied Terabytes value to Mebibytes
+  """
+  def to_mebibytes(value), do: value / 0.000001048576
 
   @doc """
   Converts the supplied Terabytes value to Gigabytes
@@ -610,12 +2426,22 @@ defmodule PutridParrot.Units.Terabytes do
   def to_gigabytes(value), do: value * 1000.0
 
   @doc """
-  Converts the supplied Terabytes value to Kibibits
+  Converts the supplied Terabytes value to Gibibytes
   """
-  def to_kibibits(value), do: value * 7_812_500_000.0
+  def to_gibibytes(value), do: value / 0.001073741824
 
   @doc """
-  Converts the supplied Terabytes value to Mebibits
+  Converts the supplied Terabytes value to Tebibytes
   """
-  def to_mebibits(value), do: value / 0.000000131072
+  def to_tebibytes(value), do: value / 1.099511627776
+
+  @doc """
+  Converts the supplied Terabytes value to Petabytes
+  """
+  def to_petabytes(value), do: value / 1000.0
+
+  @doc """
+  Converts the supplied Terabytes value to Pebibytes
+  """
+  def to_pebibytes(value), do: value / 1125.899906842624
 end

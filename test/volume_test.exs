@@ -98,9 +98,9 @@ defmodule PutridParrot.Units.Volume do
   end
 
   test "Convert known Cubic Feet to US Cups" do
-    assert_in_delta PutridParrot.Units.CubicFeet.to_uscups(77.0), 9084.99, 0.01
-    assert_in_delta PutridParrot.Units.CubicFeet.to_uscups(8.0), 943.895, 0.01
-    assert_in_delta PutridParrot.Units.CubicFeet.to_uscups(4.79714), 566.0, 0.01
+    assert_in_delta PutridParrot.Units.CubicFeet.to_uscups(12.0), 1436.25974026, 0.01
+    assert_in_delta PutridParrot.Units.CubicFeet.to_uscups(1.1), 131.6571428571, 0.01
+    assert_in_delta PutridParrot.Units.CubicFeet.to_uscups(64.0), 7660.051948052, 0.01
   end
 
   test "Convert known Cubic Feet to Cubic Metres" do
@@ -212,9 +212,9 @@ defmodule PutridParrot.Units.Volume do
   end
 
   test "Convert known Cubic Inches to US Cups" do
-    assert_in_delta PutridParrot.Units.CubicInches.to_uscups(7.0), 0.477956, 0.01
-    assert_in_delta PutridParrot.Units.CubicInches.to_uscups(77.0), 5.25752, 0.01
-    assert_in_delta PutridParrot.Units.CubicInches.to_uscups(123.0), 8.39837, 0.01
+    assert_in_delta PutridParrot.Units.CubicInches.to_uscups(25.0), 1.731601731602, 0.01
+    assert_in_delta PutridParrot.Units.CubicInches.to_uscups(110.0), 7.619047619048, 0.01
+    assert_in_delta PutridParrot.Units.CubicInches.to_uscups(333.0), 23.06493506494, 0.01
   end
 
   test "Convert known Cubic Inches to Cubic Metres" do
@@ -326,9 +326,9 @@ defmodule PutridParrot.Units.Volume do
   end
 
   test "Convert known Cubic Metres to US Cups" do
-    assert_in_delta PutridParrot.Units.CubicMetres.to_uscups(7.0), 29166.7, 0.01
-    assert_in_delta PutridParrot.Units.CubicMetres.to_uscups(11.0), 45833.37, 0.01
-    assert_in_delta PutridParrot.Units.CubicMetres.to_uscups(66.0), 275_000.22, 0.01
+    assert_in_delta PutridParrot.Units.CubicMetres.to_uscups(5.08), 21471.90441567, 0.01
+    assert_in_delta PutridParrot.Units.CubicMetres.to_uscups(98.76), 417_434.1102543, 0.01
+    assert_in_delta PutridParrot.Units.CubicMetres.to_uscups(71.3), 301_367.4773302, 0.01
   end
 
   test "Convert known Cubic Metres to Cubic Feet" do
@@ -1010,9 +1010,9 @@ defmodule PutridParrot.Units.Volume do
   end
 
   test "Convert known Oil Barrels to US Cups" do
-    assert_in_delta PutridParrot.Units.OilBarrels.to_uscups(55.0), 36434.5849, 0.01
-    assert_in_delta PutridParrot.Units.OilBarrels.to_uscups(0.686847), 455.0, 0.01
-    assert_in_delta PutridParrot.Units.OilBarrels.to_uscups(9.2), 6094.51, 0.01
+    assert_in_delta PutridParrot.Units.OilBarrels.to_uscups(6.7), 4502.4, 0.01
+    assert_in_delta PutridParrot.Units.OilBarrels.to_uscups(64.0), 43008.0, 0.01
+    assert_in_delta PutridParrot.Units.OilBarrels.to_uscups(333.0), 223_776.0, 0.01
   end
 
   test "Convert known Oil Barrels to Cubic Metres" do
@@ -1580,27 +1580,27 @@ defmodule PutridParrot.Units.Volume do
   end
 
   test "Convert known US Cups to Cubic Metres" do
-    assert_in_delta PutridParrot.Units.USCups.to_cubicmetres(4555.0), 1.0932, 0.01
-    assert_in_delta PutridParrot.Units.USCups.to_cubicmetres(100_900.0), 24.216, 0.01
-    assert_in_delta PutridParrot.Units.USCups.to_cubicmetres(7800.0), 1.872, 0.01
+    assert_in_delta PutridParrot.Units.USCups.to_cubicmetres(9876.0), 2.336545423674, 0.01
+    assert_in_delta PutridParrot.Units.USCups.to_cubicmetres(33300.0), 7.87838827545, 0.01
+    assert_in_delta PutridParrot.Units.USCups.to_cubicmetres(25000.0), 5.9147059125, 0.01
   end
 
   test "Convert known US Cups to Cubic Feet" do
-    assert_in_delta PutridParrot.Units.USCups.to_cubicfeet(88.0), 0.745846, 0.01
-    assert_in_delta PutridParrot.Units.USCups.to_cubicfeet(471.947), 4.0, 0.01
-    assert_in_delta PutridParrot.Units.USCups.to_cubicfeet(123.0), 1.04249, 0.01
+    assert_in_delta PutridParrot.Units.USCups.to_cubicfeet(670.0), 5.597873263889, 0.01
+    assert_in_delta PutridParrot.Units.USCups.to_cubicfeet(700.0), 5.848524305556, 0.01
+    assert_in_delta PutridParrot.Units.USCups.to_cubicfeet(333.0), 2.7822265625, 0.01
   end
 
   test "Convert known US Cups to Cubic Inches" do
-    assert_in_delta PutridParrot.Units.USCups.to_cubicinches(6.0), 87.8742, 0.01
-    assert_in_delta PutridParrot.Units.USCups.to_cubicinches(2.3), 33.6851, 0.01
-    assert_in_delta PutridParrot.Units.USCups.to_cubicinches(0.9), 13.1811, 0.01
+    assert_in_delta PutridParrot.Units.USCups.to_cubicinches(1.1), 15.88125, 0.01
+    assert_in_delta PutridParrot.Units.USCups.to_cubicinches(333.0), 4807.6875, 0.01
+    assert_in_delta PutridParrot.Units.USCups.to_cubicinches(64.0), 924.0, 0.01
   end
 
   test "Convert known US Cups to Oil Barrels" do
-    assert_in_delta PutridParrot.Units.USCups.to_oilbarrels(43721.5), 66.0, 0.01
-    assert_in_delta PutridParrot.Units.USCups.to_oilbarrels(1111.0), 1.677115, 0.01
-    assert_in_delta PutridParrot.Units.USCups.to_oilbarrels(3312.24), 5.0, 0.01
+    assert_in_delta PutridParrot.Units.USCups.to_oilbarrels(3660.0), 5.446428571429, 0.01
+    assert_in_delta PutridParrot.Units.USCups.to_oilbarrels(1999.0), 2.974702380952, 0.01
+    assert_in_delta PutridParrot.Units.USCups.to_oilbarrels(3330.0), 4.955357142857, 0.01
   end
 
   test "Convert known US Fluid Ounces to Millilitres" do

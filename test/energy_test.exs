@@ -118,17 +118,9 @@ defmodule PutridParrot.Units.Energy do
   end
 
   test "Convert known Calories to Electronvolts" do
-    assert_in_delta PutridParrot.Units.Calories.to_electronvolts(0.0000091),
-                    237_800_626_261_534.66,
-                    0.01
-
-    assert_in_delta PutridParrot.Units.Calories.to_electronvolts(0.0008),
-                    20_905_549_561_453_600.0,
-                    0.01
-
-    assert_in_delta PutridParrot.Units.Calories.to_electronvolts(0.00123),
-                    32_142_282_450_734_908.0,
-                    0.01
+    assert_in_delta PutridParrot.Units.Calories.to_electronvolts(7.89e-15), 206_043.1996039, 0.01
+    assert_in_delta PutridParrot.Units.Calories.to_electronvolts(4.5e-15), 117_515.1328539, 0.01
+    assert_in_delta PutridParrot.Units.Calories.to_electronvolts(1.999e-14), 522_028.3346112, 0.01
   end
 
   test "Convert known Electronvolts to Kilojoules" do
@@ -146,16 +138,14 @@ defmodule PutridParrot.Units.Energy do
   end
 
   test "Convert known Electronvolts to Kilocalories" do
-    assert_in_delta PutridParrot.Units.Electronvolts.to_kilocalories(100_200_300_400.0),
-                    1.6053857310684e-11,
+    assert_in_delta PutridParrot.Units.Electronvolts.to_kilocalories(1.5e+23),
+                    5.743941087476,
                     0.01
 
-    assert_in_delta PutridParrot.Units.Electronvolts.to_kilocalories(123_456_789.0),
-                    1.9779957413e-14,
-                    0.01
+    assert_in_delta PutridParrot.Units.Electronvolts.to_kilocalories(1.7e+23), 6.50979989914, 0.01
 
-    assert_in_delta PutridParrot.Units.Electronvolts.to_kilocalories(900_800_700_600.0),
-                    1.4432417722369e-10,
+    assert_in_delta PutridParrot.Units.Electronvolts.to_kilocalories(9.09e+22),
+                    3.480828299011,
                     0.01
   end
 
@@ -202,17 +192,9 @@ defmodule PutridParrot.Units.Energy do
   end
 
   test "Convert known Electronvolts to US Therms" do
-    assert_in_delta PutridParrot.Units.Electronvolts.to_ustherms(666_333_111_999.0),
-                    1.0118737258101e-10,
-                    0.01
-
-    assert_in_delta PutridParrot.Units.Electronvolts.to_ustherms(999_888_777_666_555.0),
-                    1.5184014791308327e-7,
-                    0.01
-
-    assert_in_delta PutridParrot.Units.Electronvolts.to_ustherms(12_345_678_901_234.0),
-                    1.874778227659974e-9,
-                    0.01
+    assert_in_delta PutridParrot.Units.Electronvolts.to_ustherms(2.5e+27), 3.79733257079, 0.01
+    assert_in_delta PutridParrot.Units.Electronvolts.to_ustherms(1.7e+27), 2.582186148137, 0.01
+    assert_in_delta PutridParrot.Units.Electronvolts.to_ustherms(6.4e+27), 9.721171381223, 0.01
   end
 
   test "Convert known Electronvolts to Watt Hours" do
@@ -430,16 +412,16 @@ defmodule PutridParrot.Units.Energy do
   end
 
   test "Convert known Kilocalories to Electronvolts" do
-    assert_in_delta PutridParrot.Units.Kilocalories.to_electronvolts(0.0000000666),
-                    1_740_388_069_688_132.2,
+    assert_in_delta PutridParrot.Units.Kilocalories.to_electronvolts(8.1e-18),
+                    211_527.2391371,
                     0.01
 
-    assert_in_delta PutridParrot.Units.Kilocalories.to_electronvolts(0.000002),
-                    52_263_905_996_640_608.0,
+    assert_in_delta PutridParrot.Units.Kilocalories.to_electronvolts(3.33e-17),
+                    869_611.9831192,
                     0.01
 
-    assert_in_delta PutridParrot.Units.Kilocalories.to_electronvolts(0.000000999),
-                    26_105_821_045_321_988.0,
+    assert_in_delta PutridParrot.Units.Kilocalories.to_electronvolts(6.7e-18),
+                    174_966.9755825,
                     0.01
   end
 
@@ -569,8 +551,8 @@ defmodule PutridParrot.Units.Energy do
 
   test "Convert known US Therms to Kilojoules" do
     assert_in_delta PutridParrot.Units.USTherms.to_kilojoules(0.009), 949.3236, 0.01
-    assert_in_delta PutridParrot.Units.USTherms.to_kilojoules(3.0), 316_440.12, 0.01
-    assert_in_delta PutridParrot.Units.USTherms.to_kilojoules(1.9), 200_412.075, 0.01
+    assert_in_delta PutridParrot.Units.USTherms.to_kilojoules(4.2195), 445_074.5478, 0.01
+    assert_in_delta PutridParrot.Units.USTherms.to_kilojoules(1.1), 116_028.44, 0.01
   end
 
   test "Convert known US Therms to Kilocalories" do
@@ -610,23 +592,15 @@ defmodule PutridParrot.Units.Energy do
   end
 
   test "Convert known US Therms to Foot Pounds" do
-    assert_in_delta PutridParrot.Units.USTherms.to_footpounds(0.009), 700_352.43389267, 0.01
-    assert_in_delta PutridParrot.Units.USTherms.to_footpounds(0.02), 1_556_338.74198, 0.01
-    assert_in_delta PutridParrot.Units.USTherms.to_footpounds(0.0003), 23345.081129, 0.01
+    assert_in_delta PutridParrot.Units.USTherms.to_footpounds(0.0081), 630_166.6392981, 0.01
+    assert_in_delta PutridParrot.Units.USTherms.to_footpounds(0.0025), 194_495.8763266, 0.01
+    assert_in_delta PutridParrot.Units.USTherms.to_footpounds(0.0015), 116_697.5257959, 0.01
   end
 
   test "Convert known US Therms to Electronvolts" do
-    assert_in_delta PutridParrot.Units.USTherms.to_electronvolts(0.0000009),
-                    592_520_940_098_199_000_000.0,
-                    0.01
-
-    assert_in_delta PutridParrot.Units.USTherms.to_electronvolts(0.000000001339),
-                    8.815394875460983e+17,
-                    0.01
-
-    assert_in_delta PutridParrot.Units.USTherms.to_electronvolts(0.0000000000666),
-                    43_846_549_567_266_728.0,
-                    0.01
+    assert_in_delta PutridParrot.Units.USTherms.to_electronvolts(1.999e-22), 131_605.5390682, 0.01
+    assert_in_delta PutridParrot.Units.USTherms.to_electronvolts(9.09e-22), 598_446.398264, 0.01
+    assert_in_delta PutridParrot.Units.USTherms.to_electronvolts(1.1e-21), 724_192.5611555, 0.01
   end
 
   test "Convert known Watt Hours to Kilojoules" do

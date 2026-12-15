@@ -4,6 +4,68 @@
 # Changes to this file will be lost if the code is regenerated
 # </auto-generated>
 
+defmodule PutridParrot.Units.BtuPerHour do
+  @moduledoc """
+  Btu Per Hour conversion functions
+  """
+
+  @doc """
+  Converts the supplied Btu Per Hour value to Mechanical Horse Power
+  """
+  def to_mechanicalhorsepower(value), do: value / 2544.4335776440241
+
+  @doc """
+  Converts the supplied Btu Per Hour value to Metric Horse Power
+  """
+  def to_metrichorsepower(value), do: value / 2509.6259059885599
+
+  @doc """
+  Converts the supplied Btu Per Hour value to Watts
+  """
+  def to_watts(value), do: value / 3.4121416331279419
+
+  @doc """
+  Converts the supplied Btu Per Hour value to Kilowatts
+  """
+  def to_kilowatts(value), do: value / 3412.1416331279419
+
+  @doc """
+  Converts the supplied Btu Per Hour value to Megawatts
+  """
+  def to_megawatts(value), do: value / 3_412_141.6331279419
+end
+
+defmodule PutridParrot.Units.Kilowatts do
+  @moduledoc """
+  Kilowatts conversion functions
+  """
+
+  @doc """
+  Converts the supplied Kilowatts value to Mechanical Horse Power
+  """
+  def to_mechanicalhorsepower(value), do: value / 0.74569987158227022
+
+  @doc """
+  Converts the supplied Kilowatts value to Metric Horse Power
+  """
+  def to_metrichorsepower(value), do: value / 0.73549875
+
+  @doc """
+  Converts the supplied Kilowatts value to Watts
+  """
+  def to_watts(value), do: value * 1000.0
+
+  @doc """
+  Converts the supplied Kilowatts value to Megawatts
+  """
+  def to_megawatts(value), do: value / 1000.0
+
+  @doc """
+  Converts the supplied Kilowatts value to Btu Per Hour
+  """
+  def to_btuperhour(value), do: value * 3412.1416331279419
+end
+
 defmodule PutridParrot.Units.MechanicalHorsePower do
   @moduledoc """
   Mechanical Horse Power conversion functions
@@ -13,6 +75,57 @@ defmodule PutridParrot.Units.MechanicalHorsePower do
   Converts the supplied Mechanical Horse Power value to Metric Horse Power
   """
   def to_metrichorsepower(value), do: value * 1.013869665424
+
+  @doc """
+  Converts the supplied Mechanical Horse Power value to Watts
+  """
+  def to_watts(value), do: value * 745.69987158227022
+
+  @doc """
+  Converts the supplied Mechanical Horse Power value to Kilowatts
+  """
+  def to_kilowatts(value), do: value * 0.74569987158227022
+
+  @doc """
+  Converts the supplied Mechanical Horse Power value to Megawatts
+  """
+  def to_megawatts(value), do: value * 0.00074569987158227022
+
+  @doc """
+  Converts the supplied Mechanical Horse Power value to Btu Per Hour
+  """
+  def to_btuperhour(value), do: value * 2544.4335776440241
+end
+
+defmodule PutridParrot.Units.Megawatts do
+  @moduledoc """
+  Megawatts conversion functions
+  """
+
+  @doc """
+  Converts the supplied Megawatts value to Mechanical Horse Power
+  """
+  def to_mechanicalhorsepower(value), do: value / 0.00074569987158227022
+
+  @doc """
+  Converts the supplied Megawatts value to Metric Horse Power
+  """
+  def to_metrichorsepower(value), do: value / 0.00073549875
+
+  @doc """
+  Converts the supplied Megawatts value to Watts
+  """
+  def to_watts(value), do: value * 1.0e+6
+
+  @doc """
+  Converts the supplied Megawatts value to Kilowatts
+  """
+  def to_kilowatts(value), do: value * 1000.0
+
+  @doc """
+  Converts the supplied Megawatts value to Btu Per Hour
+  """
+  def to_btuperhour(value), do: value * 3_412_141.6331279419
 end
 
 defmodule PutridParrot.Units.MetricHorsePower do
@@ -24,4 +137,55 @@ defmodule PutridParrot.Units.MetricHorsePower do
   Converts the supplied Metric Horse Power value to Mechanical Horse Power
   """
   def to_mechanicalhorsepower(value), do: value / 1.013869665424
+
+  @doc """
+  Converts the supplied Metric Horse Power value to Watts
+  """
+  def to_watts(value), do: value * 735.49875
+
+  @doc """
+  Converts the supplied Metric Horse Power value to Kilowatts
+  """
+  def to_kilowatts(value), do: value * 0.73549875
+
+  @doc """
+  Converts the supplied Metric Horse Power value to Megawatts
+  """
+  def to_megawatts(value), do: value * 0.00073549875
+
+  @doc """
+  Converts the supplied Metric Horse Power value to Btu Per Hour
+  """
+  def to_btuperhour(value), do: value * 2509.6259059885599
+end
+
+defmodule PutridParrot.Units.Watts do
+  @moduledoc """
+  Watts conversion functions
+  """
+
+  @doc """
+  Converts the supplied Watts value to Mechanical Horse Power
+  """
+  def to_mechanicalhorsepower(value), do: value / 745.69987158227022
+
+  @doc """
+  Converts the supplied Watts value to Metric Horse Power
+  """
+  def to_metrichorsepower(value), do: value / 735.49875
+
+  @doc """
+  Converts the supplied Watts value to Kilowatts
+  """
+  def to_kilowatts(value), do: value / 1000.0
+
+  @doc """
+  Converts the supplied Watts value to Megawatts
+  """
+  def to_megawatts(value), do: value / 1.0e+6
+
+  @doc """
+  Converts the supplied Watts value to Btu Per Hour
+  """
+  def to_btuperhour(value), do: value * 3.4121416331279419
 end

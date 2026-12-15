@@ -38,6 +38,12 @@ defmodule PutridParrot.Units.Angle do
     assert_in_delta PutridParrot.Units.Degrees.to_secondsofarc(5.6), 20160.0, 0.01
   end
 
+  test "Convert known Degrees to Turns" do
+    assert_in_delta PutridParrot.Units.Degrees.to_turns(1100.0), 3.055555555556, 0.01
+    assert_in_delta PutridParrot.Units.Degrees.to_turns(2500.0), 6.944444444444, 0.01
+    assert_in_delta PutridParrot.Units.Degrees.to_turns(987.6), 2.743333333333, 0.01
+  end
+
   test "Convert known Gradians to Degrees" do
     assert_in_delta PutridParrot.Units.Gradians.to_degrees(5.6), 5.04, 0.01
     assert_in_delta PutridParrot.Units.Gradians.to_degrees(167.0), 150.3, 0.01
@@ -66,6 +72,12 @@ defmodule PutridParrot.Units.Angle do
     assert_in_delta PutridParrot.Units.Gradians.to_secondsofarc(0.9), 2916.0, 0.01
     assert_in_delta PutridParrot.Units.Gradians.to_secondsofarc(12.3), 39852.0, 0.01
     assert_in_delta PutridParrot.Units.Gradians.to_secondsofarc(5.1), 16524.0, 0.01
+  end
+
+  test "Convert known Gradians to Turns" do
+    assert_in_delta PutridParrot.Units.Gradians.to_turns(2500.0), 6.25, 0.01
+    assert_in_delta PutridParrot.Units.Gradians.to_turns(3660.0), 9.15, 0.01
+    assert_in_delta PutridParrot.Units.Gradians.to_turns(789.0), 1.9725, 0.01
   end
 
   test "Convert known Milliradians to Degrees" do
@@ -103,6 +115,12 @@ defmodule PutridParrot.Units.Angle do
     assert_in_delta PutridParrot.Units.Milliradians.to_secondsofarc(812.5), 167_590.16, 0.01
   end
 
+  test "Convert known Milliradians to Turns" do
+    assert_in_delta PutridParrot.Units.Milliradians.to_turns(17000.0), 2.705634032562, 0.01
+    assert_in_delta PutridParrot.Units.Milliradians.to_turns(7130.0), 1.134774744245, 0.01
+    assert_in_delta PutridParrot.Units.Milliradians.to_turns(8125.0), 1.293133912622, 0.01
+  end
+
   test "Convert known Minute Of Arc to Degrees" do
     assert_in_delta PutridParrot.Units.MinuteOfArc.to_degrees(89.0), 1.48333, 0.01
     assert_in_delta PutridParrot.Units.MinuteOfArc.to_degrees(160.5), 2.675, 0.01
@@ -131,6 +149,12 @@ defmodule PutridParrot.Units.Angle do
     assert_in_delta PutridParrot.Units.MinuteOfArc.to_secondsofarc(0.9), 54.0, 0.01
     assert_in_delta PutridParrot.Units.MinuteOfArc.to_secondsofarc(70.0), 4200.0, 0.01
     assert_in_delta PutridParrot.Units.MinuteOfArc.to_secondsofarc(901.6), 54096.0, 0.01
+  end
+
+  test "Convert known Minute Of Arc to Turns" do
+    assert_in_delta PutridParrot.Units.MinuteOfArc.to_turns(81250.0), 3.761574074074, 0.01
+    assert_in_delta PutridParrot.Units.MinuteOfArc.to_turns(55550.0), 2.571759259259, 0.01
+    assert_in_delta PutridParrot.Units.MinuteOfArc.to_turns(78900.0), 3.652777777778, 0.01
   end
 
   test "Convert known Radians to Degrees" do
@@ -164,6 +188,12 @@ defmodule PutridParrot.Units.Angle do
     assert_in_delta PutridParrot.Units.Radians.to_secondsofarc(0.9), 185_638.32562238674, 0.01
   end
 
+  test "Convert known Radians to Turns" do
+    assert_in_delta PutridParrot.Units.Radians.to_turns(7.0), 1.114084601643, 0.01
+    assert_in_delta PutridParrot.Units.Radians.to_turns(8.1), 1.289155039044, 0.01
+    assert_in_delta PutridParrot.Units.Radians.to_turns(812.5), 129.3133912622, 0.01
+  end
+
   test "Convert known Seconds Of Arc to Degrees" do
     assert_in_delta PutridParrot.Units.SecondsOfArc.to_degrees(900.0), 0.25, 0.01
     assert_in_delta PutridParrot.Units.SecondsOfArc.to_degrees(123.4), 0.034277778, 0.01
@@ -192,5 +222,47 @@ defmodule PutridParrot.Units.Angle do
     assert_in_delta PutridParrot.Units.SecondsOfArc.to_minuteofarc(100.0), 1.66667, 0.01
     assert_in_delta PutridParrot.Units.SecondsOfArc.to_minuteofarc(908.0), 15.1333, 0.01
     assert_in_delta PutridParrot.Units.SecondsOfArc.to_minuteofarc(8091.0), 134.85, 0.01
+  end
+
+  test "Convert known Seconds Of Arc to Turns" do
+    assert_in_delta PutridParrot.Units.SecondsOfArc.to_turns(1.2e+7), 9.259259259259, 0.01
+    assert_in_delta PutridParrot.Units.SecondsOfArc.to_turns(5.555e+6), 4.286265432099, 0.01
+    assert_in_delta PutridParrot.Units.SecondsOfArc.to_turns(1.1e+7), 8.487654320988, 0.01
+  end
+
+  test "Convert known Turns to Degrees" do
+    assert_in_delta PutridParrot.Units.Turns.to_degrees(19.99), 7196.4, 0.01
+    assert_in_delta PutridParrot.Units.Turns.to_degrees(5.08), 1828.8, 0.01
+    assert_in_delta PutridParrot.Units.Turns.to_degrees(98.76), 35553.6, 0.01
+  end
+
+  test "Convert known Turns to Radians" do
+    assert_in_delta PutridParrot.Units.Turns.to_radians(90.9), 571.1415444226, 0.01
+    assert_in_delta PutridParrot.Units.Turns.to_radians(12.0), 75.39822368616, 0.01
+    assert_in_delta PutridParrot.Units.Turns.to_radians(3.3), 20.73451151369, 0.01
+  end
+
+  test "Convert known Turns to Gradians" do
+    assert_in_delta PutridParrot.Units.Turns.to_gradians(55.55), 22220.0, 0.01
+    assert_in_delta PutridParrot.Units.Turns.to_gradians(8.1), 3240.0, 0.01
+    assert_in_delta PutridParrot.Units.Turns.to_gradians(1.1), 440.0, 0.01
+  end
+
+  test "Convert known Turns to Milliradians" do
+    assert_in_delta PutridParrot.Units.Turns.to_milliradians(12.0), 75398.22368616, 0.01
+    assert_in_delta PutridParrot.Units.Turns.to_milliradians(81.25), 510_508.8062083, 0.01
+    assert_in_delta PutridParrot.Units.Turns.to_milliradians(36.6), 229_964.5822428, 0.01
+  end
+
+  test "Convert known Turns to Minute Of Arc" do
+    assert_in_delta PutridParrot.Units.Turns.to_minuteofarc(7.13), 154_008.0, 0.01
+    assert_in_delta PutridParrot.Units.Turns.to_minuteofarc(8.125), 175_500.0, 0.01
+    assert_in_delta PutridParrot.Units.Turns.to_minuteofarc(12.0), 259_200.0, 0.01
+  end
+
+  test "Convert known Turns to Seconds Of Arc" do
+    assert_in_delta PutridParrot.Units.Turns.to_secondsofarc(0.1999), 259_070.4, 0.01
+    assert_in_delta PutridParrot.Units.Turns.to_secondsofarc(0.08125), 105_300.0, 0.01
+    assert_in_delta PutridParrot.Units.Turns.to_secondsofarc(0.333), 431_568.0, 0.01
   end
 end

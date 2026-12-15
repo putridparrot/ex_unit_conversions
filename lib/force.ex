@@ -23,6 +23,16 @@ defmodule PutridParrot.Units.Dynes do
   Converts the supplied Dynes value to Kilogram-force
   """
   def to_kilogramforce(value), do: value / 980_665.0
+
+  @doc """
+  Converts the supplied Dynes value to Pounds Force
+  """
+  def to_poundsforce(value), do: value / 444_822.16152605
+
+  @doc """
+  Converts the supplied Dynes value to Kilonewtons
+  """
+  def to_kilonewtons(value), do: value / 1.0e+8
 end
 
 defmodule PutridParrot.Units.Kilogramforce do
@@ -44,6 +54,47 @@ defmodule PutridParrot.Units.Kilogramforce do
   Converts the supplied Kilogram-force value to Poundals
   """
   def to_poundals(value), do: value * 70.93163528397
+
+  @doc """
+  Converts the supplied Kilogram-force value to Pounds Force
+  """
+  def to_poundsforce(value), do: value / 0.45359237
+
+  @doc """
+  Converts the supplied Kilogram-force value to Kilonewtons
+  """
+  def to_kilonewtons(value), do: value * 0.00980665
+end
+
+defmodule PutridParrot.Units.Kilonewtons do
+  @moduledoc """
+  Kilonewtons conversion functions
+  """
+
+  @doc """
+  Converts the supplied Kilonewtons value to Newtons
+  """
+  def to_newtons(value), do: value * 1000.0
+
+  @doc """
+  Converts the supplied Kilonewtons value to Dynes
+  """
+  def to_dynes(value), do: value * 1.0e+8
+
+  @doc """
+  Converts the supplied Kilonewtons value to Poundals
+  """
+  def to_poundals(value), do: value / 0.000138254954376
+
+  @doc """
+  Converts the supplied Kilonewtons value to Kilogram-force
+  """
+  def to_kilogramforce(value), do: value / 0.00980665
+
+  @doc """
+  Converts the supplied Kilonewtons value to Pounds Force
+  """
+  def to_poundsforce(value), do: value / 0.0044482216152605
 end
 
 defmodule PutridParrot.Units.Newtons do
@@ -65,6 +116,16 @@ defmodule PutridParrot.Units.Newtons do
   Converts the supplied Newtons value to Kilogram-force
   """
   def to_kilogramforce(value), do: value / 9.80665
+
+  @doc """
+  Converts the supplied Newtons value to Pounds Force
+  """
+  def to_poundsforce(value), do: value / 4.4482216152605
+
+  @doc """
+  Converts the supplied Newtons value to Kilonewtons
+  """
+  def to_kilonewtons(value), do: value / 1000.0
 end
 
 defmodule PutridParrot.Units.Poundals do
@@ -86,4 +147,45 @@ defmodule PutridParrot.Units.Poundals do
   Converts the supplied Poundals value to Kilogram-force
   """
   def to_kilogramforce(value), do: value / 70.93163528397
+
+  @doc """
+  Converts the supplied Poundals value to Pounds Force
+  """
+  def to_poundsforce(value), do: value / 32.174048556430446
+
+  @doc """
+  Converts the supplied Poundals value to Kilonewtons
+  """
+  def to_kilonewtons(value), do: value * 0.000138254954376
+end
+
+defmodule PutridParrot.Units.PoundsForce do
+  @moduledoc """
+  Pounds Force conversion functions
+  """
+
+  @doc """
+  Converts the supplied Pounds Force value to Newtons
+  """
+  def to_newtons(value), do: value * 4.4482216152605
+
+  @doc """
+  Converts the supplied Pounds Force value to Dynes
+  """
+  def to_dynes(value), do: value * 444_822.16152605
+
+  @doc """
+  Converts the supplied Pounds Force value to Poundals
+  """
+  def to_poundals(value), do: value * 32.174048556430446
+
+  @doc """
+  Converts the supplied Pounds Force value to Kilogram-force
+  """
+  def to_kilogramforce(value), do: value * 0.45359237
+
+  @doc """
+  Converts the supplied Pounds Force value to Kilonewtons
+  """
+  def to_kilonewtons(value), do: value * 0.0044482216152605
 end

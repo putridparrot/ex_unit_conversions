@@ -4,6 +4,62 @@
 # Changes to this file will be lost if the code is regenerated
 # </auto-generated>
 
+defmodule PutridParrot.Units.AtomicMassUnits do
+  @moduledoc """
+  Atomic Mass Units conversion functions
+  """
+
+  @doc """
+  Converts the supplied Atomic Mass Units value to Milligrams
+  """
+  def to_milligrams(value), do: value * 1.66053906892e-21
+
+  @doc """
+  Converts the supplied Atomic Mass Units value to Grams
+  """
+  def to_grams(value), do: value * 1.66053906892e-24
+
+  @doc """
+  Converts the supplied Atomic Mass Units value to Kilograms
+  """
+  def to_kilograms(value), do: value * 1.66053906892e-27
+
+  @doc """
+  Converts the supplied Atomic Mass Units value to Tonnes
+  """
+  def to_tonnes(value), do: value * 1.66053906892e-30
+
+  @doc """
+  Converts the supplied Atomic Mass Units value to Ounces
+  """
+  def to_ounces(value), do: value / 1.7072481855809801e+25
+
+  @doc """
+  Converts the supplied Atomic Mass Units value to Pounds
+  """
+  def to_pounds(value), do: value / 2.7315970969295681e+26
+
+  @doc """
+  Converts the supplied Atomic Mass Units value to Stones
+  """
+  def to_stones(value), do: value * 2.614901425574811e-28
+
+  @doc """
+  Converts the supplied Atomic Mass Units value to Carats
+  """
+  def to_carats(value), do: value * 8.3026953446e-24
+
+  @doc """
+  Converts the supplied Atomic Mass Units value to US Tons
+  """
+  def to_ustons(value), do: value / 5.4631941938591362e+29
+
+  @doc """
+  Converts the supplied Atomic Mass Units value to Imperial Tons
+  """
+  def to_imperialtons(value), do: value / 6.1187774971222325e+29
+end
+
 defmodule PutridParrot.Units.Carats do
   @moduledoc """
   Carats conversion functions
@@ -43,6 +99,21 @@ defmodule PutridParrot.Units.Carats do
   Converts the supplied Carats value to Stones
   """
   def to_stones(value), do: value * 3.1495e-5
+
+  @doc """
+  Converts the supplied Carats value to US Tons
+  """
+  def to_ustons(value), do: value / 4_535_923.7
+
+  @doc """
+  Converts the supplied Carats value to Imperial Tons
+  """
+  def to_imperialtons(value), do: value / 5_080_234.544
+
+  @doc """
+  Converts the supplied Carats value to Atomic Mass Units
+  """
+  def to_atomicmassunits(value), do: value / 8.3026953446e-24
 end
 
 defmodule PutridParrot.Units.Grams do
@@ -84,6 +155,77 @@ defmodule PutridParrot.Units.Grams do
   Converts the supplied Grams value to Carats
   """
   def to_carats(value), do: value * 5.0
+
+  @doc """
+  Converts the supplied Grams value to US Tons
+  """
+  def to_ustons(value), do: value / 907_184.74
+
+  @doc """
+  Converts the supplied Grams value to Imperial Tons
+  """
+  def to_imperialtons(value), do: value / 1_016_046.9088
+
+  @doc """
+  Converts the supplied Grams value to Atomic Mass Units
+  """
+  def to_atomicmassunits(value), do: value / 1.66053906892e-24
+end
+
+defmodule PutridParrot.Units.ImperialTons do
+  @moduledoc """
+  Imperial Tons conversion functions
+  """
+
+  @doc """
+  Converts the supplied Imperial Tons value to Milligrams
+  """
+  def to_milligrams(value), do: value * 1_016_046_908.8
+
+  @doc """
+  Converts the supplied Imperial Tons value to Grams
+  """
+  def to_grams(value), do: value * 1_016_046.9088
+
+  @doc """
+  Converts the supplied Imperial Tons value to Kilograms
+  """
+  def to_kilograms(value), do: value * 1016.0469088
+
+  @doc """
+  Converts the supplied Imperial Tons value to Tonnes
+  """
+  def to_tonnes(value), do: value * 1.0160469088
+
+  @doc """
+  Converts the supplied Imperial Tons value to Ounces
+  """
+  def to_ounces(value), do: value * 35840.0
+
+  @doc """
+  Converts the supplied Imperial Tons value to Pounds
+  """
+  def to_pounds(value), do: value * 2240.0
+
+  @doc """
+  Converts the supplied Imperial Tons value to Stones
+  """
+  def to_stones(value), do: value * 160.0
+
+  @doc """
+  Converts the supplied Imperial Tons value to Carats
+  """
+  def to_carats(value), do: value * 5_080_234.544
+
+  @doc """
+  Converts the supplied Imperial Tons value to US Tons
+  """
+  def to_ustons(value), do: value * 1.12
+
+  @doc """
+  Converts the supplied Imperial Tons value to Atomic Mass Units
+  """
+  def to_atomicmassunits(value), do: value * 6.1187774971222325e+29
 end
 
 defmodule PutridParrot.Units.Kilograms do
@@ -125,6 +267,21 @@ defmodule PutridParrot.Units.Kilograms do
   Converts the supplied Kilograms value to Carats
   """
   def to_carats(value), do: value * 5000.0
+
+  @doc """
+  Converts the supplied Kilograms value to US Tons
+  """
+  def to_ustons(value), do: value / 907.18474
+
+  @doc """
+  Converts the supplied Kilograms value to Imperial Tons
+  """
+  def to_imperialtons(value), do: value / 1016.0469088
+
+  @doc """
+  Converts the supplied Kilograms value to Atomic Mass Units
+  """
+  def to_atomicmassunits(value), do: value / 1.66053906892e-27
 end
 
 defmodule PutridParrot.Units.Milligrams do
@@ -166,6 +323,21 @@ defmodule PutridParrot.Units.Milligrams do
   Converts the supplied Milligrams value to Carats
   """
   def to_carats(value), do: value / 200.0
+
+  @doc """
+  Converts the supplied Milligrams value to US Tons
+  """
+  def to_ustons(value), do: value / 907_184_740.0
+
+  @doc """
+  Converts the supplied Milligrams value to Imperial Tons
+  """
+  def to_imperialtons(value), do: value / 1_016_046_908.8
+
+  @doc """
+  Converts the supplied Milligrams value to Atomic Mass Units
+  """
+  def to_atomicmassunits(value), do: value / 1.66053906892e-21
 end
 
 defmodule PutridParrot.Units.Ounces do
@@ -207,6 +379,21 @@ defmodule PutridParrot.Units.Ounces do
   Converts the supplied Ounces value to Carats
   """
   def to_carats(value), do: value / 0.00705479
+
+  @doc """
+  Converts the supplied Ounces value to US Tons
+  """
+  def to_ustons(value), do: value / 32000.0
+
+  @doc """
+  Converts the supplied Ounces value to Imperial Tons
+  """
+  def to_imperialtons(value), do: value / 35840.0
+
+  @doc """
+  Converts the supplied Ounces value to Atomic Mass Units
+  """
+  def to_atomicmassunits(value), do: value * 1.7072481855809801e+25
 end
 
 defmodule PutridParrot.Units.Pounds do
@@ -248,6 +435,21 @@ defmodule PutridParrot.Units.Pounds do
   Converts the supplied Pounds value to Carats
   """
   def to_carats(value), do: value / 0.000440925
+
+  @doc """
+  Converts the supplied Pounds value to US Tons
+  """
+  def to_ustons(value), do: value / 2000.0
+
+  @doc """
+  Converts the supplied Pounds value to Imperial Tons
+  """
+  def to_imperialtons(value), do: value / 2240.0
+
+  @doc """
+  Converts the supplied Pounds value to Atomic Mass Units
+  """
+  def to_atomicmassunits(value), do: value * 2.7315970969295681e+26
 end
 
 defmodule PutridParrot.Units.Stones do
@@ -289,6 +491,21 @@ defmodule PutridParrot.Units.Stones do
   Converts the supplied Stones value to Carats
   """
   def to_carats(value), do: value / 3.1495e-5
+
+  @doc """
+  Converts the supplied Stones value to US Tons
+  """
+  def to_ustons(value), do: value * 0.007
+
+  @doc """
+  Converts the supplied Stones value to Imperial Tons
+  """
+  def to_imperialtons(value), do: value / 160.0
+
+  @doc """
+  Converts the supplied Stones value to Atomic Mass Units
+  """
+  def to_atomicmassunits(value), do: value / 2.614901425574811e-28
 end
 
 defmodule PutridParrot.Units.Tonnes do
@@ -330,4 +547,75 @@ defmodule PutridParrot.Units.Tonnes do
   Converts the supplied Tonnes value to Carats
   """
   def to_carats(value), do: value * 5.0e+6
+
+  @doc """
+  Converts the supplied Tonnes value to US Tons
+  """
+  def to_ustons(value), do: value / 0.90718474
+
+  @doc """
+  Converts the supplied Tonnes value to Imperial Tons
+  """
+  def to_imperialtons(value), do: value / 1.0160469088
+
+  @doc """
+  Converts the supplied Tonnes value to Atomic Mass Units
+  """
+  def to_atomicmassunits(value), do: value / 1.66053906892e-30
+end
+
+defmodule PutridParrot.Units.USTons do
+  @moduledoc """
+  US Tons conversion functions
+  """
+
+  @doc """
+  Converts the supplied US Tons value to Milligrams
+  """
+  def to_milligrams(value), do: value * 907_184_740.0
+
+  @doc """
+  Converts the supplied US Tons value to Grams
+  """
+  def to_grams(value), do: value * 907_184.74
+
+  @doc """
+  Converts the supplied US Tons value to Kilograms
+  """
+  def to_kilograms(value), do: value * 907.18474
+
+  @doc """
+  Converts the supplied US Tons value to Tonnes
+  """
+  def to_tonnes(value), do: value * 0.90718474
+
+  @doc """
+  Converts the supplied US Tons value to Ounces
+  """
+  def to_ounces(value), do: value * 32000.0
+
+  @doc """
+  Converts the supplied US Tons value to Pounds
+  """
+  def to_pounds(value), do: value * 2000.0
+
+  @doc """
+  Converts the supplied US Tons value to Stones
+  """
+  def to_stones(value), do: value / 0.007
+
+  @doc """
+  Converts the supplied US Tons value to Carats
+  """
+  def to_carats(value), do: value * 4_535_923.7
+
+  @doc """
+  Converts the supplied US Tons value to Imperial Tons
+  """
+  def to_imperialtons(value), do: value / 1.12
+
+  @doc """
+  Converts the supplied US Tons value to Atomic Mass Units
+  """
+  def to_atomicmassunits(value), do: value * 5.4631941938591362e+29
 end

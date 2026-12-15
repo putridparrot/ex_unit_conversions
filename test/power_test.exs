@@ -7,6 +7,85 @@
 defmodule PutridParrot.Units.Power do
   use ExUnit.Case
 
+  test "Convert known Btu Per Hour to Mechanical Horse Power" do
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_mechanicalhorsepower(19990.0),
+                    7.856365430655,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_mechanicalhorsepower(12000.0),
+                    4.716177347066,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_mechanicalhorsepower(4219.5),
+                    1.658325859662,
+                    0.01
+  end
+
+  test "Convert known Btu Per Hour to Metric Horse Power" do
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_metrichorsepower(6400.0), 2.55018087944, 0.01
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_metrichorsepower(4219.5), 1.6813262845, 0.01
+
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_metrichorsepower(8125.0),
+                    3.237534319602,
+                    0.01
+  end
+
+  test "Convert known Btu Per Hour to Watts" do
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_watts(7.0), 2.051497491206, 0.01
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_watts(123.4), 36.16497005925, 0.01
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_watts(90.9), 26.64016027866, 0.01
+  end
+
+  test "Convert known Btu Per Hour to Kilowatts" do
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_kilowatts(4219.5), 1.236613380592, 0.01
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_kilowatts(7130.0), 2.089596730328, 0.01
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_kilowatts(6700.0), 1.963576170154, 0.01
+  end
+
+  test "Convert known Btu Per Hour to Megawatts" do
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_megawatts(3.66e+6), 1.07264011683, 0.01
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_megawatts(9.876e+6), 2.894369889021, 0.01
+    assert_in_delta PutridParrot.Units.BtuPerHour.to_megawatts(7.13e+6), 2.089596730328, 0.01
+  end
+
+  test "Convert known Kilowatts to Mechanical Horse Power" do
+    assert_in_delta PutridParrot.Units.Kilowatts.to_mechanicalhorsepower(2.5),
+                    3.352555223988,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Kilowatts.to_mechanicalhorsepower(7.0),
+                    9.387154627165,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Kilowatts.to_mechanicalhorsepower(90.9),
+                    121.8989079442,
+                    0.01
+  end
+
+  test "Convert known Kilowatts to Metric Horse Power" do
+    assert_in_delta PutridParrot.Units.Kilowatts.to_metrichorsepower(90.9), 123.5896050129, 0.01
+    assert_in_delta PutridParrot.Units.Kilowatts.to_metrichorsepower(12.0), 16.31545940765, 0.01
+    assert_in_delta PutridParrot.Units.Kilowatts.to_metrichorsepower(71.3), 96.94102131377, 0.01
+  end
+
+  test "Convert known Kilowatts to Watts" do
+    assert_in_delta PutridParrot.Units.Kilowatts.to_watts(19.99), 19990.0, 0.01
+    assert_in_delta PutridParrot.Units.Kilowatts.to_watts(3.3), 3300.0, 0.01
+    assert_in_delta PutridParrot.Units.Kilowatts.to_watts(2.5), 2500.0, 0.01
+  end
+
+  test "Convert known Kilowatts to Megawatts" do
+    assert_in_delta PutridParrot.Units.Kilowatts.to_megawatts(3300.0), 3.3, 0.01
+    assert_in_delta PutridParrot.Units.Kilowatts.to_megawatts(1500.0), 1.5, 0.01
+    assert_in_delta PutridParrot.Units.Kilowatts.to_megawatts(5080.0), 5.08, 0.01
+  end
+
+  test "Convert known Kilowatts to Btu Per Hour" do
+    assert_in_delta PutridParrot.Units.Kilowatts.to_btuperhour(64.0), 218_377.0645202, 0.01
+    assert_in_delta PutridParrot.Units.Kilowatts.to_btuperhour(36.6), 124_884.3837725, 0.01
+    assert_in_delta PutridParrot.Units.Kilowatts.to_btuperhour(2.5), 8530.35408282, 0.01
+  end
+
   test "Convert known Mechanical Horse Power to Metric Horse Power" do
     assert_in_delta PutridParrot.Units.MechanicalHorsePower.to_metrichorsepower(65.0971),
                     65.9999749,
@@ -21,6 +100,92 @@ defmodule PutridParrot.Units.Power do
                     0.01
   end
 
+  test "Convert known Mechanical Horse Power to Watts" do
+    assert_in_delta PutridParrot.Units.MechanicalHorsePower.to_watts(2.5), 1864.249678956, 0.01
+    assert_in_delta PutridParrot.Units.MechanicalHorsePower.to_watts(150.0), 111_854.9807373, 0.01
+    assert_in_delta PutridParrot.Units.MechanicalHorsePower.to_watts(12.0), 8948.398458987, 0.01
+  end
+
+  test "Convert known Mechanical Horse Power to Kilowatts" do
+    assert_in_delta PutridParrot.Units.MechanicalHorsePower.to_kilowatts(6.7),
+                    4.996189139601,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MechanicalHorsePower.to_kilowatts(333.0),
+                    248.3180572369,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MechanicalHorsePower.to_kilowatts(55.55),
+                    41.4236278664,
+                    0.01
+  end
+
+  test "Convert known Mechanical Horse Power to Megawatts" do
+    assert_in_delta PutridParrot.Units.MechanicalHorsePower.to_megawatts(4500.0),
+                    3.35564942212,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MechanicalHorsePower.to_megawatts(6400.0),
+                    4.772479178127,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MechanicalHorsePower.to_megawatts(1500.0),
+                    1.118549807373,
+                    0.01
+  end
+
+  test "Convert known Mechanical Horse Power to Btu Per Hour" do
+    assert_in_delta PutridParrot.Units.MechanicalHorsePower.to_btuperhour(81.25),
+                    206_735.2281836,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MechanicalHorsePower.to_btuperhour(150.0),
+                    381_665.0366466,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MechanicalHorsePower.to_btuperhour(333.0),
+                    847_296.3813555,
+                    0.01
+  end
+
+  test "Convert known Megawatts to Mechanical Horse Power" do
+    assert_in_delta PutridParrot.Units.Megawatts.to_mechanicalhorsepower(7.89),
+                    10580.6642869,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Megawatts.to_mechanicalhorsepower(8.1),
+                    10862.27892572,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Megawatts.to_mechanicalhorsepower(90.9),
+                    121_898.9079442,
+                    0.01
+  end
+
+  test "Convert known Megawatts to Metric Horse Power" do
+    assert_in_delta PutridParrot.Units.Megawatts.to_metrichorsepower(12.0), 16315.45940765, 0.01
+    assert_in_delta PutridParrot.Units.Megawatts.to_metrichorsepower(333.0), 452_753.9985622, 0.01
+    assert_in_delta PutridParrot.Units.Megawatts.to_metrichorsepower(123.4), 167_777.3075753, 0.01
+  end
+
+  test "Convert known Megawatts to Watts" do
+    assert_in_delta PutridParrot.Units.Megawatts.to_watts(0.45), 450_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Megawatts.to_watts(0.17), 170_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Megawatts.to_watts(0.8125), 812_500.0, 0.01
+  end
+
+  test "Convert known Megawatts to Kilowatts" do
+    assert_in_delta PutridParrot.Units.Megawatts.to_kilowatts(71.3), 71300.0, 0.01
+    assert_in_delta PutridParrot.Units.Megawatts.to_kilowatts(90.9), 90900.0, 0.01
+    assert_in_delta PutridParrot.Units.Megawatts.to_kilowatts(7.89), 7890.0, 0.01
+  end
+
+  test "Convert known Megawatts to Btu Per Hour" do
+    assert_in_delta PutridParrot.Units.Megawatts.to_btuperhour(0.05555), 189_544.4677203, 0.01
+    assert_in_delta PutridParrot.Units.Megawatts.to_btuperhour(0.1999), 682_087.1124623, 0.01
+    assert_in_delta PutridParrot.Units.Megawatts.to_btuperhour(0.081), 276_383.4722834, 0.01
+  end
+
   test "Convert known Metric Horse Power to Mechanical Horse Power" do
     assert_in_delta PutridParrot.Units.MetricHorsePower.to_mechanicalhorsepower(126.734),
                     125.0,
@@ -33,5 +198,59 @@ defmodule PutridParrot.Units.Power do
     assert_in_delta PutridParrot.Units.MetricHorsePower.to_mechanicalhorsepower(425.825),
                     419.9997,
                     0.01
+  end
+
+  test "Convert known Metric Horse Power to Watts" do
+    assert_in_delta PutridParrot.Units.MetricHorsePower.to_watts(2.5), 1838.746875, 0.01
+    assert_in_delta PutridParrot.Units.MetricHorsePower.to_watts(5.08), 3736.33365, 0.01
+    assert_in_delta PutridParrot.Units.MetricHorsePower.to_watts(42.195), 31034.36975625, 0.01
+  end
+
+  test "Convert known Metric Horse Power to Kilowatts" do
+    assert_in_delta PutridParrot.Units.MetricHorsePower.to_kilowatts(17.0), 12.50347875, 0.01
+    assert_in_delta PutridParrot.Units.MetricHorsePower.to_kilowatts(4.5), 3.309744375, 0.01
+    assert_in_delta PutridParrot.Units.MetricHorsePower.to_kilowatts(55.55), 40.8569555625, 0.01
+  end
+
+  test "Convert known Metric Horse Power to Megawatts" do
+    assert_in_delta PutridParrot.Units.MetricHorsePower.to_megawatts(5080.0), 3.73633365, 0.01
+    assert_in_delta PutridParrot.Units.MetricHorsePower.to_megawatts(1999.0), 1.47026200125, 0.01
+    assert_in_delta PutridParrot.Units.MetricHorsePower.to_megawatts(6400.0), 4.707192, 0.01
+  end
+
+  test "Convert known Metric Horse Power to Btu Per Hour" do
+    assert_in_delta PutridParrot.Units.MetricHorsePower.to_btuperhour(123.4), 309_687.836799, 0.01
+    assert_in_delta PutridParrot.Units.MetricHorsePower.to_btuperhour(3.3), 8281.765489762, 0.01
+    assert_in_delta PutridParrot.Units.MetricHorsePower.to_btuperhour(64.0), 160_616.0579833, 0.01
+  end
+
+  test "Convert known Watts to Mechanical Horse Power" do
+    assert_in_delta PutridParrot.Units.Watts.to_mechanicalhorsepower(812.5), 1.089580447796, 0.01
+    assert_in_delta PutridParrot.Units.Watts.to_mechanicalhorsepower(6400.0), 8.582541373408, 0.01
+    assert_in_delta PutridParrot.Units.Watts.to_mechanicalhorsepower(987.6), 1.324393415684, 0.01
+  end
+
+  test "Convert known Watts to Metric Horse Power" do
+    assert_in_delta PutridParrot.Units.Watts.to_metrichorsepower(1200.0), 1.631545940765, 0.01
+    assert_in_delta PutridParrot.Units.Watts.to_metrichorsepower(5080.0), 6.906877815904, 0.01
+    assert_in_delta PutridParrot.Units.Watts.to_metrichorsepower(3660.0), 4.976215119332, 0.01
+  end
+
+  test "Convert known Watts to Kilowatts" do
+    assert_in_delta PutridParrot.Units.Watts.to_kilowatts(7000.0), 7.0, 0.01
+    assert_in_delta PutridParrot.Units.Watts.to_kilowatts(3660.0), 3.66, 0.01
+    assert_in_delta PutridParrot.Units.Watts.to_kilowatts(1100.0), 1.1, 0.01
+  end
+
+  test "Convert known Watts to Megawatts" do
+    assert_in_delta PutridParrot.Units.Watts.to_megawatts(1.2e+6), 1.2, 0.01
+    assert_in_delta PutridParrot.Units.Watts.to_megawatts(6.4e+6), 6.4, 0.01
+    assert_in_delta PutridParrot.Units.Watts.to_megawatts(9.09e+6), 9.09, 0.01
+  end
+
+  test "Convert known Watts to Btu Per Hour" do
+    assert_in_delta PutridParrot.Units.Watts.to_btuperhour(150.0), 511.8212449692, 0.01
+    assert_in_delta PutridParrot.Units.Watts.to_btuperhour(3.3), 11.26006738932, 0.01
+    assert_in_delta PutridParrot.Units.Watts.to_btuperhour(6.7), 22.86134894196, 0.01
   end
 end

@@ -103,7 +103,7 @@ defmodule PutridParrot.Units.Calories do
   @doc """
   Converts the supplied Calories value to Electronvolts
   """
-  def to_electronvolts(value), do: value * 2.6131936951817e+19
+  def to_electronvolts(value), do: value * 2.6114473967543831e+19
 end
 
 defmodule PutridParrot.Units.Electronvolts do
@@ -119,7 +119,7 @@ defmodule PutridParrot.Units.Electronvolts do
   @doc """
   Converts the supplied Electronvolts value to Kilocalories
   """
-  def to_kilocalories(value), do: value / 26_131_952_998_320_305_078_272.00
+  def to_kilocalories(value), do: value / 2.6114473967543831e+22
 
   @doc """
   Converts the supplied Electronvolts value to Joules
@@ -134,12 +134,12 @@ defmodule PutridParrot.Units.Electronvolts do
   @doc """
   Converts the supplied Electronvolts value to Calories
   """
-  def to_calories(value), do: value / 2.6131936951817e+19
+  def to_calories(value), do: value / 2.6114473967543831e+19
 
   @doc """
   Converts the supplied Electronvolts value to US Therms
   """
-  def to_ustherms(value), do: value / 6.5835660010911e+26
+  def to_ustherms(value), do: value / 6.5835687377775102e+26
 
   @doc """
   Converts the supplied Electronvolts value to Watt Hours
@@ -190,7 +190,7 @@ defmodule PutridParrot.Units.FootPounds do
   @doc """
   Converts the supplied Foot Pounds value to US Therms
   """
-  def to_ustherms(value), do: value / 77_816_937.099186
+  def to_ustherms(value), do: value / 77_798_350.530625661
 
   @doc """
   Converts the supplied Foot Pounds value to Watt Hours
@@ -307,7 +307,7 @@ defmodule PutridParrot.Units.Kilocalories do
   @doc """
   Converts the supplied Kilocalories value to Electronvolts
   """
-  def to_electronvolts(value), do: value * 26_131_952_998_320_305_078_272.00
+  def to_electronvolts(value), do: value * 2.6114473967543831e+22
 end
 
 defmodule PutridParrot.Units.Kilojoules do
@@ -338,7 +338,7 @@ defmodule PutridParrot.Units.Kilojoules do
   @doc """
   Converts the supplied Kilojoules value to US Therms
   """
-  def to_ustherms(value), do: value / 105_480.04
+  def to_ustherms(value), do: value / 105_480.4
 
   @doc """
   Converts the supplied Kilojoules value to Watt Hours
@@ -420,7 +420,7 @@ defmodule PutridParrot.Units.USTherms do
   @doc """
   Converts the supplied US Therms value to Kilojoules
   """
-  def to_kilojoules(value), do: value * 105_480.04
+  def to_kilojoules(value), do: value * 105_480.4
 
   @doc """
   Converts the supplied US Therms value to Kilocalories
@@ -455,12 +455,12 @@ defmodule PutridParrot.Units.USTherms do
   @doc """
   Converts the supplied US Therms value to Foot Pounds
   """
-  def to_footpounds(value), do: value * 77_816_937.099186
+  def to_footpounds(value), do: value * 77_798_350.530625661
 
   @doc """
   Converts the supplied US Therms value to Electronvolts
   """
-  def to_electronvolts(value), do: value * 6.5835660010911e+26
+  def to_electronvolts(value), do: value * 6.5835687377775102e+26
 end
 
 defmodule PutridParrot.Units.WattHours do

@@ -12,22 +12,22 @@ defmodule PutridParrot.Units.Centuries do
   @doc """
   Converts the supplied Centuries value to Nanoseconds
   """
-  def to_nanoseconds(value), do: value * 3.154e+18
+  def to_nanoseconds(value), do: value * 3.1536e+18
 
   @doc """
   Converts the supplied Centuries value to Microseconds
   """
-  def to_microseconds(value), do: value * 3.154e+15
+  def to_microseconds(value), do: value * 3_153_600_000_000_000.0
 
   @doc """
   Converts the supplied Centuries value to Milliseconds
   """
-  def to_milliseconds(value), do: value * 3.154e+12
+  def to_milliseconds(value), do: value * 3_153_600_000_000.0
 
   @doc """
   Converts the supplied Centuries value to Seconds
   """
-  def to_seconds(value), do: value * 3.154e+9
+  def to_seconds(value), do: value * 3_153_600_000.0
 
   @doc """
   Converts the supplied Centuries value to Minutes
@@ -47,7 +47,7 @@ defmodule PutridParrot.Units.Centuries do
   @doc """
   Converts the supplied Centuries value to Weeks
   """
-  def to_weeks(value), do: value * 5214.29
+  def to_weeks(value), do: value * 5214.2857142857143
 
   @doc """
   Converts the supplied Centuries value to Months
@@ -108,7 +108,7 @@ defmodule PutridParrot.Units.Days do
   @doc """
   Converts the supplied Days value to Months
   """
-  def to_months(value), do: value / 30.4167
+  def to_months(value), do: value / 30.416666666666667
 
   @doc """
   Converts the supplied Days value to Years
@@ -134,22 +134,22 @@ defmodule PutridParrot.Units.Decades do
   @doc """
   Converts the supplied Decades value to Nanoseconds
   """
-  def to_nanoseconds(value), do: value * 3.154e+17
+  def to_nanoseconds(value), do: value * 315_360_000_000_000_000.0
 
   @doc """
   Converts the supplied Decades value to Microseconds
   """
-  def to_microseconds(value), do: value * 3.154e+14
+  def to_microseconds(value), do: value * 315_360_000_000_000.0
 
   @doc """
   Converts the supplied Decades value to Milliseconds
   """
-  def to_milliseconds(value), do: value * 3.154e+11
+  def to_milliseconds(value), do: value * 315_360_000_000.0
 
   @doc """
   Converts the supplied Decades value to Seconds
   """
-  def to_seconds(value), do: value * 3.154e+8
+  def to_seconds(value), do: value * 315_360_000.0
 
   @doc """
   Converts the supplied Decades value to Minutes
@@ -169,7 +169,7 @@ defmodule PutridParrot.Units.Decades do
   @doc """
   Converts the supplied Decades value to Weeks
   """
-  def to_weeks(value), do: value * 521.429
+  def to_weeks(value), do: value * 521.42857142857143
 
   @doc """
   Converts the supplied Decades value to Months
@@ -230,7 +230,7 @@ defmodule PutridParrot.Units.Hours do
   @doc """
   Converts the supplied Hours value to Months
   """
-  def to_months(value), do: value / 730.001
+  def to_months(value), do: value / 730.0
 
   @doc """
   Converts the supplied Hours value to Years
@@ -291,22 +291,22 @@ defmodule PutridParrot.Units.Microseconds do
   @doc """
   Converts the supplied Microseconds value to Months
   """
-  def to_months(value), do: value / 2_629_746_000_000.0
+  def to_months(value), do: value / 2.628e+12
 
   @doc """
   Converts the supplied Microseconds value to Years
   """
-  def to_years(value), do: value / 3.154e+13
+  def to_years(value), do: value / 31_536_000_000_000.0
 
   @doc """
   Converts the supplied Microseconds value to Decades
   """
-  def to_decades(value), do: value / 3.154e+14
+  def to_decades(value), do: value / 315_360_000_000_000.0
 
   @doc """
   Converts the supplied Microseconds value to Centuries
   """
-  def to_centuries(value), do: value / 3.154e+15
+  def to_centuries(value), do: value / 3_153_600_000_000_000.0
 end
 
 defmodule PutridParrot.Units.Milliseconds do
@@ -352,22 +352,22 @@ defmodule PutridParrot.Units.Milliseconds do
   @doc """
   Converts the supplied Milliseconds value to Months
   """
-  def to_months(value), do: value / 2_629_746_000.0
+  def to_months(value), do: value / 2.628e+9
 
   @doc """
   Converts the supplied Milliseconds value to Years
   """
-  def to_years(value), do: value / 31_556_952_000.0
+  def to_years(value), do: value / 31_536_000_000.0
 
   @doc """
   Converts the supplied Milliseconds value to Decades
   """
-  def to_decades(value), do: value / 3.154e+11
+  def to_decades(value), do: value / 315_360_000_000.0
 
   @doc """
   Converts the supplied Milliseconds value to Centuries
   """
-  def to_centuries(value), do: value / 3.154e+12
+  def to_centuries(value), do: value / 3_153_600_000_000.0
 end
 
 defmodule PutridParrot.Units.Minutes do
@@ -439,17 +439,17 @@ defmodule PutridParrot.Units.Months do
   @doc """
   Converts the supplied Months value to Nanoseconds
   """
-  def to_nanoseconds(value), do: value * 2_629_746_000_000_000.0
+  def to_nanoseconds(value), do: value * 2.628e+15
 
   @doc """
   Converts the supplied Months value to Microseconds
   """
-  def to_microseconds(value), do: value * 2_629_746_000_000.0
+  def to_microseconds(value), do: value * 2.628e+12
 
   @doc """
   Converts the supplied Months value to Milliseconds
   """
-  def to_milliseconds(value), do: value * 2_629_746_000.0
+  def to_milliseconds(value), do: value * 2.628e+9
 
   @doc """
   Converts the supplied Months value to Seconds
@@ -464,17 +464,17 @@ defmodule PutridParrot.Units.Months do
   @doc """
   Converts the supplied Months value to Hours
   """
-  def to_hours(value), do: value * 730.001
+  def to_hours(value), do: value * 730.0
 
   @doc """
   Converts the supplied Months value to Days
   """
-  def to_days(value), do: value * 30.4167
+  def to_days(value), do: value * 30.416666666666667
 
   @doc """
   Converts the supplied Months value to Weeks
   """
-  def to_weeks(value), do: value * 4.34524
+  def to_weeks(value), do: value * 4.3452380952380952
 
   @doc """
   Converts the supplied Months value to Years
@@ -535,22 +535,22 @@ defmodule PutridParrot.Units.Nanoseconds do
   @doc """
   Converts the supplied Nanoseconds value to Months
   """
-  def to_months(value), do: value / 2_629_746_000_000_000.0
+  def to_months(value), do: value / 2.628e+15
 
   @doc """
   Converts the supplied Nanoseconds value to Years
   """
-  def to_years(value), do: value / 3.154e+16
+  def to_years(value), do: value / 31_536_000_000_000_000.0
 
   @doc """
   Converts the supplied Nanoseconds value to Decades
   """
-  def to_decades(value), do: value / 3.154e+17
+  def to_decades(value), do: value / 315_360_000_000_000_000.0
 
   @doc """
   Converts the supplied Nanoseconds value to Centuries
   """
-  def to_centuries(value), do: value / 3.154e+18
+  def to_centuries(value), do: value / 3.1536e+18
 end
 
 defmodule PutridParrot.Units.Seconds do
@@ -606,12 +606,12 @@ defmodule PutridParrot.Units.Seconds do
   @doc """
   Converts the supplied Seconds value to Decades
   """
-  def to_decades(value), do: value / 3.154e+8
+  def to_decades(value), do: value / 315_360_000.0
 
   @doc """
   Converts the supplied Seconds value to Centuries
   """
-  def to_centuries(value), do: value / 3.154e+9
+  def to_centuries(value), do: value / 3_153_600_000.0
 end
 
 defmodule PutridParrot.Units.Weeks do
@@ -657,22 +657,22 @@ defmodule PutridParrot.Units.Weeks do
   @doc """
   Converts the supplied Weeks value to Months
   """
-  def to_months(value), do: value / 4.34524
+  def to_months(value), do: value / 4.3452380952380952
 
   @doc """
   Converts the supplied Weeks value to Years
   """
-  def to_years(value), do: value / 52.143
+  def to_years(value), do: value / 52.142857142857143
 
   @doc """
   Converts the supplied Weeks value to Decades
   """
-  def to_decades(value), do: value / 521.429
+  def to_decades(value), do: value / 521.42857142857143
 
   @doc """
   Converts the supplied Weeks value to Centuries
   """
-  def to_centuries(value), do: value / 5214.29
+  def to_centuries(value), do: value / 5214.2857142857143
 end
 
 defmodule PutridParrot.Units.Years do
@@ -683,17 +683,17 @@ defmodule PutridParrot.Units.Years do
   @doc """
   Converts the supplied Years value to Nanoseconds
   """
-  def to_nanoseconds(value), do: value * 3.154e+16
+  def to_nanoseconds(value), do: value * 31_536_000_000_000_000.0
 
   @doc """
   Converts the supplied Years value to Microseconds
   """
-  def to_microseconds(value), do: value * 3.154e+13
+  def to_microseconds(value), do: value * 31_536_000_000_000.0
 
   @doc """
   Converts the supplied Years value to Milliseconds
   """
-  def to_milliseconds(value), do: value * 31_556_952_000.0
+  def to_milliseconds(value), do: value * 31_536_000_000.0
 
   @doc """
   Converts the supplied Years value to Seconds
@@ -718,7 +718,7 @@ defmodule PutridParrot.Units.Years do
   @doc """
   Converts the supplied Years value to Weeks
   """
-  def to_weeks(value), do: value * 52.143
+  def to_weeks(value), do: value * 52.142857142857143
 
   @doc """
   Converts the supplied Years value to Months

@@ -87,7 +87,7 @@ defmodule PutridParrot.Units.CubicFeet do
   @doc """
   Converts the supplied Cubic Feet value to US Cups
   """
-  def to_uscups(value), do: value * 117.987
+  def to_uscups(value), do: value * 119.68831168831169
 
   @doc """
   Converts the supplied Cubic Feet value to Cubic Metres
@@ -188,7 +188,7 @@ defmodule PutridParrot.Units.CubicInches do
   @doc """
   Converts the supplied Cubic Inches value to US Cups
   """
-  def to_uscups(value), do: value / 14.6457
+  def to_uscups(value), do: value / 14.4375
 
   @doc """
   Converts the supplied Cubic Inches value to Cubic Metres
@@ -289,7 +289,7 @@ defmodule PutridParrot.Units.CubicMetres do
   @doc """
   Converts the supplied Cubic Metres value to US Cups
   """
-  def to_uscups(value), do: value * 4166.67
+  def to_uscups(value), do: value / 0.0002365882365
 
   @doc """
   Converts the supplied Cubic Metres value to Cubic Feet
@@ -895,7 +895,7 @@ defmodule PutridParrot.Units.OilBarrels do
   @doc """
   Converts the supplied Oil Barrels value to US Cups
   """
-  def to_uscups(value), do: value * 662.447
+  def to_uscups(value), do: value * 672.0
 
   @doc """
   Converts the supplied Oil Barrels value to Cubic Metres
@@ -1400,22 +1400,22 @@ defmodule PutridParrot.Units.USCups do
   @doc """
   Converts the supplied US Cups value to Cubic Metres
   """
-  def to_cubicmetres(value), do: value / 4166.67
+  def to_cubicmetres(value), do: value * 0.0002365882365
 
   @doc """
   Converts the supplied US Cups value to Cubic Feet
   """
-  def to_cubicfeet(value), do: value / 117.987
+  def to_cubicfeet(value), do: value / 119.68831168831169
 
   @doc """
   Converts the supplied US Cups value to Cubic Inches
   """
-  def to_cubicinches(value), do: value * 14.6457
+  def to_cubicinches(value), do: value * 14.4375
 
   @doc """
   Converts the supplied US Cups value to Oil Barrels
   """
-  def to_oilbarrels(value), do: value / 662.447
+  def to_oilbarrels(value), do: value / 672.0
 end
 
 defmodule PutridParrot.Units.USFluidOunces do
