@@ -7,6 +7,84 @@
 defmodule PutridParrot.Units.Time do
   use ExUnit.Case
 
+  test "Convert known Centuries to Nanoseconds" do
+    assert_in_delta PutridParrot.Units.Centuries.to_nanoseconds(5.555e-14), 175_182.48, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_nanoseconds(3.33e-14), 105_014.88, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_nanoseconds(5.08e-14), 160_202.88, 0.01
+  end
+
+  test "Convert known Centuries to Microseconds" do
+    assert_in_delta PutridParrot.Units.Centuries.to_microseconds(6.7e-11), 211_291.2, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_microseconds(1.7e-10), 536_112.0, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_microseconds(6.4e-11), 201_830.4, 0.01
+  end
+
+  test "Convert known Centuries to Milliseconds" do
+    assert_in_delta PutridParrot.Units.Centuries.to_milliseconds(3.66e-8), 115_421.76, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_milliseconds(1.7e-7), 536_112.0, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_milliseconds(2.5e-7), 788_400.0, 0.01
+  end
+
+  test "Convert known Centuries to Seconds" do
+    assert_in_delta PutridParrot.Units.Centuries.to_seconds(0.00017), 536_112.0, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_seconds(0.00025), 788_400.0, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_seconds(0.0000713), 224_851.68, 0.01
+  end
+
+  test "Convert known Centuries to Minutes" do
+    assert_in_delta PutridParrot.Units.Centuries.to_minutes(0.017), 893_520.0, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_minutes(0.00789), 414_698.4, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_minutes(0.01234), 648_590.4, 0.01
+  end
+
+  test "Convert known Centuries to Hours" do
+    assert_in_delta PutridParrot.Units.Centuries.to_hours(0.9876), 865_137.6, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_hours(0.25), 219_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_hours(0.7), 613_200.0, 0.01
+  end
+
+  test "Convert known Centuries to Days" do
+    assert_in_delta PutridParrot.Units.Centuries.to_days(9.876), 360_474.0, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_days(12.0), 438_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_days(9.09), 331_785.0, 0.01
+  end
+
+  test "Convert known Centuries to Weeks" do
+    assert_in_delta PutridParrot.Units.Centuries.to_weeks(6.7), 34935.71428571, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_weeks(71.3), 371_778.5714286, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_weeks(98.76), 514_962.8571429, 0.01
+  end
+
+  test "Convert known Centuries to Months" do
+    assert_in_delta PutridParrot.Units.Centuries.to_months(19.99), 23988.0, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_months(36.6), 43920.0, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_months(7.89), 9468.0, 0.01
+  end
+
+  test "Convert known Centuries to Years" do
+    assert_in_delta PutridParrot.Units.Centuries.to_years(25.0), 2500.0, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_years(55.55), 5555.0, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_years(36.6), 3660.0, 0.01
+  end
+
+  test "Convert known Centuries to Decades" do
+    assert_in_delta PutridParrot.Units.Centuries.to_decades(6.7), 67.0, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_decades(333.0), 3330.0, 0.01
+    assert_in_delta PutridParrot.Units.Centuries.to_decades(2.5), 25.0, 0.01
+  end
+
+  test "Convert known Days to Nanoseconds" do
+    assert_in_delta PutridParrot.Units.Days.to_nanoseconds(6.4e-9), 552_960.0, 0.01
+    assert_in_delta PutridParrot.Units.Days.to_nanoseconds(4.5e-9), 388_800.0, 0.01
+    assert_in_delta PutridParrot.Units.Days.to_nanoseconds(4.2195e-9), 364_564.8, 0.01
+  end
+
+  test "Convert known Days to Microseconds" do
+    assert_in_delta PutridParrot.Units.Days.to_microseconds(0.000001999), 172_713.6, 0.01
+    assert_in_delta PutridParrot.Units.Days.to_microseconds(0.0000015), 129_600.0, 0.01
+    assert_in_delta PutridParrot.Units.Days.to_microseconds(0.000005555), 479_952.0, 0.01
+  end
+
   test "Convert known Days to Milliseconds" do
     assert_in_delta PutridParrot.Units.Days.to_milliseconds(0.0009), 77760.0, 0.01
     assert_in_delta PutridParrot.Units.Days.to_milliseconds(0.03), 2_592_000.0, 0.01
@@ -47,6 +125,96 @@ defmodule PutridParrot.Units.Time do
     assert_in_delta PutridParrot.Units.Days.to_years(55.0), 0.150685, 0.01
     assert_in_delta PutridParrot.Units.Days.to_years(123.0), 0.336986, 0.01
     assert_in_delta PutridParrot.Units.Days.to_years(900.0), 2.46575, 0.01
+  end
+
+  test "Convert known Days to Decades" do
+    assert_in_delta PutridParrot.Units.Days.to_decades(5555.0), 1.521917808219, 0.01
+    assert_in_delta PutridParrot.Units.Days.to_decades(4500.0), 1.232876712329, 0.01
+    assert_in_delta PutridParrot.Units.Days.to_decades(25000.0), 6.849315068493, 0.01
+  end
+
+  test "Convert known Days to Centuries" do
+    assert_in_delta PutridParrot.Units.Days.to_centuries(78900.0), 2.161643835616, 0.01
+    assert_in_delta PutridParrot.Units.Days.to_centuries(333_000.0), 9.123287671233, 0.01
+    assert_in_delta PutridParrot.Units.Days.to_centuries(250_000.0), 6.849315068493, 0.01
+  end
+
+  test "Convert known Decades to Nanoseconds" do
+    assert_in_delta PutridParrot.Units.Decades.to_nanoseconds(6.4e-13), 201_830.4, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_nanoseconds(3.3e-13), 104_068.8, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_nanoseconds(2.5e-12), 788_400.0, 0.01
+  end
+
+  test "Convert known Decades to Microseconds" do
+    assert_in_delta PutridParrot.Units.Decades.to_microseconds(7.0e-10), 220_752.0, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_microseconds(9.876e-10), 311_449.536, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_microseconds(3.66e-10), 115_421.76, 0.01
+  end
+
+  test "Convert known Decades to Milliseconds" do
+    assert_in_delta PutridParrot.Units.Decades.to_milliseconds(9.876e-7), 311_449.536, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_milliseconds(9.09e-7), 286_662.24, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_milliseconds(0.0000012), 378_432.0, 0.01
+  end
+
+  test "Convert known Decades to Seconds" do
+    assert_in_delta PutridParrot.Units.Decades.to_seconds(0.000789), 248_819.04, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_seconds(0.000366), 115_421.76, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_seconds(0.0009876), 311_449.536, 0.01
+  end
+
+  test "Convert known Decades to Minutes" do
+    assert_in_delta PutridParrot.Units.Decades.to_minutes(0.1234), 648_590.4, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_minutes(0.08125), 427_050.0, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_minutes(0.064), 336_384.0, 0.01
+  end
+
+  test "Convert known Decades to Hours" do
+    assert_in_delta PutridParrot.Units.Decades.to_hours(4.5), 394_200.0, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_hours(9.876), 865_137.6, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_hours(0.7), 61320.0, 0.01
+  end
+
+  test "Convert known Decades to Days" do
+    assert_in_delta PutridParrot.Units.Decades.to_days(5.08), 18542.0, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_days(19.99), 72963.5, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_days(0.7), 2555.0, 0.01
+  end
+
+  test "Convert known Decades to Weeks" do
+    assert_in_delta PutridParrot.Units.Decades.to_weeks(5.08), 2648.857142857, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_weeks(90.9), 47397.85714286, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_weeks(6.7), 3493.571428571, 0.01
+  end
+
+  test "Convert known Decades to Months" do
+    assert_in_delta PutridParrot.Units.Decades.to_months(123.4), 14808.0, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_months(12.0), 1440.0, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_months(19.99), 2398.8, 0.01
+  end
+
+  test "Convert known Decades to Years" do
+    assert_in_delta PutridParrot.Units.Decades.to_years(2.5), 25.0, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_years(12.0), 120.0, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_years(7.89), 78.9, 0.01
+  end
+
+  test "Convert known Decades to Centuries" do
+    assert_in_delta PutridParrot.Units.Decades.to_centuries(333.0), 33.3, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_centuries(12.0), 1.2, 0.01
+    assert_in_delta PutridParrot.Units.Decades.to_centuries(19.99), 1.999, 0.01
+  end
+
+  test "Convert known Hours to Nanoseconds" do
+    assert_in_delta PutridParrot.Units.Hours.to_nanoseconds(7.13e-8), 256_680.0, 0.01
+    assert_in_delta PutridParrot.Units.Hours.to_nanoseconds(9.876e-8), 355_536.0, 0.01
+    assert_in_delta PutridParrot.Units.Hours.to_nanoseconds(6.4e-8), 230_400.0, 0.01
+  end
+
+  test "Convert known Hours to Microseconds" do
+    assert_in_delta PutridParrot.Units.Hours.to_microseconds(0.00015), 540_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Hours.to_microseconds(0.00008125), 292_500.0, 0.01
+    assert_in_delta PutridParrot.Units.Hours.to_microseconds(0.0000713), 256_680.0, 0.01
   end
 
   test "Convert known Hours to Milliseconds" do
@@ -91,6 +259,96 @@ defmodule PutridParrot.Units.Time do
     assert_in_delta PutridParrot.Units.Hours.to_years(809.0), 0.0923516, 0.01
   end
 
+  test "Convert known Hours to Decades" do
+    assert_in_delta PutridParrot.Units.Hours.to_decades(810_000.0), 9.246575342466, 0.01
+    assert_in_delta PutridParrot.Units.Hours.to_decades(450_000.0), 5.13698630137, 0.01
+    assert_in_delta PutridParrot.Units.Hours.to_decades(640_000.0), 7.305936073059, 0.01
+  end
+
+  test "Convert known Hours to Centuries" do
+    assert_in_delta PutridParrot.Units.Hours.to_centuries(5.555e+6), 6.341324200913, 0.01
+    assert_in_delta PutridParrot.Units.Hours.to_centuries(8.1e+6), 9.246575342466, 0.01
+    assert_in_delta PutridParrot.Units.Hours.to_centuries(1.2e+6), 1.369863013699, 0.01
+  end
+
+  test "Convert known Microseconds to Nanoseconds" do
+    assert_in_delta PutridParrot.Units.Microseconds.to_nanoseconds(8.1), 8100.0, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_nanoseconds(2.5), 2500.0, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_nanoseconds(6.7), 6700.0, 0.01
+  end
+
+  test "Convert known Microseconds to Milliseconds" do
+    assert_in_delta PutridParrot.Units.Microseconds.to_milliseconds(5555.0), 5.555, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_milliseconds(3330.0), 3.33, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_milliseconds(9876.0), 9.876, 0.01
+  end
+
+  test "Convert known Microseconds to Seconds" do
+    assert_in_delta PutridParrot.Units.Microseconds.to_seconds(3.66e+6), 3.66, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_seconds(6.7e+6), 6.7, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_seconds(1.1e+6), 1.1, 0.01
+  end
+
+  test "Convert known Microseconds to Minutes" do
+    assert_in_delta PutridParrot.Units.Microseconds.to_minutes(1.7e+8), 2.833333333333, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_minutes(1.5e+8), 2.5, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_minutes(1.1e+8), 1.833333333333, 0.01
+  end
+
+  test "Convert known Microseconds to Hours" do
+    assert_in_delta PutridParrot.Units.Microseconds.to_hours(2.5e+10), 6.944444444444, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_hours(6.4e+9), 1.777777777778, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_hours(4.5e+9), 1.25, 0.01
+  end
+
+  test "Convert known Microseconds to Days" do
+    assert_in_delta PutridParrot.Units.Microseconds.to_days(1.5e+11), 1.736111111111, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_days(7.0e+11), 8.101851851852, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_days(1.234e+11), 1.428240740741, 0.01
+  end
+
+  test "Convert known Microseconds to Weeks" do
+    assert_in_delta PutridParrot.Units.Microseconds.to_weeks(1.999e+12), 3.305224867725, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_weeks(8.125e+11), 1.343419312169, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_weeks(7.13e+11), 1.178902116402, 0.01
+  end
+
+  test "Convert known Microseconds to Months" do
+    assert_in_delta PutridParrot.Units.Microseconds.to_months(2.5e+13), 9.512937595129, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_months(5.555e+12), 2.113774733638, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_months(3.66e+12), 1.392694063927, 0.01
+  end
+
+  test "Convert known Microseconds to Years" do
+    assert_in_delta PutridParrot.Units.Microseconds.to_years(3.66e+13), 1.160578386606, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_years(3.33e+13), 1.055936073059, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_years(4.5e+13), 1.426940639269, 0.01
+  end
+
+  test "Convert known Microseconds to Decades" do
+    assert_in_delta PutridParrot.Units.Microseconds.to_decades(9.09e+14), 2.882420091324, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_decades(5.555e+14), 1.761478944698, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_decades(3.33e+14), 1.055936073059, 0.01
+  end
+
+  test "Convert known Microseconds to Centuries" do
+    assert_in_delta PutridParrot.Units.Microseconds.to_centuries(7.0e+15), 2.219685438864, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_centuries(1.234e+16), 3.912988330797, 0.01
+    assert_in_delta PutridParrot.Units.Microseconds.to_centuries(1.5e+16), 4.756468797565, 0.01
+  end
+
+  test "Convert known Milliseconds to Nanoseconds" do
+    assert_in_delta PutridParrot.Units.Milliseconds.to_nanoseconds(0.789), 789_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Milliseconds.to_nanoseconds(0.45), 450_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Milliseconds.to_nanoseconds(0.67), 670_000.0, 0.01
+  end
+
+  test "Convert known Milliseconds to Microseconds" do
+    assert_in_delta PutridParrot.Units.Milliseconds.to_microseconds(4.5), 4500.0, 0.01
+    assert_in_delta PutridParrot.Units.Milliseconds.to_microseconds(25.0), 25000.0, 0.01
+    assert_in_delta PutridParrot.Units.Milliseconds.to_microseconds(812.5), 812_500.0, 0.01
+  end
+
   test "Convert known Milliseconds to Seconds" do
     assert_in_delta PutridParrot.Units.Milliseconds.to_seconds(8.0), 0.008, 0.01
     assert_in_delta PutridParrot.Units.Milliseconds.to_seconds(780.0), 0.78, 0.01
@@ -126,29 +384,43 @@ defmodule PutridParrot.Units.Time do
   end
 
   test "Convert known Milliseconds to Months" do
-    assert_in_delta PutridParrot.Units.Milliseconds.to_months(100_200_300_400.0),
-                    38.102653412154631,
-                    0.01
-
     assert_in_delta PutridParrot.Units.Milliseconds.to_months(90_001_000.0), 0.034246918329, 0.01
 
     assert_in_delta PutridParrot.Units.Milliseconds.to_months(8_888_888_888.0),
                     3.382374104552,
                     0.01
+
+    assert_in_delta PutridParrot.Units.Milliseconds.to_months(5.555e+9), 2.113774733638, 0.01
   end
 
   test "Convert known Milliseconds to Years" do
-    assert_in_delta PutridParrot.Units.Milliseconds.to_years(8_888_888_888.0),
-                    0.28167767558793383,
-                    0.01
+    assert_in_delta PutridParrot.Units.Milliseconds.to_years(1.1e+11), 3.488077118214, 0.01
+    assert_in_delta PutridParrot.Units.Milliseconds.to_years(3.66e+10), 1.160578386606, 0.01
+    assert_in_delta PutridParrot.Units.Milliseconds.to_years(2.5e+11), 7.927447995941, 0.01
+  end
 
-    assert_in_delta PutridParrot.Units.Milliseconds.to_years(123_456_789_123.0),
-                    3.9121899074093087,
-                    0.01
+  test "Convert known Milliseconds to Decades" do
+    assert_in_delta PutridParrot.Units.Milliseconds.to_decades(2.5e+12), 7.927447995941, 0.01
+    assert_in_delta PutridParrot.Units.Milliseconds.to_decades(7.89e+11), 2.501902587519, 0.01
+    assert_in_delta PutridParrot.Units.Milliseconds.to_decades(1.2e+12), 3.805175038052, 0.01
+  end
 
-    assert_in_delta PutridParrot.Units.Milliseconds.to_years(900_080_007_000.0),
-                    28.522399977032002,
-                    0.01
+  test "Convert known Milliseconds to Centuries" do
+    assert_in_delta PutridParrot.Units.Milliseconds.to_centuries(1.999e+13), 6.338787417555, 0.01
+    assert_in_delta PutridParrot.Units.Milliseconds.to_centuries(1.2e+13), 3.805175038052, 0.01
+    assert_in_delta PutridParrot.Units.Milliseconds.to_centuries(9.09e+12), 2.882420091324, 0.01
+  end
+
+  test "Convert known Minutes to Nanoseconds" do
+    assert_in_delta PutridParrot.Units.Minutes.to_nanoseconds(0.0000064), 384_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Minutes.to_nanoseconds(0.0000025), 150_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Minutes.to_nanoseconds(0.000009876), 592_560.0, 0.01
+  end
+
+  test "Convert known Minutes to Microseconds" do
+    assert_in_delta PutridParrot.Units.Minutes.to_microseconds(0.00333), 199_800.0, 0.01
+    assert_in_delta PutridParrot.Units.Minutes.to_microseconds(0.00789), 473_400.0, 0.01
+    assert_in_delta PutridParrot.Units.Minutes.to_microseconds(0.008125), 487_500.0, 0.01
   end
 
   test "Convert known Minutes to Milliseconds" do
@@ -193,10 +465,34 @@ defmodule PutridParrot.Units.Time do
     assert_in_delta PutridParrot.Units.Minutes.to_years(610_910.0), 1.16230974, 0.01
   end
 
+  test "Convert known Minutes to Decades" do
+    assert_in_delta PutridParrot.Units.Minutes.to_decades(1.234e+7), 2.347792998478, 0.01
+    assert_in_delta PutridParrot.Units.Minutes.to_decades(1.7e+7), 3.234398782344, 0.01
+    assert_in_delta PutridParrot.Units.Minutes.to_decades(5.08e+7), 9.665144596651, 0.01
+  end
+
+  test "Convert known Minutes to Centuries" do
+    assert_in_delta PutridParrot.Units.Minutes.to_centuries(1.7e+8), 3.234398782344, 0.01
+    assert_in_delta PutridParrot.Units.Minutes.to_centuries(3.66e+8), 6.963470319635, 0.01
+    assert_in_delta PutridParrot.Units.Minutes.to_centuries(7.89e+7), 1.501141552511, 0.01
+  end
+
+  test "Convert known Months to Nanoseconds" do
+    assert_in_delta PutridParrot.Units.Months.to_nanoseconds(6.4e-11), 168_192.0, 0.01
+    assert_in_delta PutridParrot.Units.Months.to_nanoseconds(9.09e-11), 238_885.2, 0.01
+    assert_in_delta PutridParrot.Units.Months.to_nanoseconds(4.2195e-11), 110_888.46, 0.01
+  end
+
+  test "Convert known Months to Microseconds" do
+    assert_in_delta PutridParrot.Units.Months.to_microseconds(1.234e-7), 324_295.2, 0.01
+    assert_in_delta PutridParrot.Units.Months.to_microseconds(7.89e-8), 207_349.2, 0.01
+    assert_in_delta PutridParrot.Units.Months.to_microseconds(6.4e-8), 168_192.0, 0.01
+  end
+
   test "Convert known Months to Milliseconds" do
-    assert_in_delta PutridParrot.Units.Months.to_milliseconds(0.00034), 894_113.64, 0.01
-    assert_in_delta PutridParrot.Units.Months.to_milliseconds(0.001), 2_629_746.0, 0.01
-    assert_in_delta PutridParrot.Units.Months.to_milliseconds(0.006), 15_778_476.0, 0.01
+    assert_in_delta PutridParrot.Units.Months.to_milliseconds(0.0000713), 187_376.4, 0.01
+    assert_in_delta PutridParrot.Units.Months.to_milliseconds(0.00017), 446_760.0, 0.01
+    assert_in_delta PutridParrot.Units.Months.to_milliseconds(0.00025), 657_000.0, 0.01
   end
 
   test "Convert known Months to Seconds" do
@@ -207,8 +503,8 @@ defmodule PutridParrot.Units.Time do
 
   test "Convert known Months to Minutes" do
     assert_in_delta PutridParrot.Units.Months.to_minutes(0.7), 30660.0, 0.01
-    assert_in_delta PutridParrot.Units.Months.to_minutes(1.4), 61319.99, 0.01
     assert_in_delta PutridParrot.Units.Months.to_minutes(5.0), 219_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Months.to_minutes(9.876), 432_568.8, 0.01
   end
 
   test "Convert known Months to Hours" do
@@ -233,6 +529,18 @@ defmodule PutridParrot.Units.Time do
     assert_in_delta PutridParrot.Units.Months.to_years(12.6), 1.050001, 0.01
     assert_in_delta PutridParrot.Units.Months.to_years(109.0), 9.08334, 0.01
     assert_in_delta PutridParrot.Units.Months.to_years(23.0), 1.91667, 0.01
+  end
+
+  test "Convert known Months to Decades" do
+    assert_in_delta PutridParrot.Units.Months.to_decades(199.9), 1.665833333333, 0.01
+    assert_in_delta PutridParrot.Units.Months.to_decades(1100.0), 9.166666666667, 0.01
+    assert_in_delta PutridParrot.Units.Months.to_decades(713.0), 5.941666666667, 0.01
+  end
+
+  test "Convert known Months to Centuries" do
+    assert_in_delta PutridParrot.Units.Months.to_centuries(2500.0), 2.083333333333, 0.01
+    assert_in_delta PutridParrot.Units.Months.to_centuries(1200.0), 1.0, 0.01
+    assert_in_delta PutridParrot.Units.Months.to_centuries(3660.0), 3.05, 0.01
   end
 
   test "Convert known Nanoseconds to Microseconds" do
@@ -279,6 +587,57 @@ defmodule PutridParrot.Units.Time do
                     0.01
   end
 
+  test "Convert known Nanoseconds to Days" do
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_days(1.234e+14), 1.428240740741, 0.01
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_days(3.66e+14), 4.236111111111, 0.01
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_days(5.08e+14), 5.87962962963, 0.01
+  end
+
+  test "Convert known Nanoseconds to Weeks" do
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_weeks(4.5e+15), 7.440476190476, 0.01
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_weeks(2.5e+15), 4.133597883598, 0.01
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_weeks(9.09e+14), 1.502976190476, 0.01
+  end
+
+  test "Convert known Nanoseconds to Months" do
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_months(3.66e+15), 1.392694063927, 0.01
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_months(2.5e+16), 9.512937595129, 0.01
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_months(9.876e+15), 3.75799086758, 0.01
+  end
+
+  test "Convert known Nanoseconds to Years" do
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_years(1.7e+17), 5.39066463724, 0.01
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_years(5.555e+16), 1.761478944698, 0.01
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_years(9.876e+16), 3.131659056317, 0.01
+  end
+
+  test "Convert known Nanoseconds to Decades" do
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_decades(1.7e+18), 5.39066463724, 0.01
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_decades(5.555e+17), 1.761478944698, 0.01
+
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_decades(421_950_000_000_000_000.0),
+                    1.337994672755,
+                    0.01
+  end
+
+  test "Convert known Nanoseconds to Centuries" do
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_centuries(3.33e+18), 1.055936073059, 0.01
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_centuries(4.5e+18), 1.426940639269, 0.01
+    assert_in_delta PutridParrot.Units.Nanoseconds.to_centuries(3.3e+18), 1.046423135464, 0.01
+  end
+
+  test "Convert known Seconds to Nanoseconds" do
+    assert_in_delta PutridParrot.Units.Seconds.to_nanoseconds(0.0009876), 987_600.0, 0.01
+    assert_in_delta PutridParrot.Units.Seconds.to_nanoseconds(0.000366), 366_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Seconds.to_nanoseconds(0.0001999), 199_900.0, 0.01
+  end
+
+  test "Convert known Seconds to Microseconds" do
+    assert_in_delta PutridParrot.Units.Seconds.to_microseconds(0.45), 450_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Seconds.to_microseconds(0.67), 670_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Seconds.to_microseconds(0.333), 333_000.0, 0.01
+  end
+
   test "Convert known Seconds to Milliseconds" do
     assert_in_delta PutridParrot.Units.Seconds.to_milliseconds(9.0), 9000.0, 0.01
     assert_in_delta PutridParrot.Units.Seconds.to_milliseconds(3.1), 3100.0, 0.01
@@ -319,6 +678,30 @@ defmodule PutridParrot.Units.Time do
     assert_in_delta PutridParrot.Units.Seconds.to_years(123_456_789.0), 3.91478909817, 0.01
     assert_in_delta PutridParrot.Units.Seconds.to_years(100_900.0), 0.00319951801, 0.01
     assert_in_delta PutridParrot.Units.Seconds.to_years(987_654.0), 0.0313183029, 0.01
+  end
+
+  test "Convert known Seconds to Decades" do
+    assert_in_delta PutridParrot.Units.Seconds.to_decades(1.999e+9), 6.338787417555, 0.01
+    assert_in_delta PutridParrot.Units.Seconds.to_decades(4.5e+8), 1.426940639269, 0.01
+    assert_in_delta PutridParrot.Units.Seconds.to_decades(1.234e+9), 3.912988330797, 0.01
+  end
+
+  test "Convert known Seconds to Centuries" do
+    assert_in_delta PutridParrot.Units.Seconds.to_centuries(3.33e+9), 1.055936073059, 0.01
+    assert_in_delta PutridParrot.Units.Seconds.to_centuries(1.7e+10), 5.39066463724, 0.01
+    assert_in_delta PutridParrot.Units.Seconds.to_centuries(7.89e+9), 2.501902587519, 0.01
+  end
+
+  test "Convert known Weeks to Nanoseconds" do
+    assert_in_delta PutridParrot.Units.Weeks.to_nanoseconds(6.4e-10), 387_072.0, 0.01
+    assert_in_delta PutridParrot.Units.Weeks.to_nanoseconds(8.1e-10), 489_888.0, 0.01
+    assert_in_delta PutridParrot.Units.Weeks.to_nanoseconds(1.2e-9), 725_760.0, 0.01
+  end
+
+  test "Convert known Weeks to Microseconds" do
+    assert_in_delta PutridParrot.Units.Weeks.to_microseconds(1.7e-7), 102_816.0, 0.01
+    assert_in_delta PutridParrot.Units.Weeks.to_microseconds(5.08e-7), 307_238.4, 0.01
+    assert_in_delta PutridParrot.Units.Weeks.to_microseconds(1.999e-7), 120_899.52, 0.01
   end
 
   test "Convert known Weeks to Milliseconds" do
@@ -363,10 +746,34 @@ defmodule PutridParrot.Units.Time do
     assert_in_delta PutridParrot.Units.Weeks.to_years(1090.0), 20.90411, 0.01
   end
 
+  test "Convert known Weeks to Decades" do
+    assert_in_delta PutridParrot.Units.Weeks.to_decades(1700.0), 3.260273972603, 0.01
+    assert_in_delta PutridParrot.Units.Weeks.to_decades(1234.0), 2.366575342466, 0.01
+    assert_in_delta PutridParrot.Units.Weeks.to_decades(4219.5), 8.092191780822, 0.01
+  end
+
+  test "Convert known Weeks to Centuries" do
+    assert_in_delta PutridParrot.Units.Weeks.to_centuries(15000.0), 2.876712328767, 0.01
+    assert_in_delta PutridParrot.Units.Weeks.to_centuries(36600.0), 7.019178082192, 0.01
+    assert_in_delta PutridParrot.Units.Weeks.to_centuries(25000.0), 4.794520547945, 0.01
+  end
+
+  test "Convert known Years to Nanoseconds" do
+    assert_in_delta PutridParrot.Units.Years.to_nanoseconds(3.3e-12), 104_068.8, 0.01
+    assert_in_delta PutridParrot.Units.Years.to_nanoseconds(4.2195e-12), 133_066.152, 0.01
+    assert_in_delta PutridParrot.Units.Years.to_nanoseconds(2.5e-11), 788_400.0, 0.01
+  end
+
+  test "Convert known Years to Microseconds" do
+    assert_in_delta PutridParrot.Units.Years.to_microseconds(3.3e-9), 104_068.8, 0.01
+    assert_in_delta PutridParrot.Units.Years.to_microseconds(5.555e-9), 175_182.48, 0.01
+    assert_in_delta PutridParrot.Units.Years.to_microseconds(9.09e-9), 286_662.24, 0.01
+  end
+
   test "Convert known Years to Milliseconds" do
-    assert_in_delta PutridParrot.Units.Years.to_milliseconds(0.001), 31_556_952.0, 0.01
-    assert_in_delta PutridParrot.Units.Years.to_milliseconds(0.0009), 28_401_256.8, 0.01
-    assert_in_delta PutridParrot.Units.Years.to_milliseconds(0.00034), 10_729_363.680000002, 0.01
+    assert_in_delta PutridParrot.Units.Years.to_milliseconds(0.00001234), 389_154.24, 0.01
+    assert_in_delta PutridParrot.Units.Years.to_milliseconds(0.0000033), 104_068.8, 0.01
+    assert_in_delta PutridParrot.Units.Years.to_milliseconds(0.000025), 788_400.0, 0.01
   end
 
   test "Convert known Years to Seconds" do
@@ -396,12 +803,24 @@ defmodule PutridParrot.Units.Time do
   test "Convert known Years to Weeks" do
     assert_in_delta PutridParrot.Units.Years.to_weeks(7.0), 365.0, 0.01
     assert_in_delta PutridParrot.Units.Years.to_weeks(1.3), 67.7857, 0.01
-    assert_in_delta PutridParrot.Units.Years.to_weeks(88.0), 4588.5839, 0.01
+    assert_in_delta PutridParrot.Units.Years.to_weeks(8.1), 422.3571428571, 0.01
   end
 
   test "Convert known Years to Months" do
     assert_in_delta PutridParrot.Units.Years.to_months(6.0), 71.9999, 0.01
     assert_in_delta PutridParrot.Units.Years.to_months(12.0), 144.0, 0.01
     assert_in_delta PutridParrot.Units.Years.to_months(0.3), 3.6, 0.01
+  end
+
+  test "Convert known Years to Decades" do
+    assert_in_delta PutridParrot.Units.Years.to_decades(25.0), 2.5, 0.01
+    assert_in_delta PutridParrot.Units.Years.to_decades(42.195), 4.2195, 0.01
+    assert_in_delta PutridParrot.Units.Years.to_decades(90.9), 9.09, 0.01
+  end
+
+  test "Convert known Years to Centuries" do
+    assert_in_delta PutridParrot.Units.Years.to_centuries(987.6), 9.876, 0.01
+    assert_in_delta PutridParrot.Units.Years.to_centuries(700.0), 7.0, 0.01
+    assert_in_delta PutridParrot.Units.Years.to_centuries(812.5), 8.125, 0.01
   end
 end

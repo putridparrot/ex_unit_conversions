@@ -51,6 +51,12 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
+  test "Convert known Bits Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_petabitspersecond(1.2e+15), 1.2, 0.01
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_petabitspersecond(7.13e+15), 7.13, 0.01
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_petabitspersecond(1.999e+15), 1.999, 0.01
+  end
+
   test "Convert known Bits Per Second to KiloBytes Per Second" do
     assert_in_delta PutridParrot.Units.BitsPerSecond.to_kilobytespersecond(900.0), 0.1125, 0.01
 
@@ -103,6 +109,16 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
+  test "Convert known Bits Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_petabytespersecond(3.66e+16), 4.575, 0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_petabytespersecond(9.09e+15),
+                    1.13625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_petabytespersecond(1.5e+16), 1.875, 0.01
+  end
+
   test "Convert known Bits Per Second to Kibibits Per Second" do
     assert_in_delta PutridParrot.Units.BitsPerSecond.to_kibibitspersecond(1800.0), 1.757813, 0.01
     assert_in_delta PutridParrot.Units.BitsPerSecond.to_kibibitspersecond(888.0), 0.867188, 0.01
@@ -120,6 +136,655 @@ defmodule PutridParrot.Units.DataTransferRate do
 
     assert_in_delta PutridParrot.Units.BitsPerSecond.to_mebibitspersecond(900_800.0),
                     0.859069824,
+                    0.01
+  end
+
+  test "Convert known Bits Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_gibibitspersecond(7.13e+9),
+                    6.640329957008,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_gibibitspersecond(3.66e+9),
+                    3.408640623093,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_gibibitspersecond(3.33e+9),
+                    3.10130417347,
+                    0.01
+  end
+
+  test "Convert known Bits Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_tebibitspersecond(2.5e+12),
+                    2.273736754432,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_tebibitspersecond(3.66e+12),
+                    3.328750608489,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_tebibitspersecond(1.1e+12),
+                    1.00044417195,
+                    0.01
+  end
+
+  test "Convert known Bits Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_pebibitspersecond(7.0e+15),
+                    6.217248937901,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_pebibitspersecond(2.5e+15),
+                    2.22044604925,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_pebibitspersecond(8.125e+15),
+                    7.216449660064,
+                    0.01
+  end
+
+  test "Convert known Bits Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_kibibytespersecond(19990.0),
+                    2.440185546875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_kibibytespersecond(70000.0),
+                    8.544921875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_kibibytespersecond(67000.0),
+                    8.1787109375,
+                    0.01
+  end
+
+  test "Convert known Bits Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_mebibytespersecond(4.5e+7),
+                    5.364418029785,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_mebibytespersecond(8.1e+7),
+                    9.655952453613,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_mebibytespersecond(7.0e+7),
+                    8.344650268555,
+                    0.01
+  end
+
+  test "Convert known Bits Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_gibibytespersecond(1.2e+10),
+                    1.396983861923,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_gibibytespersecond(2.5e+10),
+                    2.910383045673,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_gibibytespersecond(8.125e+10),
+                    9.458744898438,
+                    0.01
+  end
+
+  test "Convert known Bits Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_tebibytespersecond(42_195_000_000_000.0),
+                    4.797016117664,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_tebibytespersecond(5.08e+13),
+                    5.775291356258,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_tebibytespersecond(3.33e+13),
+                    3.78577169613,
+                    0.01
+  end
+
+  test "Convert known Bits Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_pebibytespersecond(1.5e+16),
+                    1.665334536938,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_pebibytespersecond(2.5e+16),
+                    2.775557561563,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.BitsPerSecond.to_pebibytespersecond(7.13e+16),
+                    7.915890165577,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to Bits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_bitspersecond(0.00012),
+                    128_849.01888,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_bitspersecond(0.000366),
+                    392_989.507584,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_bitspersecond(0.000508),
+                    545_460.846592,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to KiloBits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_kilobitspersecond(0.42195),
+                    453_065.3626368,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_kilobitspersecond(0.8125),
+                    872_415.232,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_kilobitspersecond(0.25),
+                    268_435.456,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to MegaBits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_megabitspersecond(3.3),
+                    3543.3480192,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_megabitspersecond(36.6),
+                    39298.9507584,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_megabitspersecond(12.0),
+                    12884.901888,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to GigaBits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_gigabitspersecond(25.0),
+                    26.8435456,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_gigabitspersecond(8.1),
+                    8.6973087744,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_gigabitspersecond(7.89),
+                    8.47182299136,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to TeraBits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_terabitspersecond(3660.0),
+                    3.92989507584,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_terabitspersecond(5555.0),
+                    5.96463583232,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_terabitspersecond(3300.0),
+                    3.5433480192,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_petabitspersecond(6.7e+6),
+                    7.1940702208,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_petabitspersecond(7.13e+6),
+                    7.65577920512,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_petabitspersecond(6.4e+6),
+                    6.8719476736,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to KiloBytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_kilobytespersecond(2.5),
+                    335_544.32,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_kilobytespersecond(3.33),
+                    446_945.03424,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_kilobytespersecond(6.4),
+                    858_993.4592,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to MegaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_megabytespersecond(0.7),
+                    93.9524096,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_megabytespersecond(6.7),
+                    899.2587776,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_megabytespersecond(8.1),
+                    1087.1635968,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to GigaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_gigabytespersecond(71.3),
+                    9.5697240064,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_gigabytespersecond(50.8),
+                    6.8182605824,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_gigabytespersecond(55.55),
+                    7.4557947904,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to TeraBytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_terabytespersecond(9876.0),
+                    1.325534281728,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_terabytespersecond(17000.0),
+                    2.281701376,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_terabytespersecond(67000.0),
+                    8.992587776,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_petabytespersecond(5.08e+7),
+                    6.8182605824,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_petabytespersecond(1.5e+7),
+                    2.01326592,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_petabytespersecond(6.4e+7),
+                    8.589934592,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to Kibibits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_kibibitspersecond(0.11),
+                    115_343.36,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_kibibitspersecond(0.09876),
+                    103_557.36576,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_kibibitspersecond(0.909),
+                    953_155.584,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to Mebibits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_mebibitspersecond(64.0), 65536.0, 0.01
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_mebibitspersecond(7.89), 8079.36, 0.01
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_mebibitspersecond(90.9), 93081.6, 0.01
+  end
+
+  test "Convert known Gibibits Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_tebibitspersecond(5080.0),
+                    4.9609375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_tebibitspersecond(7130.0),
+                    6.962890625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_tebibitspersecond(1200.0),
+                    1.171875,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_pebibitspersecond(1.999e+6),
+                    1.906394958496,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_pebibitspersecond(3.33e+6),
+                    3.175735473633,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_pebibitspersecond(3.3e+6),
+                    3.147125244141,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_kibibytespersecond(6.7),
+                    878_182.4,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_kibibytespersecond(3.33),
+                    436_469.76,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_kibibytespersecond(0.789),
+                    103_415.808,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_mebibytespersecond(5.08), 650.24, 0.01
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_mebibytespersecond(0.7), 89.6, 0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_mebibytespersecond(812.5),
+                    104_000.0,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_gibibytespersecond(36.6), 4.575, 0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_gibibytespersecond(42.195),
+                    5.274375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_gibibytespersecond(25.0), 3.125, 0.01
+  end
+
+  test "Convert known Gibibits Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_tebibytespersecond(71300.0),
+                    8.70361328125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_tebibytespersecond(25000.0),
+                    3.0517578125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_tebibytespersecond(67000.0),
+                    8.1787109375,
+                    0.01
+  end
+
+  test "Convert known Gibibits Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_pebibytespersecond(7.0e+7),
+                    8.344650268555,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_pebibytespersecond(8.125e+7),
+                    9.685754776001,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibitsPerSecond.to_pebibytespersecond(2.5e+7),
+                    2.98023223877,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to Bits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_bitspersecond(0.0000789),
+                    677_745.8393088,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_bitspersecond(0.000067),
+                    575_525.617664,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_bitspersecond(0.0000508),
+                    436_368.6772736,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to KiloBits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_kilobitspersecond(0.064),
+                    549_755.813888,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_kilobitspersecond(0.025),
+                    214_748.3648,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_kilobitspersecond(0.05555),
+                    477_170.8665856,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to MegaBits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_megabitspersecond(71.3),
+                    612_462.3364096,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_megabitspersecond(25.0),
+                    214_748.3648,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_megabitspersecond(36.6),
+                    314_391.6060672,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to GigaBits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_gigabitspersecond(17.0),
+                    146.028888064,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_gigabitspersecond(7.89),
+                    67.77458393088,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_gigabitspersecond(64.0),
+                    549.755813888,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to TeraBits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_terabitspersecond(700.0),
+                    6.0129542144,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_terabitspersecond(450.0),
+                    3.8654705664,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_terabitspersecond(120.0),
+                    1.03079215104,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_petabitspersecond(1.1e+6),
+                    9.4489280512,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_petabitspersecond(555_500.0),
+                    4.771708665856,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_petabitspersecond(812_500.0),
+                    6.979321856,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to KiloBytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_kilobytespersecond(0.1234),
+                    132_499.7410816,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_kilobytespersecond(0.12),
+                    128_849.01888,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_kilobytespersecond(0.508),
+                    545_460.846592,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to MegaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_megabytespersecond(71.3),
+                    76557.7920512,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_megabytespersecond(1.1),
+                    1181.1160064,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_megabytespersecond(17.0),
+                    18253.611008,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to GigaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_gigabytespersecond(812.5),
+                    872.415232,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_gigabytespersecond(4.5),
+                    4.831838208,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_gigabytespersecond(36.6),
+                    39.2989507584,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to TeraBytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_terabytespersecond(4500.0),
+                    4.831838208,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_terabytespersecond(7130.0),
+                    7.65577920512,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_terabytespersecond(6700.0),
+                    7.1940702208,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_petabytespersecond(4_219_500.0),
+                    4.530653626368,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_petabytespersecond(6.7e+6),
+                    7.1940702208,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_petabytespersecond(1.7e+6),
+                    1.8253611008,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to Kibibits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_kibibitspersecond(0.0366),
+                    307_023.0528,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_kibibitspersecond(0.033),
+                    276_824.064,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_kibibitspersecond(0.015),
+                    125_829.12,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to Mebibits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_mebibitspersecond(19.99),
+                    163_758.08,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_mebibitspersecond(12.34),
+                    101_089.28,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_mebibitspersecond(1.1), 9011.2, 0.01
+  end
+
+  test "Convert known Gibibytes Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_gibibitspersecond(333.0),
+                    2664.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_gibibitspersecond(1.1), 8.8, 0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_gibibitspersecond(42.195),
+                    337.56,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_tebibitspersecond(508.0),
+                    3.96875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_tebibitspersecond(700.0),
+                    5.46875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_tebibitspersecond(640.0), 5.0, 0.01
+  end
+
+  test "Convert known Gibibytes Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_pebibitspersecond(170_000.0),
+                    1.296997070313,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_pebibitspersecond(150_000.0),
+                    1.144409179688,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_pebibitspersecond(421_950.0),
+                    3.219223022461,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_kibibytespersecond(0.17),
+                    178_257.92,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_kibibytespersecond(0.333),
+                    349_175.808,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_kibibytespersecond(0.09876),
+                    103_557.36576,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_mebibytespersecond(812.5),
+                    832_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_mebibytespersecond(123.4),
+                    126_361.6,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_mebibytespersecond(5.08),
+                    5201.92,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_tebibytespersecond(5555.0),
+                    5.4248046875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_tebibytespersecond(8125.0),
+                    7.9345703125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_tebibytespersecond(1234.0),
+                    1.205078125,
+                    0.01
+  end
+
+  test "Convert known Gibibytes Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_pebibytespersecond(4.5e+6),
+                    4.291534423828,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_pebibytespersecond(7.89e+6),
+                    7.524490356445,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GibibytesPerSecond.to_pebibytespersecond(1.234e+6),
+                    1.176834106445,
                     0.01
   end
 
@@ -153,6 +818,15 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
 
     assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_terabitspersecond(8000.0), 8.0, 0.01
+  end
+
+  test "Convert known GigaBits Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_petabitspersecond(4.5e+6), 4.5, 0.01
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_petabitspersecond(6.7e+6), 6.7, 0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_petabitspersecond(4_219_500.0),
+                    4.2195,
+                    0.01
   end
 
   test "Convert known GigaBits Per Second to KiloBytes Per Second" do
@@ -202,6 +876,15 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
+  test "Convert known GigaBits Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_petabytespersecond(6.4e+7), 8.0, 0.01
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_petabytespersecond(1.2e+7), 1.5, 0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_petabytespersecond(8.125e+6),
+                    1.015625,
+                    0.01
+  end
+
   test "Convert known GigaBits Per Second to Kibibits Per Second" do
     assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_kibibitspersecond(0.8),
                     781_250.0,
@@ -227,6 +910,118 @@ defmodule PutridParrot.Units.DataTransferRate do
 
     assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_mebibitspersecond(6.1),
                     5817.413330078,
+                    0.01
+  end
+
+  test "Convert known GigaBits Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_gibibitspersecond(2.5),
+                    2.328306436539,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_gibibitspersecond(6.7),
+                    6.239861249924,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_gibibitspersecond(12.0),
+                    11.17587089539,
+                    0.01
+  end
+
+  test "Convert known GigaBits Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_tebibitspersecond(1500.0),
+                    1.364242052659,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_tebibitspersecond(9876.0),
+                    8.982169674709,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_tebibitspersecond(5555.0),
+                    5.052243068349,
+                    0.01
+  end
+
+  test "Convert known GigaBits Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_pebibitspersecond(2.5e+6),
+                    2.22044604925,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_pebibitspersecond(4.5e+6),
+                    3.996802888651,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_pebibitspersecond(9.09e+6),
+                    8.073541835074,
+                    0.01
+  end
+
+  test "Convert known GigaBits Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_kibibytespersecond(2.5),
+                    305_175.78125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_kibibytespersecond(1.5),
+                    183_105.46875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_kibibytespersecond(5.08),
+                    620_117.1875,
+                    0.01
+  end
+
+  test "Convert known GigaBits Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_mebibytespersecond(90.9),
+                    10836.12442017,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_mebibytespersecond(25.0),
+                    2980.23223877,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_mebibytespersecond(12.0),
+                    1430.511474609,
+                    0.01
+  end
+
+  test "Convert known GigaBits Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_gibibytespersecond(64.0),
+                    7.450580596924,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_gibibytespersecond(33.0),
+                    3.841705620289,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_gibibytespersecond(78.9),
+                    9.185168892145,
+                    0.01
+  end
+
+  test "Convert known GigaBits Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_tebibytespersecond(17000.0),
+                    1.932676241267,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_tebibytespersecond(15000.0),
+                    1.705302565824,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_tebibytespersecond(9876.0),
+                    1.122771209339,
+                    0.01
+  end
+
+  test "Convert known GigaBits Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_pebibytespersecond(7.13e+7),
+                    7.915890165577,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_pebibytespersecond(7.89e+7),
+                    8.759659664292,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBitsPerSecond.to_pebibytespersecond(6.4e+7),
+                    7.105427357601,
                     0.01
   end
 
@@ -283,6 +1078,20 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
+  test "Convert known GigaBytes Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_petabitspersecond(700_000.0),
+                    5.6,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_petabitspersecond(330_000.0),
+                    2.64,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_petabitspersecond(199_900.0),
+                    1.5992,
+                    0.01
+  end
+
   test "Convert known GigaBytes Per Second to KiloBytes Per Second" do
     assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_kilobytespersecond(0.2),
                     200_000.0,
@@ -323,6 +1132,20 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
+  test "Convert known GigaBytes Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_petabytespersecond(9.09e+6),
+                    9.09,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_petabytespersecond(3.33e+6),
+                    3.33,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_petabytespersecond(1.999e+6),
+                    1.999,
+                    0.01
+  end
+
   test "Convert known GigaBytes Per Second to Kibibits Per Second" do
     assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_kibibitspersecond(0.05),
                     390_625.0,
@@ -342,12 +1165,124 @@ defmodule PutridParrot.Units.DataTransferRate do
                     68.66451,
                     0.01
 
-    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_mebibitspersecond(1.2),
-                    9155.268,
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_mebibitspersecond(17.0),
+                    129_699.7070313,
                     0.01
 
-    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_mebibitspersecond(19.2),
-                    146_484.288,
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_mebibitspersecond(15.0),
+                    114_440.9179688,
+                    0.01
+  end
+
+  test "Convert known GigaBytes Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_gibibitspersecond(64.0),
+                    476.8371582031,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_gibibitspersecond(25.0),
+                    186.2645149231,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_gibibitspersecond(123.4),
+                    919.4016456604,
+                    0.01
+  end
+
+  test "Convert known GigaBytes Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_tebibitspersecond(670.0),
+                    4.874891601503,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_tebibitspersecond(640.0),
+                    4.656612873077,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_tebibitspersecond(1234.0),
+                    8.978531695902,
+                    0.01
+  end
+
+  test "Convert known GigaBytes Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_pebibitspersecond(508_000.0),
+                    3.609557097661,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_pebibitspersecond(250_000.0),
+                    1.7763568394,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_pebibitspersecond(1.1e+6),
+                    7.815970093361,
+                    0.01
+  end
+
+  test "Convert known GigaBytes Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_kibibytespersecond(0.67),
+                    654_296.875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_kibibytespersecond(0.9876),
+                    964_453.125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_kibibytespersecond(0.25),
+                    244_140.625,
+                    0.01
+  end
+
+  test "Convert known GigaBytes Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_mebibytespersecond(71.3),
+                    67996.97875977,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_mebibytespersecond(150.0),
+                    143_051.1474609,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_mebibytespersecond(4.5),
+                    4291.534423828,
+                    0.01
+  end
+
+  test "Convert known GigaBytes Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_gibibytespersecond(150.0),
+                    139.6983861923,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_gibibytespersecond(2.5),
+                    2.328306436539,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_gibibytespersecond(4.5),
+                    4.19095158577,
+                    0.01
+  end
+
+  test "Convert known GigaBytes Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_tebibytespersecond(4219.5),
+                    3.837612894131,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_tebibytespersecond(2500.0),
+                    2.273736754432,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_tebibytespersecond(1500.0),
+                    1.364242052659,
+                    0.01
+  end
+
+  test "Convert known GigaBytes Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_pebibytespersecond(3.33e+6),
+                    2.957634137601,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_pebibytespersecond(1.234e+6),
+                    1.09601216991,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.GigaBytesPerSecond.to_pebibytespersecond(1.7e+6),
+                    1.50990331349,
                     0.01
   end
 
@@ -405,6 +1340,22 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
+  test "Convert known Kibibits Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_petabitspersecond(3.33e+12),
+                    3.40992,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_petabitspersecond(1.5e+12),
+                    1.536,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_petabitspersecond(
+                      4_219_500_000_000.0
+                    ),
+                    4.320768,
+                    0.01
+  end
+
   test "Convert known Kibibits Per Second to KiloBytes Per Second" do
     assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_kilobytespersecond(919.0),
                     117.632,
@@ -459,6 +1410,20 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
+  test "Convert known Kibibits Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_petabytespersecond(7.0e+13),
+                    8.96,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_petabytespersecond(1.234e+13),
+                    1.57952,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_petabytespersecond(3.33e+13),
+                    4.2624,
+                    0.01
+  end
+
   test "Convert known Kibibits Per Second to Mebibits Per Second" do
     assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_mebibitspersecond(600.0),
                     0.5859375,
@@ -470,6 +1435,384 @@ defmodule PutridParrot.Units.DataTransferRate do
 
     assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_mebibitspersecond(101.0),
                     0.0986328,
+                    0.01
+  end
+
+  test "Convert known Kibibits Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_gibibitspersecond(7.13e+6),
+                    6.799697875977,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_gibibitspersecond(1.999e+6),
+                    1.906394958496,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_gibibitspersecond(7.89e+6),
+                    7.524490356445,
+                    0.01
+  end
+
+  test "Convert known Kibibits Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_tebibitspersecond(2.5e+9),
+                    2.328306436539,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_tebibitspersecond(7.13e+9),
+                    6.640329957008,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_tebibitspersecond(5.08e+9),
+                    4.731118679047,
+                    0.01
+  end
+
+  test "Convert known Kibibits Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_pebibitspersecond(1.2e+12),
+                    1.091393642128,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_pebibitspersecond(3.3e+12),
+                    3.001332515851,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_pebibitspersecond(3.66e+12),
+                    3.328750608489,
+                    0.01
+  end
+
+  test "Convert known Kibibits Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_kibibytespersecond(17.0), 2.125, 0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_kibibytespersecond(98.76),
+                    12.345,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_kibibytespersecond(55.55),
+                    6.94375,
+                    0.01
+  end
+
+  test "Convert known Kibibits Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_mebibytespersecond(50800.0),
+                    6.201171875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_mebibytespersecond(25000.0),
+                    3.0517578125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_mebibytespersecond(12000.0),
+                    1.46484375,
+                    0.01
+  end
+
+  test "Convert known Kibibits Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_gibibytespersecond(7.13e+7),
+                    8.499622344971,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_gibibytespersecond(2.5e+7),
+                    2.98023223877,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_gibibytespersecond(8.1e+7),
+                    9.655952453613,
+                    0.01
+  end
+
+  test "Convert known Kibibits Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_tebibytespersecond(1.999e+10),
+                    2.32714228332,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_tebibytespersecond(7.89e+10),
+                    9.185168892145,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_tebibytespersecond(42_195_000_000.0),
+                    4.912144504488,
+                    0.01
+  end
+
+  test "Convert known Kibibits Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_pebibytespersecond(7.0e+13),
+                    7.958078640513,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_pebibytespersecond(6.4e+13),
+                    7.275957614183,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibitsPerSecond.to_pebibytespersecond(9.876e+12),
+                    1.122771209339,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to Bits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_bitspersecond(7.89), 64634.88, 0.01
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_bitspersecond(64.0), 524_288.0, 0.01
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_bitspersecond(12.0), 98304.0, 0.01
+  end
+
+  test "Convert known Kibibytes Per Second to KiloBits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_kilobitspersecond(812.5),
+                    6656.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_kilobitspersecond(150.0),
+                    1228.8,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_kilobitspersecond(90.9),
+                    744.6528,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to MegaBits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_megabitspersecond(555.5),
+                    4.550656,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_megabitspersecond(150.0),
+                    1.2288,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_megabitspersecond(987.6),
+                    8.0904192,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to GigaBits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_gigabitspersecond(199_900.0),
+                    1.6375808,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_gigabitspersecond(333_000.0),
+                    2.727936,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_gigabitspersecond(640_000.0),
+                    5.24288,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to TeraBits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_terabitspersecond(1.234e+8),
+                    1.0108928,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_terabitspersecond(3.66e+8),
+                    2.998272,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_terabitspersecond(6.7e+8),
+                    5.48864,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_petabitspersecond(3.3e+11),
+                    2.70336,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_petabitspersecond(1.5e+11),
+                    1.2288,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_petabitspersecond(421_950_000_000.0),
+                    3.4566144,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to KiloBytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_kilobytespersecond(123.4),
+                    126.3616,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_kilobytespersecond(98.76),
+                    101.13024,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_kilobytespersecond(55.55),
+                    56.8832,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to MegaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_megabytespersecond(2500.0),
+                    2.56,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_megabytespersecond(8125.0),
+                    8.32,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_megabytespersecond(4219.5),
+                    4.320768,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to GigaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_gigabytespersecond(5.555e+6),
+                    5.68832,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_gigabytespersecond(6.7e+6),
+                    6.8608,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_gigabytespersecond(1.7e+6),
+                    1.7408,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to TeraBytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_terabytespersecond(7.13e+9),
+                    7.30112,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_terabytespersecond(1.5e+9),
+                    1.536,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_terabytespersecond(9.876e+8),
+                    1.0113024,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_petabytespersecond(7.0e+12),
+                    7.168,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_petabytespersecond(1.5e+12),
+                    1.536,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_petabytespersecond(5.08e+12),
+                    5.20192,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to Kibibits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_kibibitspersecond(25.0), 200.0, 0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_kibibitspersecond(150.0),
+                    1200.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_kibibitspersecond(90.9), 727.2, 0.01
+  end
+
+  test "Convert known Kibibytes Per Second to Mebibits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_mebibitspersecond(330.0),
+                    2.578125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_mebibitspersecond(450.0),
+                    3.515625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_mebibitspersecond(713.0),
+                    5.5703125,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_gibibitspersecond(670_000.0),
+                    5.111694335938,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_gibibitspersecond(450_000.0),
+                    3.433227539063,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_gibibitspersecond(366_000.0),
+                    2.792358398438,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_tebibitspersecond(7.13e+8),
+                    5.312263965607,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_tebibitspersecond(3.33e+8),
+                    2.481043338776,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_tebibitspersecond(1.2e+9),
+                    8.940696716309,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_pebibitspersecond(3.33e+11),
+                    2.422893885523,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_pebibitspersecond(3.3e+11),
+                    2.401066012681,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_pebibitspersecond(7.0e+11),
+                    5.093170329928,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_mebibytespersecond(3660.0),
+                    3.57421875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_mebibytespersecond(7890.0),
+                    7.705078125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_mebibytespersecond(6700.0),
+                    6.54296875,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_gibibytespersecond(8.1e+6),
+                    7.724761962891,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_gibibytespersecond(6.7e+6),
+                    6.389617919922,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_gibibytespersecond(3.33e+6),
+                    3.175735473633,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_tebibytespersecond(3.66e+9),
+                    3.408640623093,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_tebibytespersecond(1.7e+9),
+                    1.583248376846,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_tebibytespersecond(1.234e+9),
+                    1.149252057076,
+                    0.01
+  end
+
+  test "Convert known Kibibytes Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_pebibytespersecond(3.66e+12),
+                    3.328750608489,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_pebibytespersecond(6.4e+12),
+                    5.820766091347,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KibibytesPerSecond.to_pebibytespersecond(4.5e+12),
+                    4.092726157978,
                     0.01
   end
 
@@ -514,6 +1857,15 @@ defmodule PutridParrot.Units.DataTransferRate do
 
     assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_terabitspersecond(123_456_789.0),
                     0.123456789,
+                    0.01
+  end
+
+  test "Convert known KiloBits Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_petabitspersecond(1.2e+12), 1.2, 0.01
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_petabitspersecond(6.7e+12), 6.7, 0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_petabitspersecond(8.125e+12),
+                    8.125,
                     0.01
   end
 
@@ -571,6 +1923,18 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
+  test "Convert known KiloBits Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_petabytespersecond(3.33e+13),
+                    4.1625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_petabytespersecond(6.7e+13),
+                    8.375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_petabytespersecond(6.4e+13), 8.0, 0.01
+  end
+
   test "Convert known KiloBits Per Second to Kibibits Per Second" do
     assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_kibibitspersecond(89.1),
                     87.01172,
@@ -594,6 +1958,118 @@ defmodule PutridParrot.Units.DataTransferRate do
 
     assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_mebibitspersecond(23972.0),
                     22.861481,
+                    0.01
+  end
+
+  test "Convert known KiloBits Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_gibibitspersecond(4_219_500.0),
+                    3.92971560359,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_gibibitspersecond(6.7e+6),
+                    6.239861249924,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_gibibitspersecond(7.89e+6),
+                    7.348135113716,
+                    0.01
+  end
+
+  test "Convert known KiloBits Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_tebibitspersecond(1.1e+9),
+                    1.00044417195,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_tebibitspersecond(3.3e+9),
+                    3.001332515851,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_tebibitspersecond(7.89e+9),
+                    7.175913196988,
+                    0.01
+  end
+
+  test "Convert known KiloBits Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_pebibitspersecond(2.5e+12),
+                    2.22044604925,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_pebibitspersecond(1.7e+12),
+                    1.50990331349,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_pebibitspersecond(1.2e+12),
+                    1.06581410364,
+                    0.01
+  end
+
+  test "Convert known KiloBits Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_kibibytespersecond(12.0),
+                    1.46484375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_kibibytespersecond(55.55),
+                    6.781005859375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_kibibytespersecond(33.0),
+                    4.0283203125,
+                    0.01
+  end
+
+  test "Convert known KiloBits Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_mebibytespersecond(25000.0),
+                    2.98023223877,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_mebibytespersecond(78900.0),
+                    9.405612945557,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_mebibytespersecond(42195.0),
+                    5.030035972595,
+                    0.01
+  end
+
+  test "Convert known KiloBits Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_gibibytespersecond(6.4e+7),
+                    7.450580596924,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_gibibytespersecond(7.89e+7),
+                    9.185168892145,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_gibibytespersecond(8.1e+7),
+                    9.429641067982,
+                    0.01
+  end
+
+  test "Convert known KiloBits Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_tebibytespersecond(8.1e+10),
+                    9.208633855451,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_tebibytespersecond(9.09e+9),
+                    1.033413354889,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_tebibytespersecond(1.5e+10),
+                    1.705302565824,
+                    0.01
+  end
+
+  test "Convert known KiloBits Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_pebibytespersecond(7.13e+13),
+                    7.915890165577,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_pebibytespersecond(3.3e+13),
+                    3.663735981263,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBitsPerSecond.to_pebibytespersecond(7.89e+13),
+                    8.759659664292,
                     0.01
   end
 
@@ -647,6 +2123,18 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
+  test "Convert known KiloBytes Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_petabitspersecond(1.1e+12), 8.8, 0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_petabitspersecond(9.876e+11),
+                    7.9008,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_petabitspersecond(5.08e+11),
+                    4.064,
+                    0.01
+  end
+
   test "Convert known KiloBytes Per Second to MegaBytes Per Second" do
     assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_megabytespersecond(1009.0),
                     1.009,
@@ -687,6 +2175,20 @@ defmodule PutridParrot.Units.DataTransferRate do
     assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_terabytespersecond(7.0), 7.0e-9, 0.01
   end
 
+  test "Convert known KiloBytes Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_petabytespersecond(6.7e+12),
+                    6.7,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_petabytespersecond(3.3e+12),
+                    3.3,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_petabytespersecond(7.89e+12),
+                    7.89,
+                    0.01
+  end
+
   test "Convert known KiloBytes Per Second to Kibibits Per Second" do
     assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_kibibitspersecond(0.009),
                     0.0703125,
@@ -712,6 +2214,118 @@ defmodule PutridParrot.Units.DataTransferRate do
 
     assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_mebibitspersecond(10022.0),
                     76.461792,
+                    0.01
+  end
+
+  test "Convert known KiloBytes Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_gibibitspersecond(987_600.0),
+                    7.358193397522,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_gibibitspersecond(250_000.0),
+                    1.862645149231,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_gibibitspersecond(810_000.0),
+                    6.034970283508,
+                    0.01
+  end
+
+  test "Convert known KiloBytes Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_tebibitspersecond(9.876e+8),
+                    7.185735739768,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_tebibitspersecond(1.7e+8),
+                    1.236912794411,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_tebibitspersecond(3.3e+8),
+                    2.401066012681,
+                    0.01
+  end
+
+  test "Convert known KiloBytes Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_pebibitspersecond(3.33e+11),
+                    2.366107310081,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_pebibitspersecond(9.876e+11),
+                    7.017320058367,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_pebibitspersecond(7.89e+11),
+                    5.606182185147,
+                    0.01
+  end
+
+  test "Convert known KiloBytes Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_kibibytespersecond(7.89),
+                    7.705078125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_kibibytespersecond(17.0),
+                    16.6015625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_kibibytespersecond(98.76),
+                    96.4453125,
+                    0.01
+  end
+
+  test "Convert known KiloBytes Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_mebibytespersecond(9876.0),
+                    9.418487548828,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_mebibytespersecond(7000.0),
+                    6.675720214844,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_mebibytespersecond(9090.0),
+                    8.668899536133,
+                    0.01
+  end
+
+  test "Convert known KiloBytes Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_gibibytespersecond(8.125e+6),
+                    7.566995918751,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_gibibytespersecond(5.555e+6),
+                    5.173496901989,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_gibibytespersecond(8.1e+6),
+                    7.543712854385,
+                    0.01
+  end
+
+  test "Convert known KiloBytes Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_tebibytespersecond(9.876e+9),
+                    8.982169674709,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_tebibytespersecond(2.5e+9),
+                    2.273736754432,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_tebibytespersecond(1.2e+9),
+                    1.091393642128,
+                    0.01
+  end
+
+  test "Convert known KiloBytes Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_pebibytespersecond(5.555e+12),
+                    4.933831121434,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_pebibytespersecond(1.7e+12),
+                    1.50990331349,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.KiloBytesPerSecond.to_pebibytespersecond(1.1e+13),
+                    9.769962616701,
                     0.01
   end
 
@@ -765,6 +2379,20 @@ defmodule PutridParrot.Units.DataTransferRate do
 
     assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_terabitspersecond(1_000_900.0),
                     1.049519718,
+                    0.01
+  end
+
+  test "Convert known Mebibits Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_petabitspersecond(1.2e+9),
+                    1.2582912,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_petabitspersecond(3.66e+9),
+                    3.83778816,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_petabitspersecond(1.5e+9),
+                    1.572864,
                     0.01
   end
 
@@ -822,6 +2450,20 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
+  test "Convert known Mebibits Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_petabytespersecond(2.5e+10),
+                    3.2768,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_petabytespersecond(9.09e+9),
+                    1.19144448,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_petabytespersecond(9.876e+9),
+                    1.294467072,
+                    0.01
+  end
+
   test "Convert known Mebibits Per Second to Kibibits Per Second" do
     assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_kibibitspersecond(5.0), 5120.0, 0.01
 
@@ -831,6 +2473,385 @@ defmodule PutridParrot.Units.DataTransferRate do
 
     assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_kibibitspersecond(505.0),
                     517_120.0,
+                    0.01
+  end
+
+  test "Convert known Mebibits Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_gibibitspersecond(3300.0),
+                    3.22265625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_gibibitspersecond(7000.0),
+                    6.8359375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_gibibitspersecond(1200.0),
+                    1.171875,
+                    0.01
+  end
+
+  test "Convert known Mebibits Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_tebibitspersecond(1.2e+6),
+                    1.144409179688,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_tebibitspersecond(2.5e+6),
+                    2.384185791016,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_tebibitspersecond(1.999e+6),
+                    1.906394958496,
+                    0.01
+  end
+
+  test "Convert known Mebibits Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_pebibitspersecond(2.5e+9),
+                    2.328306436539,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_pebibitspersecond(9.09e+9),
+                    8.465722203255,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_pebibitspersecond(1.7e+9),
+                    1.583248376846,
+                    0.01
+  end
+
+  test "Convert known Mebibits Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_kibibytespersecond(3.3), 422.4, 0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_kibibytespersecond(333.0),
+                    42624.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_kibibytespersecond(55.55),
+                    7110.4,
+                    0.01
+  end
+
+  test "Convert known Mebibits Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_mebibytespersecond(90.9),
+                    11.3625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_mebibytespersecond(123.4),
+                    15.425,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_mebibytespersecond(42.195),
+                    5.274375,
+                    0.01
+  end
+
+  test "Convert known Mebibits Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_gibibytespersecond(25000.0),
+                    3.0517578125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_gibibytespersecond(42195.0),
+                    5.150756835938,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_gibibytespersecond(78900.0),
+                    9.63134765625,
+                    0.01
+  end
+
+  test "Convert known Mebibits Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_tebibytespersecond(42_195_000.0),
+                    5.030035972595,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_tebibytespersecond(6.7e+7),
+                    7.987022399902,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_tebibytespersecond(5.08e+7),
+                    6.05583190918,
+                    0.01
+  end
+
+  test "Convert known Mebibits Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_pebibytespersecond(1.5e+10),
+                    1.746229827404,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_pebibytespersecond(2.5e+10),
+                    2.910383045673,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibitsPerSecond.to_pebibytespersecond(4.5e+10),
+                    5.238689482212,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to Bits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_bitspersecond(0.081),
+                    679_477.248,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_bitspersecond(0.0713),
+                    598_107.7504,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_bitspersecond(0.025), 209_715.2, 0.01
+  end
+
+  test "Convert known Mebibytes Per Second to KiloBits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_kilobitspersecond(12.34),
+                    103_515.42272,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_kilobitspersecond(55.55),
+                    465_987.1744,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_kilobitspersecond(8.1),
+                    67947.7248,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to MegaBits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_megabitspersecond(25.0),
+                    209.7152,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_megabitspersecond(5.08),
+                    42.61412864,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_megabitspersecond(36.6),
+                    307.0230528,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to GigaBits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_gigabitspersecond(333.0),
+                    2.793406464,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_gigabitspersecond(987.6),
+                    8.2845892608,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_gigabitspersecond(150.0),
+                    1.2582912,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to TeraBits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_terabitspersecond(713_000.0),
+                    5.981077504,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_terabitspersecond(199_900.0),
+                    1.6768827392,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_terabitspersecond(450_000.0),
+                    3.7748736,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_petabitspersecond(8.125e+8),
+                    6.815744,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_petabitspersecond(9.876e+8),
+                    8.2845892608,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_petabitspersecond(7.13e+8),
+                    5.981077504,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to KiloBytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_kilobytespersecond(98.76),
+                    103_557.36576,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_kilobytespersecond(3.3),
+                    3460.3008,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_kilobytespersecond(42.195),
+                    44244.66432,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to MegaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_megabytespersecond(90.9),
+                    95.3155584,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_megabytespersecond(36.6),
+                    38.3778816,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_megabytespersecond(3.3),
+                    3.4603008,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to GigaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_gigabytespersecond(3660.0),
+                    3.83778816,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_gigabytespersecond(3330.0),
+                    3.49175808,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_gigabytespersecond(1999.0),
+                    2.096103424,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to TeraBytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_terabytespersecond(6.4e+6),
+                    6.7108864,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_terabytespersecond(7.0e+6),
+                    7.340032,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_terabytespersecond(2.5e+6),
+                    2.62144,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_petabytespersecond(1.999e+9),
+                    2.096103424,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_petabytespersecond(4_219_500_000.0),
+                    4.424466432,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_petabytespersecond(2.5e+9),
+                    2.62144,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to Kibibits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_kibibitspersecond(7.89),
+                    64634.88,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_kibibitspersecond(15.0),
+                    122_880.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_kibibitspersecond(4.5), 36864.0, 0.01
+  end
+
+  test "Convert known Mebibytes Per Second to Mebibits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_mebibitspersecond(123.4), 987.2, 0.01
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_mebibitspersecond(17.0), 136.0, 0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_mebibitspersecond(42.195),
+                    337.56,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_gibibitspersecond(810.0),
+                    6.328125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_gibibitspersecond(330.0),
+                    2.578125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_gibibitspersecond(789.0),
+                    6.1640625,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_tebibitspersecond(508_000.0),
+                    3.875732421875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_tebibitspersecond(789_000.0),
+                    6.019592285156,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_tebibitspersecond(1.234e+6),
+                    9.414672851563,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_pebibitspersecond(1.2e+9),
+                    8.940696716309,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_pebibitspersecond(2.5e+8),
+                    1.862645149231,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_pebibitspersecond(4.5e+8),
+                    3.352761268616,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_kibibytespersecond(5.08),
+                    5201.92,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_kibibytespersecond(98.76),
+                    101_130.24,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_kibibytespersecond(6.7), 6860.8, 0.01
+  end
+
+  test "Convert known Mebibytes Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_gibibytespersecond(1700.0),
+                    1.66015625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_gibibytespersecond(4500.0),
+                    4.39453125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_gibibytespersecond(4219.5),
+                    4.12060546875,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_tebibytespersecond(1.999e+6),
+                    1.906394958496,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_tebibytespersecond(7.13e+6),
+                    6.799697875977,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_tebibytespersecond(6.7e+6),
+                    6.389617919922,
+                    0.01
+  end
+
+  test "Convert known Mebibytes Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_pebibytespersecond(1.234e+9),
+                    1.149252057076,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_pebibytespersecond(7.0e+9),
+                    6.519258022308,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MebibytesPerSecond.to_pebibytespersecond(6.7e+9),
+                    6.239861249924,
                     0.01
   end
 
@@ -867,6 +2888,18 @@ defmodule PutridParrot.Units.DataTransferRate do
 
     assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_terabitspersecond(80009.0),
                     0.080009,
+                    0.01
+  end
+
+  test "Convert known MegaBits Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_petabitspersecond(1.999e+9),
+                    1.999,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_petabitspersecond(3.66e+9), 3.66, 0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_petabitspersecond(8.125e+9),
+                    8.125,
                     0.01
   end
 
@@ -919,15 +2952,29 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
-  test "Convert known MegaBits Per Second to Kibibits Per Second" do
-    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_kibibitspersecond(12.0),
-                    11718.756,
+  test "Convert known MegaBits Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_petabytespersecond(7.0e+10),
+                    8.75,
                     0.01
 
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_petabytespersecond(1.1e+10),
+                    1.375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_petabytespersecond(9.09e+9),
+                    1.13625,
+                    0.01
+  end
+
+  test "Convert known MegaBits Per Second to Kibibits Per Second" do
     assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_kibibitspersecond(0.9), 878.906, 0.01
 
     assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_kibibitspersecond(1.23),
                     1201.172,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_kibibitspersecond(25.0),
+                    24414.0625,
                     0.01
   end
 
@@ -937,6 +2984,118 @@ defmodule PutridParrot.Units.DataTransferRate do
 
     assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_mebibitspersecond(900.0),
                     858.307,
+                    0.01
+  end
+
+  test "Convert known MegaBits Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_gibibitspersecond(7000.0),
+                    6.519258022308,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_gibibitspersecond(1999.0),
+                    1.861713826656,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_gibibitspersecond(2500.0),
+                    2.328306436539,
+                    0.01
+  end
+
+  test "Convert known MegaBits Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_tebibitspersecond(3.3e+6),
+                    3.001332515851,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_tebibitspersecond(9.876e+6),
+                    8.982169674709,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_tebibitspersecond(2.5e+6),
+                    2.273736754432,
+                    0.01
+  end
+
+  test "Convert known MegaBits Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_pebibitspersecond(2.5e+9),
+                    2.22044604925,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_pebibitspersecond(5.555e+9),
+                    4.933831121434,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_pebibitspersecond(1.7e+9),
+                    1.50990331349,
+                    0.01
+  end
+
+  test "Convert known MegaBits Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_kibibytespersecond(812.5),
+                    99182.12890625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_kibibytespersecond(5.08),
+                    620.1171875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_kibibytespersecond(7.89),
+                    963.134765625,
+                    0.01
+  end
+
+  test "Convert known MegaBits Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_mebibytespersecond(64.0),
+                    7.62939453125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_mebibytespersecond(42.195),
+                    5.030035972595,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_mebibytespersecond(25.0),
+                    2.98023223877,
+                    0.01
+  end
+
+  test "Convert known MegaBits Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_gibibytespersecond(67000.0),
+                    7.799826562405,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_gibibytespersecond(9090.0),
+                    1.058215275407,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_gibibytespersecond(81250.0),
+                    9.458744898438,
+                    0.01
+  end
+
+  test "Convert known MegaBits Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_tebibytespersecond(6.7e+7),
+                    7.617018127348,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_tebibytespersecond(9.09e+6),
+                    1.033413354889,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_tebibytespersecond(3.66e+7),
+                    4.160938260611,
+                    0.01
+  end
+
+  test "Convert known MegaBits Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_pebibytespersecond(1.1e+10),
+                    1.221245327088,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_pebibytespersecond(4.5e+10),
+                    4.996003610813,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBitsPerSecond.to_pebibytespersecond(2.5e+10),
+                    2.775557561563,
                     0.01
   end
 
@@ -981,6 +3140,12 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
+  test "Convert known MegaBytes Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_petabitspersecond(6.7e+8), 5.36, 0.01
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_petabitspersecond(1.1e+9), 8.8, 0.01
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_petabitspersecond(3.3e+8), 2.64, 0.01
+  end
+
   test "Convert known MegaBytes Per Second to KiloBytes Per Second" do
     assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_kilobytespersecond(6.0), 6000.0, 0.01
     assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_kilobytespersecond(0.9), 900.0, 0.01
@@ -1016,6 +3181,12 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
+  test "Convert known MegaBytes Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_petabytespersecond(3.3e+9), 3.3, 0.01
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_petabytespersecond(7.0e+9), 7.0, 0.01
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_petabytespersecond(1.1e+9), 1.1, 0.01
+  end
+
   test "Convert known MegaBytes Per Second to Kibibits Per Second" do
     assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_kibibitspersecond(6.0), 46875.0, 0.01
     assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_kibibitspersecond(0.9), 7031.25, 0.01
@@ -1034,6 +3205,1723 @@ defmodule PutridParrot.Units.DataTransferRate do
 
     assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_mebibitspersecond(80.1),
                     611.1145,
+                    0.01
+  end
+
+  test "Convert known MegaBytes Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_gibibitspersecond(508.0),
+                    3.784894943237,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_gibibitspersecond(150.0),
+                    1.117587089539,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_gibibitspersecond(713.0),
+                    5.312263965607,
+                    0.01
+  end
+
+  test "Convert known MegaBytes Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_tebibitspersecond(508_000.0),
+                    3.696186468005,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_tebibitspersecond(1.1e+6),
+                    8.003553375602,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_tebibitspersecond(713_000.0),
+                    5.187757778913,
+                    0.01
+  end
+
+  test "Convert known MegaBytes Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_pebibitspersecond(4.5e+8),
+                    3.19744231092,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_pebibitspersecond(6.4e+8),
+                    4.547473508865,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_pebibitspersecond(2.5e+8),
+                    1.7763568394,
+                    0.01
+  end
+
+  test "Convert known MegaBytes Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_kibibytespersecond(5.08),
+                    4960.9375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_kibibytespersecond(150.0),
+                    146_484.375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_kibibytespersecond(36.6),
+                    35742.1875,
+                    0.01
+  end
+
+  test "Convert known MegaBytes Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_mebibytespersecond(1.1),
+                    1.049041748047,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_mebibytespersecond(7.0),
+                    6.675720214844,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_mebibytespersecond(98.76),
+                    94.18487548828,
+                    0.01
+  end
+
+  test "Convert known MegaBytes Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_gibibytespersecond(1999.0),
+                    1.861713826656,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_gibibytespersecond(3330.0),
+                    3.10130417347,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_gibibytespersecond(3300.0),
+                    3.073364496231,
+                    0.01
+  end
+
+  test "Convert known MegaBytes Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_tebibytespersecond(7.13e+6),
+                    6.484697223641,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_tebibytespersecond(5.555e+6),
+                    5.052243068349,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_tebibytespersecond(5.08e+6),
+                    4.620233085006,
+                    0.01
+  end
+
+  test "Convert known MegaBytes Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_pebibytespersecond(1.2e+9),
+                    1.06581410364,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_pebibytespersecond(1.999e+9),
+                    1.775468660981,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MegaBytesPerSecond.to_pebibytespersecond(8.1e+9),
+                    7.194245199571,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to Bits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_bitspersecond(8.125e-10),
+                    914_793.6743096,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_bitspersecond(2.5e-10),
+                    281_474.9767107,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_bitspersecond(1.1e-10),
+                    123_848.9897527,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to KiloBits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_kilobitspersecond(8.1e-7),
+                    911_978.9245425,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_kilobitspersecond(1.1e-7),
+                    123_848.9897527,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_kilobitspersecond(7.0e-7),
+                    788_129.9347898,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to MegaBits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_megabitspersecond(0.00042195),
+                    475_073.4656922,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_megabitspersecond(0.000366),
+                    412_079.3659044,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_megabitspersecond(0.00025),
+                    281_474.9767107,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to GigaBits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_gigabitspersecond(0.25),
+                    281_474.9767107,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_gigabitspersecond(0.42195),
+                    475_073.4656922,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_gigabitspersecond(0.5555),
+                    625_437.3982511,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to TeraBits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_terabitspersecond(333.0),
+                    374_924.6689786,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_terabitspersecond(64.0),
+                    72057.59403793,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_terabitspersecond(812.5),
+                    914_793.6743096,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_petabitspersecond(3.3),
+                    3.715469692581,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_petabitspersecond(6.7),
+                    7.543529375846,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_petabitspersecond(36.6),
+                    41.20793659044,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to KiloBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_kilobytespersecond(0.0000064),
+                    900_719.9254741,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_kilobytespersecond(0.0000017),
+                    239_253.7302041,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_kilobytespersecond(8.125e-7),
+                    114_349.2092887,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to MegaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_megabytespersecond(0.00366),
+                    515_099.2073805,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_megabytespersecond(0.001234),
+                    173_670.0606305,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_megabytespersecond(0.007),
+                    985_162.4184873,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to GigaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_gigabytespersecond(0.9876),
+                    138_992.3434997,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_gigabytespersecond(6.4),
+                    900_719.9254741,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_gigabytespersecond(4.5),
+                    633_318.697599,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to TeraBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_terabytespersecond(3.3),
+                    464.4337115726,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_terabytespersecond(333.0),
+                    46865.58362232,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_terabytespersecond(812.5),
+                    114_349.2092887,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_petabytespersecond(333.0),
+                    46.86558362232,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_petabytespersecond(17.0),
+                    2.392537302041,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_petabytespersecond(11.0),
+                    1.548112371909,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to Kibibits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_kibibitspersecond(8.1e-7),
+                    890_604.4184986,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_kibibitspersecond(7.0e-7),
+                    769_658.1394432,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_kibibitspersecond(3.66e-7),
+                    402_421.255766,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to Mebibits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_mebibitspersecond(0.00012),
+                    128_849.01888,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_mebibitspersecond(0.00009876),
+                    106_042.7425382,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_mebibitspersecond(0.000333),
+                    357_556.027392,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_gibibitspersecond(0.366),
+                    383_778.816,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_gibibitspersecond(0.508),
+                    532_676.608,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_gibibitspersecond(0.64),
+                    671_088.64,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_tebibitspersecond(6.7), 6860.8, 0.01
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_tebibitspersecond(8.1), 8294.4, 0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_tebibitspersecond(98.76),
+                    101_130.24,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_kibibytespersecond(0.0000015),
+                    206_158.430208,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_kibibytespersecond(0.000005555),
+                    763_473.386537,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_kibibytespersecond(0.00000508),
+                    698_189.8836378,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_mebibytespersecond(0.0045),
+                    603_979.776,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_mebibytespersecond(0.0067),
+                    899_258.7776,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_mebibytespersecond(0.0015),
+                    201_326.592,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_gibibytespersecond(3.66),
+                    479_723.52,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_gibibytespersecond(2.5),
+                    327_680.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_gibibytespersecond(6.4),
+                    838_860.8,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_tebibytespersecond(25.0), 3200.0, 0.01
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_tebibytespersecond(1.1), 140.8, 0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_tebibytespersecond(42.195),
+                    5400.96,
+                    0.01
+  end
+
+  test "Convert known Pebibits Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_pebibytespersecond(42.195),
+                    5.274375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_pebibytespersecond(67.0), 8.375, 0.01
+
+    assert_in_delta PutridParrot.Units.PebibitsPerSecond.to_pebibytespersecond(812.5),
+                    101.5625,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to Bits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_bitspersecond(1.5e-11),
+                    135_107.9888211,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_bitspersecond(1.1e-10),
+                    990_791.9180215,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_bitspersecond(1.999e-11),
+                    180_053.9131023,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to KiloBits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_kilobitspersecond(6.7e-8),
+                    603_482.3500676,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_kilobitspersecond(1.1e-7),
+                    990_791.9180215,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_kilobitspersecond(5.555e-8),
+                    500_349.9186009,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to MegaBits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_megabitspersecond(0.00001999),
+                    180_053.9131023,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_megabitspersecond(0.0000333),
+                    299_939.7351829,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_megabitspersecond(0.000067),
+                    603_482.3500676,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to GigaBits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_gigabitspersecond(0.015),
+                    135_107.9888211,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_gigabitspersecond(0.025),
+                    225_179.9813685,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_gigabitspersecond(0.08125),
+                    731_834.9394477,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to TeraBits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_terabitspersecond(12.0),
+                    108_086.3910569,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_terabitspersecond(36.6),
+                    329_663.4927235,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_terabitspersecond(15.0),
+                    135_107.9888211,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_petabitspersecond(123.4),
+                    1111.488388035,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_petabitspersecond(0.7),
+                    6.305039478319,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_petabitspersecond(90.9),
+                    818.754412256,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to KiloBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_kilobytespersecond(4.2195e-7),
+                    475_073.4656922,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_kilobytespersecond(8.1e-7),
+                    911_978.9245425,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_kilobytespersecond(2.5e-7),
+                    281_474.9767107,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to MegaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_megabytespersecond(0.00045),
+                    506_654.9580792,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_megabytespersecond(0.000789),
+                    888_335.0264988,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_megabytespersecond(0.00025),
+                    281_474.9767107,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to GigaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_gigabytespersecond(0.5555),
+                    625_437.3982511,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_gigabytespersecond(0.12),
+                    135_107.9888211,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_gigabytespersecond(0.81),
+                    911_978.9245425,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to TeraBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_terabytespersecond(25.0),
+                    28147.49767107,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_terabytespersecond(2.5),
+                    2814.749767107,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_terabytespersecond(150.0),
+                    168_884.9860264,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_petabytespersecond(7.0),
+                    7.881299347898,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_petabytespersecond(5.08),
+                    5.719571526761,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_petabytespersecond(7.89),
+                    8.883350264988,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to Kibibits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_kibibitspersecond(8.1e-8),
+                    712_483.5347988,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_kibibitspersecond(1.999e-8),
+                    175_833.8995139,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_kibibitspersecond(1.7e-8),
+                    149_533.5813775,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to Mebibits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_mebibitspersecond(0.000025),
+                    214_748.3648,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_mebibitspersecond(0.00011),
+                    944_892.80512,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_mebibitspersecond(0.000081),
+                    695_784.701952,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_gibibitspersecond(0.11),
+                    922_746.88,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_gibibitspersecond(0.08125),
+                    681_574.4,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_gibibitspersecond(0.07),
+                    587_202.56,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_tebibitspersecond(3.3), 27033.6, 0.01
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_tebibitspersecond(2.5), 20480.0, 0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_tebibitspersecond(25.0),
+                    204_800.0,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_pebibitspersecond(55.55), 444.4, 0.01
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_pebibitspersecond(90.9), 727.2, 0.01
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_pebibitspersecond(7.89), 63.12, 0.01
+  end
+
+  test "Convert known Pebibytes Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_kibibytespersecond(1.2e-7),
+                    131_941.3953331,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_kibibytespersecond(5.08e-7),
+                    558_551.9069102,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_kibibytespersecond(1.999e-7),
+                    219_792.3743924,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_mebibytespersecond(0.00067),
+                    719_407.02208,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_mebibytespersecond(0.00009876),
+                    106_042.7425382,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_mebibytespersecond(0.0001999),
+                    214_640.9906176,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_gibibytespersecond(0.909),
+                    953_155.584,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_gibibytespersecond(0.67),
+                    702_545.92,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_gibibytespersecond(0.11),
+                    115_343.36,
+                    0.01
+  end
+
+  test "Convert known Pebibytes Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_tebibytespersecond(2.5), 2560.0, 0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_tebibytespersecond(150.0),
+                    153_600.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PebibytesPerSecond.to_tebibytespersecond(6.7), 6860.8, 0.01
+  end
+
+  test "Convert known PetaBits Per Second to Bits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_bitspersecond(7.89e-10),
+                    789_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_bitspersecond(4.2195e-10),
+                    421_950.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_bitspersecond(3.66e-10),
+                    366_000.0,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to KiloBits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_kilobitspersecond(1.234e-7),
+                    123_400.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_kilobitspersecond(2.5e-7),
+                    250_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_kilobitspersecond(8.1e-7),
+                    810_000.0,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to MegaBits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_megabitspersecond(0.00045),
+                    450_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_megabitspersecond(0.000713),
+                    713_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_megabitspersecond(0.0009876),
+                    987_600.0,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to GigaBits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_gigabitspersecond(0.12),
+                    120_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_gigabitspersecond(0.25),
+                    250_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_gigabitspersecond(0.8125),
+                    812_500.0,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to TeraBits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_terabitspersecond(4.5), 4500.0, 0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_terabitspersecond(98.76),
+                    98760.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_terabitspersecond(25.0), 25000.0, 0.01
+  end
+
+  test "Convert known PetaBits Per Second to KiloBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_kilobytespersecond(0.0000017),
+                    212_500.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_kilobytespersecond(0.0000067),
+                    837_500.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_kilobytespersecond(0.0000012),
+                    150_000.0,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to MegaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_megabytespersecond(0.0017),
+                    212_500.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_megabytespersecond(0.00081),
+                    101_250.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_megabytespersecond(0.001234),
+                    154_250.0,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to GigaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_gigabytespersecond(7.89),
+                    986_250.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_gigabytespersecond(0.909),
+                    113_625.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_gigabytespersecond(0.7), 87500.0, 0.01
+  end
+
+  test "Convert known PetaBits Per Second to TeraBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_terabytespersecond(6.7), 837.5, 0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_terabytespersecond(812.5),
+                    101_562.5,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_terabytespersecond(150.0),
+                    18750.0,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_petabytespersecond(36.6), 4.575, 0.01
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_petabytespersecond(45.0), 5.625, 0.01
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_petabytespersecond(70.0), 8.75, 0.01
+  end
+
+  test "Convert known PetaBits Per Second to Kibibits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_kibibitspersecond(1.999e-7),
+                    195_214.84375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_kibibitspersecond(3.3e-7),
+                    322_265.625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_kibibitspersecond(5.555e-7),
+                    542_480.46875,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to Mebibits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_mebibitspersecond(0.00025),
+                    238_418.5791016,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_mebibitspersecond(0.000789),
+                    752_449.0356445,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_mebibitspersecond(0.0008125),
+                    774_860.3820801,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_gibibitspersecond(0.1999),
+                    186_171.3826656,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_gibibitspersecond(0.333),
+                    310_130.417347,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_gibibitspersecond(0.713),
+                    664_032.9957008,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_tebibitspersecond(8.1),
+                    7366.907084361,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_tebibitspersecond(5.08),
+                    4620.233085006,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_tebibitspersecond(0.7),
+                    636.646291241,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_pebibitspersecond(5.08),
+                    4.511946372077,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_pebibitspersecond(150.0),
+                    133.226762955,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_pebibitspersecond(7.89),
+                    7.007727731434,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_kibibytespersecond(9.876e-7),
+                    120_556.640625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_kibibytespersecond(0.000008125),
+                    991_821.2890625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_kibibytespersecond(0.0000015),
+                    183_105.46875,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_mebibytespersecond(0.0009876),
+                    117_731.0943604,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_mebibytespersecond(0.0045),
+                    536_441.8029785,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_mebibytespersecond(0.0042195),
+                    503_003.5972595,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_gibibytespersecond(6.7),
+                    779_982.6562405,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_gibibytespersecond(4.2195),
+                    491_214.4504488,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_gibibytespersecond(3.33),
+                    387_663.0216837,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_tebibytespersecond(5.08),
+                    577.5291356258,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_tebibytespersecond(1.1),
+                    125.0555214938,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_tebibytespersecond(812.5),
+                    92370.55564881,
+                    0.01
+  end
+
+  test "Convert known PetaBits Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_pebibytespersecond(90.9),
+                    10.09192729384,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_pebibytespersecond(81.0),
+                    8.992806499464,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBitsPerSecond.to_pebibytespersecond(11.0),
+                    1.221245327088,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to Bits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_bitspersecond(3.33e-11),
+                    266_400.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_bitspersecond(4.2195e-11),
+                    337_560.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_bitspersecond(2.5e-11),
+                    200_000.0,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to KiloBits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_kilobitspersecond(3.33e-8),
+                    266_400.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_kilobitspersecond(7.0e-8),
+                    560_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_kilobitspersecond(1.234e-7),
+                    987_200.0,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to MegaBits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_megabitspersecond(0.0000333),
+                    266_400.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_megabitspersecond(0.00008125),
+                    650_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_megabitspersecond(0.000025),
+                    200_000.0,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to GigaBits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_gigabitspersecond(0.067),
+                    536_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_gigabitspersecond(0.01999),
+                    159_920.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_gigabitspersecond(0.025),
+                    200_000.0,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to TeraBits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_terabitspersecond(64.0),
+                    512_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_terabitspersecond(5.08),
+                    40640.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_terabitspersecond(6.7), 53600.0, 0.01
+  end
+
+  test "Convert known PetaBytes Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_petabitspersecond(150.0),
+                    1200.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_petabitspersecond(333.0),
+                    2664.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_petabitspersecond(0.7), 5.6, 0.01
+  end
+
+  test "Convert known PetaBytes Per Second to KiloBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_kilobytespersecond(7.13e-7),
+                    713_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_kilobytespersecond(5.08e-7),
+                    508_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_kilobytespersecond(7.89e-7),
+                    789_000.0,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to MegaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_megabytespersecond(0.00064),
+                    640_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_megabytespersecond(0.00067),
+                    670_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_megabytespersecond(0.000713),
+                    713_000.0,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to GigaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_gigabytespersecond(0.333),
+                    333_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_gigabytespersecond(0.9876),
+                    987_600.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_gigabytespersecond(0.45),
+                    450_000.0,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to TeraBytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_terabytespersecond(2.5), 2500.0, 0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_terabytespersecond(25.0),
+                    25000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_terabytespersecond(4.5), 4500.0, 0.01
+  end
+
+  test "Convert known PetaBytes Per Second to Kibibits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_kibibitspersecond(6.4e-8),
+                    500_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_kibibitspersecond(8.1e-8),
+                    632_812.5,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_kibibitspersecond(2.5e-8),
+                    195_312.5,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to Mebibits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_mebibitspersecond(0.0001234),
+                    941_467.2851563,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_mebibitspersecond(0.000017),
+                    129_699.7070313,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_mebibitspersecond(0.000015),
+                    114_440.9179688,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_gibibitspersecond(0.064),
+                    476_837.1582031,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_gibibitspersecond(0.01999),
+                    148_937.1061325,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_gibibitspersecond(0.1234),
+                    919_401.6456604,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_tebibitspersecond(4.5),
+                    32741.80926383,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_tebibitspersecond(25.0),
+                    181_898.9403546,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_tebibitspersecond(1.1),
+                    8003.553375602,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_pebibitspersecond(812.5),
+                    5773.159728051,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_pebibitspersecond(2.5),
+                    17.763568394,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_pebibitspersecond(150.0),
+                    1065.81410364,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_kibibytespersecond(1.5e-7),
+                    146_484.375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_kibibytespersecond(6.7e-7),
+                    654_296.875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_kibibytespersecond(2.5e-7),
+                    244_140.625,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_mebibytespersecond(0.00064),
+                    610_351.5625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_mebibytespersecond(0.000909),
+                    866_889.9536133,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_mebibytespersecond(0.00011),
+                    104_904.1748047,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_gibibytespersecond(0.81),
+                    754_371.2854385,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_gibibytespersecond(0.5555),
+                    517_349.6901989,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_gibibytespersecond(0.17),
+                    158_324.8376846,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_tebibytespersecond(6.7),
+                    6093.614501879,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_tebibytespersecond(8.1),
+                    7366.907084361,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_tebibytespersecond(2.5),
+                    2273.736754432,
+                    0.01
+  end
+
+  test "Convert known PetaBytes Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_pebibytespersecond(12.0),
+                    10.6581410364,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_pebibytespersecond(90.9),
+                    80.73541835074,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.PetaBytesPerSecond.to_pebibytespersecond(8.1),
+                    7.194245199571,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to Bits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_bitspersecond(5.555e-7),
+                    610_778.7092296,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_bitspersecond(2.5e-7),
+                    274_877.906944,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_bitspersecond(3.66e-7),
+                    402_421.255766,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to KiloBits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_kilobitspersecond(0.0008125),
+                    893_353.197568,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_kilobitspersecond(0.00067),
+                    736_672.7906099,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_kilobitspersecond(0.0007),
+                    769_658.1394432,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to MegaBits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_megabitspersecond(0.909),
+                    999_456.0696484,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_megabitspersecond(0.42195),
+                    463_938.9313401,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_megabitspersecond(0.1234),
+                    135_679.7348676,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to GigaBits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_gigabitspersecond(8.1),
+                    8906.044184986,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_gigabitspersecond(55.55),
+                    61077.87092296,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_gigabitspersecond(64.0),
+                    70368.74417766,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to TeraBits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_terabitspersecond(4.5),
+                    4.947802324992,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_terabitspersecond(3.3),
+                    3.628388371661,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_terabitspersecond(123.4),
+                    135.6797348676,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_petabitspersecond(8100.0),
+                    8.906044184986,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_petabitspersecond(9090.0),
+                    9.994560696484,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_petabitspersecond(5555.0),
+                    6.107787092296,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to KiloBytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_kilobytespersecond(0.0064),
+                    879_609.3022208,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_kilobytespersecond(0.0011),
+                    151_182.8488192,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_kilobytespersecond(0.0025),
+                    343_597.38368,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to MegaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_megabytespersecond(3.33),
+                    457_671.7150618,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_megabytespersecond(0.9876),
+                    135_734.7104489,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_megabytespersecond(1.5),
+                    206_158.430208,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to GigaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_gigabytespersecond(19.99),
+                    2747.404679905,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_gigabytespersecond(42.195),
+                    5799.236641751,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_gigabytespersecond(2.5),
+                    343.59738368,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to TeraBytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_terabytespersecond(8.1),
+                    1.113255523123,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_terabytespersecond(12.0),
+                    1.649267441664,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_terabytespersecond(812.5),
+                    111.669149696,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_petabytespersecond(55550.0),
+                    7.63473386537,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_petabytespersecond(33000.0),
+                    4.535485464576,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_petabytespersecond(42195.0),
+                    5.799236641751,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to Kibibits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_kibibitspersecond(0.0001234),
+                    132_499.7410816,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_kibibitspersecond(0.00015),
+                    161_061.2736,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_kibibitspersecond(0.00025),
+                    268_435.456,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to Mebibits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_mebibitspersecond(0.11),
+                    115_343.36,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_mebibitspersecond(0.45),
+                    471_859.2,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_mebibitspersecond(0.67),
+                    702_545.92,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_gibibitspersecond(6.7), 6860.8, 0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_gibibitspersecond(333.0),
+                    340_992.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_gibibitspersecond(0.7), 716.8, 0.01
+  end
+
+  test "Convert known Tebibits Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_pebibitspersecond(2500.0),
+                    2.44140625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_pebibitspersecond(8125.0),
+                    7.9345703125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_pebibitspersecond(7000.0),
+                    6.8359375,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_kibibytespersecond(0.0033),
+                    442_918.5024,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_kibibytespersecond(0.007),
+                    939_524.096,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_kibibytespersecond(0.0067),
+                    899_258.7776,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_mebibytespersecond(1.234),
+                    161_742.848,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_mebibytespersecond(1.999),
+                    262_012.928,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_mebibytespersecond(1.2),
+                    157_286.4,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_gibibytespersecond(1.1), 140.8, 0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_gibibytespersecond(90.9),
+                    11635.2,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_gibibytespersecond(71.3), 9126.4, 0.01
+  end
+
+  test "Convert known Tebibits Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_tebibytespersecond(17.0), 2.125, 0.01
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_tebibytespersecond(36.6), 4.575, 0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_tebibytespersecond(90.9),
+                    11.3625,
+                    0.01
+  end
+
+  test "Convert known Tebibits Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_pebibytespersecond(55550.0),
+                    6.781005859375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_pebibytespersecond(67000.0),
+                    8.1787109375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibitsPerSecond.to_pebibytespersecond(81000.0),
+                    9.8876953125,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to Bits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_bitspersecond(6.7e-8),
+                    589_338.2324879,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_bitspersecond(1.7e-8),
+                    149_533.5813775,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_bitspersecond(5.555e-8),
+                    488_622.9673837,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to KiloBits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_kilobitspersecond(0.000033),
+                    290_271.0697329,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_kilobitspersecond(0.000081),
+                    712_483.5347988,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_kilobitspersecond(0.000012),
+                    105_553.1162665,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to MegaBits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_megabitspersecond(0.025),
+                    219_902.3255552,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_megabitspersecond(0.067),
+                    589_338.2324879,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_megabitspersecond(0.09876),
+                    868_702.1468733,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to GigaBits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_gigabitspersecond(15.0),
+                    131_941.3953331,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_gigabitspersecond(19.99),
+                    175_833.8995139,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_gigabitspersecond(4.5),
+                    39582.41859994,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to TeraBits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_terabitspersecond(5.08),
+                    44.68415255282,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_terabitspersecond(25.0),
+                    219.9023255552,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_terabitspersecond(7.89),
+                    69.40117394522,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_petabitspersecond(987.6),
+                    8.687021468733,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_petabitspersecond(670.0),
+                    5.893382324879,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_petabitspersecond(120.0),
+                    1.055531162665,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to KiloBytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_kilobytespersecond(0.00045),
+                    494_780.2324992,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_kilobytespersecond(0.00011),
+                    120_946.2790554,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_kilobytespersecond(0.00081),
+                    890_604.4184986,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to MegaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_megabytespersecond(0.366),
+                    402_421.255766,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_megabytespersecond(0.81),
+                    890_604.4184986,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_megabytespersecond(0.45),
+                    494_780.2324992,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to GigaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_gigabytespersecond(90.9),
+                    99945.60696484,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_gigabytespersecond(8.1),
+                    8906.044184986,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_gigabytespersecond(150.0),
+                    164_926.7441664,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to TeraBytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_terabytespersecond(2.5),
+                    2.74877906944,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_terabytespersecond(71.3),
+                    78.39517906043,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_terabytespersecond(7.0),
+                    7.696581394432,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_petabytespersecond(1500.0),
+                    1.649267441664,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_petabytespersecond(8100.0),
+                    8.906044184986,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_petabytespersecond(2500.0),
+                    2.74877906944,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to Kibibits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_kibibitspersecond(0.0000713),
+                    612_462.3364096,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_kibibitspersecond(0.000045),
+                    386_547.05664,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_kibibitspersecond(0.000025),
+                    214_748.3648,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to Mebibits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_mebibitspersecond(0.0333),
+                    279_340.6464,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_mebibitspersecond(0.042195),
+                    353_957.31456,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_mebibitspersecond(0.05555),
+                    465_987.1744,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_gibibitspersecond(71.3),
+                    584_089.6,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_gibibitspersecond(12.34),
+                    101_089.28,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_gibibitspersecond(6.7), 54886.4, 0.01
+  end
+
+  test "Convert known Tebibytes Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_tebibitspersecond(333.0),
+                    2664.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_tebibitspersecond(7.89), 63.12, 0.01
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_tebibitspersecond(0.7), 5.6, 0.01
+  end
+
+  test "Convert known Tebibytes Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_pebibitspersecond(250.0),
+                    1.953125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_pebibitspersecond(330.0),
+                    2.578125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_pebibitspersecond(199.9),
+                    1.56171875,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_kibibytespersecond(0.00067),
+                    719_407.02208,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_kibibytespersecond(0.00015),
+                    161_061.2736,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_kibibytespersecond(0.0007),
+                    751_619.2768,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_mebibytespersecond(0.45),
+                    471_859.2,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_mebibytespersecond(0.1999),
+                    209_610.3424,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_mebibytespersecond(0.42195),
+                    442_446.6432,
+                    0.01
+  end
+
+  test "Convert known Tebibytes Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_gibibytespersecond(17.0),
+                    17408.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_gibibytespersecond(64.0),
+                    65536.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_gibibytespersecond(2.5), 2560.0, 0.01
+  end
+
+  test "Convert known Tebibytes Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_pebibytespersecond(1999.0),
+                    1.9521484375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_pebibytespersecond(1100.0),
+                    1.07421875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TebibytesPerSecond.to_pebibytespersecond(3660.0),
+                    3.57421875,
                     0.01
   end
 
@@ -1080,6 +4968,12 @@ defmodule PutridParrot.Units.DataTransferRate do
     assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_gigabitspersecond(8.19), 8190.0, 0.01
   end
 
+  test "Convert known TeraBits Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_petabitspersecond(1999.0), 1.999, 0.01
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_petabitspersecond(7890.0), 7.89, 0.01
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_petabitspersecond(9876.0), 9.876, 0.01
+  end
+
   test "Convert known TeraBits Per Second to KiloBytes Per Second" do
     assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_kilobytespersecond(0.0009),
                     112_500.0,
@@ -1122,6 +5016,18 @@ defmodule PutridParrot.Units.DataTransferRate do
     assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_terabytespersecond(0.8), 0.1, 0.01
   end
 
+  test "Convert known TeraBits Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_petabytespersecond(15000.0),
+                    1.875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_petabytespersecond(17000.0),
+                    2.125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_petabytespersecond(64000.0), 8.0, 0.01
+  end
+
   test "Convert known TeraBits Per Second to Kibibits Per Second" do
     assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_kibibitspersecond(0.0009),
                     878_906.25,
@@ -1137,16 +5043,128 @@ defmodule PutridParrot.Units.DataTransferRate do
   end
 
   test "Convert known TeraBits Per Second to Mebibits Per Second" do
-    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_mebibitspersecond(0.9),
-                    858_306.59999,
-                    0.01
-
     assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_mebibitspersecond(4.6e-3),
                     4386.9,
                     0.01
 
     assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_mebibitspersecond(0.00123),
                     1173.0194092,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_mebibitspersecond(0.7),
+                    667_572.0214844,
+                    0.01
+  end
+
+  test "Convert known TeraBits Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_gibibitspersecond(71.3),
+                    66403.29957008,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_gibibitspersecond(55.55),
+                    51734.96901989,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_gibibitspersecond(333.0),
+                    310_130.417347,
+                    0.01
+  end
+
+  test "Convert known TeraBits Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_tebibitspersecond(7.89),
+                    7.175913196988,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_tebibitspersecond(25.0),
+                    22.73736754432,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_tebibitspersecond(333.0),
+                    302.8617356904,
+                    0.01
+  end
+
+  test "Convert known TeraBits Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_pebibitspersecond(5080.0),
+                    4.511946372077,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_pebibitspersecond(9876.0),
+                    8.771650072958,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_pebibitspersecond(1200.0),
+                    1.06581410364,
+                    0.01
+  end
+
+  test "Convert known TeraBits Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_kibibytespersecond(0.0081),
+                    988_769.53125,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_kibibytespersecond(0.007),
+                    854_492.1875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_kibibytespersecond(0.0017),
+                    207_519.53125,
+                    0.01
+  end
+
+  test "Convert known TeraBits Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_mebibytespersecond(0.9876),
+                    117_731.0943604,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_mebibytespersecond(1.999),
+                    238_299.369812,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_mebibytespersecond(0.7),
+                    83446.50268555,
+                    0.01
+  end
+
+  test "Convert known TeraBits Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_gibibytespersecond(90.9),
+                    10582.15275407,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_gibibytespersecond(150.0),
+                    17462.29827404,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_gibibytespersecond(7.89),
+                    918.5168892145,
+                    0.01
+  end
+
+  test "Convert known TeraBits Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_tebibytespersecond(33.0),
+                    3.751665644813,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_tebibytespersecond(98.76),
+                    11.22771209339,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_tebibytespersecond(17.0),
+                    1.932676241267,
+                    0.01
+  end
+
+  test "Convert known TeraBits Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_pebibytespersecond(81250.0),
+                    9.020562075079,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_pebibytespersecond(33000.0),
+                    3.663735981263,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBitsPerSecond.to_pebibytespersecond(17000.0),
+                    1.887379141863,
                     0.01
   end
 
@@ -1208,6 +5226,18 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
+  test "Convert known TeraBytes Per Second to PetaBits Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_petabitspersecond(700.0), 5.6, 0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_petabitspersecond(1234.0),
+                    9.872,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_petabitspersecond(199.9),
+                    1.5992,
+                    0.01
+  end
+
   test "Convert known TeraBytes Per Second to KiloBytes Per Second" do
     assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_kilobytespersecond(0.0009),
                     900_000.0,
@@ -1243,6 +5273,15 @@ defmodule PutridParrot.Units.DataTransferRate do
                     0.01
   end
 
+  test "Convert known TeraBytes Per Second to PetaBytes Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_petabytespersecond(4500.0), 4.5, 0.01
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_petabytespersecond(1700.0), 1.7, 0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_petabytespersecond(8125.0),
+                    8.125,
+                    0.01
+  end
+
   test "Convert known TeraBytes Per Second to Kibibits Per Second" do
     assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_kibibitspersecond(0.0009),
                     7_031_250.0,
@@ -1258,16 +5297,128 @@ defmodule PutridParrot.Units.DataTransferRate do
   end
 
   test "Convert known TeraBytes Per Second to Mebibits Per Second" do
-    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_mebibitspersecond(0.01),
-                    76293.95,
-                    0.01
-
     assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_mebibitspersecond(0.008),
                     61035.156,
                     0.01
 
     assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_mebibitspersecond(2.0),
                     15_258_789.0625,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_mebibitspersecond(0.0508),
+                    387_573.2421875,
+                    0.01
+  end
+
+  test "Convert known TeraBytes Per Second to Gibibits Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_gibibitspersecond(19.99),
+                    148_937.1061325,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_gibibitspersecond(3.3),
+                    24586.91596985,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_gibibitspersecond(90.9),
+                    677_257.7762604,
+                    0.01
+  end
+
+  test "Convert known TeraBytes Per Second to Tebibits Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_tebibitspersecond(812.5),
+                    5911.715561524,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_tebibitspersecond(3.3),
+                    24.01066012681,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_tebibitspersecond(4.5),
+                    32.74180926383,
+                    0.01
+  end
+
+  test "Convert known TeraBytes Per Second to Pebibits Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_pebibitspersecond(508.0),
+                    3.609557097661,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_pebibitspersecond(199.9),
+                    1.420374928784,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_pebibitspersecond(250.0),
+                    1.7763568394,
+                    0.01
+  end
+
+  test "Convert known TeraBytes Per Second to Kibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_kibibytespersecond(0.00064),
+                    625_000.0,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_kibibytespersecond(0.000366),
+                    357_421.875,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_kibibytespersecond(0.00025),
+                    244_140.625,
+                    0.01
+  end
+
+  test "Convert known TeraBytes Per Second to Mebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_mebibytespersecond(0.15),
+                    143_051.1474609,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_mebibytespersecond(0.8125),
+                    774_860.3820801,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_mebibytespersecond(0.25),
+                    238_418.5791016,
+                    0.01
+  end
+
+  test "Convert known TeraBytes Per Second to Gibibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_gibibytespersecond(7.89),
+                    7348.135113716,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_gibibytespersecond(25.0),
+                    23283.06436539,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_gibibytespersecond(0.7),
+                    651.9258022308,
+                    0.01
+  end
+
+  test "Convert known TeraBytes Per Second to Tebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_tebibytespersecond(19.99),
+                    18.18079908844,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_tebibytespersecond(55.55),
+                    50.52243068349,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_tebibytespersecond(25.0),
+                    22.73736754432,
+                    0.01
+  end
+
+  test "Convert known TeraBytes Per Second to Pebibytes Per Second" do
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_pebibytespersecond(3300.0),
+                    2.93098878501,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_pebibytespersecond(5555.0),
+                    4.933831121434,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.TeraBytesPerSecond.to_pebibytespersecond(8125.0),
+                    7.216449660064,
                     0.01
   end
 end

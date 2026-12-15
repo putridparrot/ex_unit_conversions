@@ -33,6 +33,11 @@ defmodule PutridParrot.Units.Degrees do
   Converts the supplied Degrees value to Seconds Of Arc
   """
   def to_secondsofarc(value), do: value * 3600.0
+
+  @doc """
+  Converts the supplied Degrees value to Turns
+  """
+  def to_turns(value), do: value / 360.0
 end
 
 defmodule PutridParrot.Units.Gradians do
@@ -64,6 +69,11 @@ defmodule PutridParrot.Units.Gradians do
   Converts the supplied Gradians value to Seconds Of Arc
   """
   def to_secondsofarc(value), do: value * 3240.0
+
+  @doc """
+  Converts the supplied Gradians value to Turns
+  """
+  def to_turns(value), do: value / 400.0
 end
 
 defmodule PutridParrot.Units.Milliradians do
@@ -95,6 +105,11 @@ defmodule PutridParrot.Units.Milliradians do
   Converts the supplied Milliradians value to Seconds Of Arc
   """
   def to_secondsofarc(value), do: value * (3600.0 * 180.0) / (1000.0 * Math.pi())
+
+  @doc """
+  Converts the supplied Milliradians value to Turns
+  """
+  def to_turns(value), do: value / (2000.0 * Math.pi())
 end
 
 defmodule PutridParrot.Units.MinuteOfArc do
@@ -126,6 +141,11 @@ defmodule PutridParrot.Units.MinuteOfArc do
   Converts the supplied Minute Of Arc value to Seconds Of Arc
   """
   def to_secondsofarc(value), do: value * 60.0
+
+  @doc """
+  Converts the supplied Minute Of Arc value to Turns
+  """
+  def to_turns(value), do: value / 21600.0
 end
 
 defmodule PutridParrot.Units.Radians do
@@ -157,6 +177,11 @@ defmodule PutridParrot.Units.Radians do
   Converts the supplied Radians value to Seconds Of Arc
   """
   def to_secondsofarc(value), do: value * (3600.0 * 180.0) / Math.pi()
+
+  @doc """
+  Converts the supplied Radians value to Turns
+  """
+  def to_turns(value), do: value / (2.0 * Math.pi())
 end
 
 defmodule PutridParrot.Units.SecondsOfArc do
@@ -188,4 +213,45 @@ defmodule PutridParrot.Units.SecondsOfArc do
   Converts the supplied Seconds Of Arc value to Minute Of Arc
   """
   def to_minuteofarc(value), do: value / 60.0
+
+  @doc """
+  Converts the supplied Seconds Of Arc value to Turns
+  """
+  def to_turns(value), do: value / 1.296e+6
+end
+
+defmodule PutridParrot.Units.Turns do
+  @moduledoc """
+  Turns conversion functions
+  """
+
+  @doc """
+  Converts the supplied Turns value to Degrees
+  """
+  def to_degrees(value), do: value * 360.0
+
+  @doc """
+  Converts the supplied Turns value to Radians
+  """
+  def to_radians(value), do: value * 2.0 * Math.pi()
+
+  @doc """
+  Converts the supplied Turns value to Gradians
+  """
+  def to_gradians(value), do: value * 400.0
+
+  @doc """
+  Converts the supplied Turns value to Milliradians
+  """
+  def to_milliradians(value), do: value * 2000.0 * Math.pi()
+
+  @doc """
+  Converts the supplied Turns value to Minute Of Arc
+  """
+  def to_minuteofarc(value), do: value * 21600.0
+
+  @doc """
+  Converts the supplied Turns value to Seconds Of Arc
+  """
+  def to_secondsofarc(value), do: value * 1.296e+6
 end

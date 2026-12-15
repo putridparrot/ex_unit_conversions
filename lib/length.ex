@@ -48,6 +48,16 @@ defmodule PutridParrot.Units.Centimetres do
   Converts the supplied Centimetres value to Nautical Miles
   """
   def to_nauticalmiles(value), do: value / 185_200.0
+
+  @doc """
+  Converts the supplied Centimetres value to Micrometres
+  """
+  def to_micrometres(value), do: value * 10000.0
+
+  @doc """
+  Converts the supplied Centimetres value to Nanometres
+  """
+  def to_nanometres(value), do: value * 1.0e+7
 end
 
 defmodule PutridParrot.Units.Feet do
@@ -94,6 +104,16 @@ defmodule PutridParrot.Units.Feet do
   Converts the supplied Feet value to Nautical Miles
   """
   def to_nauticalmiles(value), do: value / 6076.12
+
+  @doc """
+  Converts the supplied Feet value to Micrometres
+  """
+  def to_micrometres(value), do: value * 304_800.0
+
+  @doc """
+  Converts the supplied Feet value to Nanometres
+  """
+  def to_nanometres(value), do: value * 3.048e+8
 end
 
 defmodule PutridParrot.Units.Inches do
@@ -140,6 +160,16 @@ defmodule PutridParrot.Units.Inches do
   Converts the supplied Inches value to Nautical Miles
   """
   def to_nauticalmiles(value), do: value / 72913.4
+
+  @doc """
+  Converts the supplied Inches value to Micrometres
+  """
+  def to_micrometres(value), do: value * 25400.0
+
+  @doc """
+  Converts the supplied Inches value to Nanometres
+  """
+  def to_nanometres(value), do: value * 2.54e+7
 end
 
 defmodule PutridParrot.Units.Kilometres do
@@ -186,6 +216,16 @@ defmodule PutridParrot.Units.Kilometres do
   Converts the supplied Kilometres value to Nautical Miles
   """
   def to_nauticalmiles(value), do: value / 1.85200
+
+  @doc """
+  Converts the supplied Kilometres value to Micrometres
+  """
+  def to_micrometres(value), do: value * 1.0e+9
+
+  @doc """
+  Converts the supplied Kilometres value to Nanometres
+  """
+  def to_nanometres(value), do: value * 1.0e+12
 end
 
 defmodule PutridParrot.Units.Metres do
@@ -232,6 +272,72 @@ defmodule PutridParrot.Units.Metres do
   Converts the supplied Metres value to Nautical Miles
   """
   def to_nauticalmiles(value), do: value / 1852.0
+
+  @doc """
+  Converts the supplied Metres value to Micrometres
+  """
+  def to_micrometres(value), do: value * 1.0e+6
+
+  @doc """
+  Converts the supplied Metres value to Nanometres
+  """
+  def to_nanometres(value), do: value * 1.0e+9
+end
+
+defmodule PutridParrot.Units.Micrometres do
+  @moduledoc """
+  Micrometres conversion functions
+  """
+
+  @doc """
+  Converts the supplied Micrometres value to Millimetres
+  """
+  def to_millimetres(value), do: value / 1000.0
+
+  @doc """
+  Converts the supplied Micrometres value to Centimetres
+  """
+  def to_centimetres(value), do: value / 10000.0
+
+  @doc """
+  Converts the supplied Micrometres value to Metres
+  """
+  def to_metres(value), do: value / 1.0e+6
+
+  @doc """
+  Converts the supplied Micrometres value to Kilometres
+  """
+  def to_kilometres(value), do: value / 1.0e+9
+
+  @doc """
+  Converts the supplied Micrometres value to Inches
+  """
+  def to_inches(value), do: value / 25400.0
+
+  @doc """
+  Converts the supplied Micrometres value to Feet
+  """
+  def to_feet(value), do: value / 304_800.0
+
+  @doc """
+  Converts the supplied Micrometres value to Yards
+  """
+  def to_yards(value), do: value / 914_400.0
+
+  @doc """
+  Converts the supplied Micrometres value to Miles
+  """
+  def to_miles(value), do: value / 1_609_344_000.0
+
+  @doc """
+  Converts the supplied Micrometres value to Nautical Miles
+  """
+  def to_nauticalmiles(value), do: value / 1.852e+9
+
+  @doc """
+  Converts the supplied Micrometres value to Nanometres
+  """
+  def to_nanometres(value), do: value * 1000.0
 end
 
 defmodule PutridParrot.Units.Miles do
@@ -278,6 +384,16 @@ defmodule PutridParrot.Units.Miles do
   Converts the supplied Miles value to Nautical Miles
   """
   def to_nauticalmiles(value), do: value / 1.15078
+
+  @doc """
+  Converts the supplied Miles value to Micrometres
+  """
+  def to_micrometres(value), do: value * 1_609_344_000.0
+
+  @doc """
+  Converts the supplied Miles value to Nanometres
+  """
+  def to_nanometres(value), do: value * 1_609_344_000_000.0
 end
 
 defmodule PutridParrot.Units.Millimetres do
@@ -324,6 +440,72 @@ defmodule PutridParrot.Units.Millimetres do
   Converts the supplied Millimetres value to Nautical Miles
   """
   def to_nauticalmiles(value), do: value / 1_852_000.0
+
+  @doc """
+  Converts the supplied Millimetres value to Micrometres
+  """
+  def to_micrometres(value), do: value * 1000.0
+
+  @doc """
+  Converts the supplied Millimetres value to Nanometres
+  """
+  def to_nanometres(value), do: value * 1.0e+6
+end
+
+defmodule PutridParrot.Units.Nanometres do
+  @moduledoc """
+  Nanometres conversion functions
+  """
+
+  @doc """
+  Converts the supplied Nanometres value to Millimetres
+  """
+  def to_millimetres(value), do: value / 1.0e+6
+
+  @doc """
+  Converts the supplied Nanometres value to Centimetres
+  """
+  def to_centimetres(value), do: value / 1.0e+7
+
+  @doc """
+  Converts the supplied Nanometres value to Metres
+  """
+  def to_metres(value), do: value / 1.0e+9
+
+  @doc """
+  Converts the supplied Nanometres value to Kilometres
+  """
+  def to_kilometres(value), do: value / 1.0e+12
+
+  @doc """
+  Converts the supplied Nanometres value to Inches
+  """
+  def to_inches(value), do: value / 2.54e+7
+
+  @doc """
+  Converts the supplied Nanometres value to Feet
+  """
+  def to_feet(value), do: value / 3.048e+8
+
+  @doc """
+  Converts the supplied Nanometres value to Yards
+  """
+  def to_yards(value), do: value / 9.144e+8
+
+  @doc """
+  Converts the supplied Nanometres value to Miles
+  """
+  def to_miles(value), do: value / 1_609_344_000_000.0
+
+  @doc """
+  Converts the supplied Nanometres value to Nautical Miles
+  """
+  def to_nauticalmiles(value), do: value / 1.852e+12
+
+  @doc """
+  Converts the supplied Nanometres value to Micrometres
+  """
+  def to_micrometres(value), do: value / 1000.0
 end
 
 defmodule PutridParrot.Units.NauticalMiles do
@@ -370,6 +552,16 @@ defmodule PutridParrot.Units.NauticalMiles do
   Converts the supplied Nautical Miles value to Miles
   """
   def to_miles(value), do: value * 1.15078
+
+  @doc """
+  Converts the supplied Nautical Miles value to Micrometres
+  """
+  def to_micrometres(value), do: value * 1.852e+9
+
+  @doc """
+  Converts the supplied Nautical Miles value to Nanometres
+  """
+  def to_nanometres(value), do: value * 1.852e+12
 end
 
 defmodule PutridParrot.Units.Yards do
@@ -416,4 +608,14 @@ defmodule PutridParrot.Units.Yards do
   Converts the supplied Yards value to Nautical Miles
   """
   def to_nauticalmiles(value), do: value / 2025.37
+
+  @doc """
+  Converts the supplied Yards value to Micrometres
+  """
+  def to_micrometres(value), do: value * 914_400.0
+
+  @doc """
+  Converts the supplied Yards value to Nanometres
+  """
+  def to_nanometres(value), do: value * 9.144e+8
 end

@@ -31,6 +31,44 @@ defmodule PutridParrot.Units.Pressure do
     assert_in_delta PutridParrot.Units.Atmospheres.to_psi(1.2), 17.6351, 0.01
   end
 
+  test "Convert known Atmospheres to Kilopascals" do
+    assert_in_delta PutridParrot.Units.Atmospheres.to_kilopascals(25.0), 2533.125, 0.01
+    assert_in_delta PutridParrot.Units.Atmospheres.to_kilopascals(1.1), 111.4575, 0.01
+    assert_in_delta PutridParrot.Units.Atmospheres.to_kilopascals(12.0), 1215.9, 0.01
+  end
+
+  test "Convert known Atmospheres to Hectopascals" do
+    assert_in_delta PutridParrot.Units.Atmospheres.to_hectopascals(4.5), 4559.625, 0.01
+    assert_in_delta PutridParrot.Units.Atmospheres.to_hectopascals(812.5), 823_265.625, 0.01
+    assert_in_delta PutridParrot.Units.Atmospheres.to_hectopascals(2.5), 2533.125, 0.01
+  end
+
+  test "Convert known Atmospheres to Megapascals" do
+    assert_in_delta PutridParrot.Units.Atmospheres.to_megapascals(17.0), 1.722525, 0.01
+    assert_in_delta PutridParrot.Units.Atmospheres.to_megapascals(36.6), 3.708495, 0.01
+    assert_in_delta PutridParrot.Units.Atmospheres.to_megapascals(25.0), 2.533125, 0.01
+  end
+
+  test "Convert known Atmospheres to Millimetres Of Mercury" do
+    assert_in_delta PutridParrot.Units.Atmospheres.to_millimetresofmercury(7.89),
+                    5996.399145715,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Atmospheres.to_millimetresofmercury(17.0),
+                    12919.99815934,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Atmospheres.to_millimetresofmercury(812.5),
+                    617_499.9120271,
+                    0.01
+  end
+
+  test "Convert known Atmospheres to Inches Of Mercury" do
+    assert_in_delta PutridParrot.Units.Atmospheres.to_inchesofmercury(6.7), 200.4724123843, 0.01
+    assert_in_delta PutridParrot.Units.Atmospheres.to_inchesofmercury(71.3), 2133.385522836, 0.01
+    assert_in_delta PutridParrot.Units.Atmospheres.to_inchesofmercury(1.1), 32.91338113772, 0.01
+  end
+
   test "Convert known Bars to Atmospheres" do
     assert_in_delta PutridParrot.Units.Bars.to_atmospheres(800.0), 789.539, 0.01
     assert_in_delta PutridParrot.Units.Bars.to_atmospheres(123.0), 121.392, 0.01
@@ -53,6 +91,387 @@ defmodule PutridParrot.Units.Pressure do
     assert_in_delta PutridParrot.Units.Bars.to_psi(8.1), 117.481, 0.01
     assert_in_delta PutridParrot.Units.Bars.to_psi(1001.0), 14518.29290, 0.01
     assert_in_delta PutridParrot.Units.Bars.to_psi(6.0), 87.0226, 0.01
+  end
+
+  test "Convert known Bars to Kilopascals" do
+    assert_in_delta PutridParrot.Units.Bars.to_kilopascals(36.6), 3660.0, 0.01
+    assert_in_delta PutridParrot.Units.Bars.to_kilopascals(5.08), 508.0, 0.01
+    assert_in_delta PutridParrot.Units.Bars.to_kilopascals(6.7), 670.0, 0.01
+  end
+
+  test "Convert known Bars to Hectopascals" do
+    assert_in_delta PutridParrot.Units.Bars.to_hectopascals(55.55), 55550.0, 0.01
+    assert_in_delta PutridParrot.Units.Bars.to_hectopascals(6.7), 6700.0, 0.01
+    assert_in_delta PutridParrot.Units.Bars.to_hectopascals(98.76), 98760.0, 0.01
+  end
+
+  test "Convert known Bars to Megapascals" do
+    assert_in_delta PutridParrot.Units.Bars.to_megapascals(19.99), 1.999, 0.01
+    assert_in_delta PutridParrot.Units.Bars.to_megapascals(70.0), 7.0, 0.01
+    assert_in_delta PutridParrot.Units.Bars.to_megapascals(45.0), 4.5, 0.01
+  end
+
+  test "Convert known Bars to Millimetres Of Mercury" do
+    assert_in_delta PutridParrot.Units.Bars.to_millimetresofmercury(4.5), 3375.277091305, 0.01
+    assert_in_delta PutridParrot.Units.Bars.to_millimetresofmercury(90.9), 68180.59724437, 0.01
+    assert_in_delta PutridParrot.Units.Bars.to_millimetresofmercury(17.0), 12751.04678938, 0.01
+  end
+
+  test "Convert known Bars to Inches Of Mercury" do
+    assert_in_delta PutridParrot.Units.Bars.to_inchesofmercury(1.1), 32.48298163111, 0.01
+    assert_in_delta PutridParrot.Units.Bars.to_inchesofmercury(42.195), 1246.017645386, 0.01
+    assert_in_delta PutridParrot.Units.Bars.to_inchesofmercury(333.0), 9833.484439236, 0.01
+  end
+
+  test "Convert known Hectopascals to Pascals" do
+    assert_in_delta PutridParrot.Units.Hectopascals.to_pascals(98.76), 9876.0, 0.01
+    assert_in_delta PutridParrot.Units.Hectopascals.to_pascals(19.99), 1999.0, 0.01
+    assert_in_delta PutridParrot.Units.Hectopascals.to_pascals(36.6), 3660.0, 0.01
+  end
+
+  test "Convert known Hectopascals to Bars" do
+    assert_in_delta PutridParrot.Units.Hectopascals.to_bars(6400.0), 6.4, 0.01
+    assert_in_delta PutridParrot.Units.Hectopascals.to_bars(8125.0), 8.125, 0.01
+    assert_in_delta PutridParrot.Units.Hectopascals.to_bars(4500.0), 4.5, 0.01
+  end
+
+  test "Convert known Hectopascals to Atmospheres" do
+    assert_in_delta PutridParrot.Units.Hectopascals.to_atmospheres(3660.0), 3.612139156181, 0.01
+    assert_in_delta PutridParrot.Units.Hectopascals.to_atmospheres(6700.0), 6.612385886997, 0.01
+    assert_in_delta PutridParrot.Units.Hectopascals.to_atmospheres(1200.0), 1.184307920059, 0.01
+  end
+
+  test "Convert known Hectopascals to Torrs" do
+    assert_in_delta PutridParrot.Units.Hectopascals.to_torrs(333.0), 249.7705403405, 0.01
+    assert_in_delta PutridParrot.Units.Hectopascals.to_torrs(98.76), 74.07609178386, 0.01
+    assert_in_delta PutridParrot.Units.Hectopascals.to_torrs(36.6), 27.45225758697, 0.01
+  end
+
+  test "Convert known Hectopascals to Psi" do
+    assert_in_delta PutridParrot.Units.Hectopascals.to_psi(150.0), 2.175566065953, 0.01
+    assert_in_delta PutridParrot.Units.Hectopascals.to_psi(250.0), 3.625943443255, 0.01
+    assert_in_delta PutridParrot.Units.Hectopascals.to_psi(123.4), 1.789765683591, 0.01
+  end
+
+  test "Convert known Hectopascals to Kilopascals" do
+    assert_in_delta PutridParrot.Units.Hectopascals.to_kilopascals(25.0), 2.5, 0.01
+    assert_in_delta PutridParrot.Units.Hectopascals.to_kilopascals(70.0), 7.0, 0.01
+    assert_in_delta PutridParrot.Units.Hectopascals.to_kilopascals(333.0), 33.3, 0.01
+  end
+
+  test "Convert known Hectopascals to Megapascals" do
+    assert_in_delta PutridParrot.Units.Hectopascals.to_megapascals(71300.0), 7.13, 0.01
+    assert_in_delta PutridParrot.Units.Hectopascals.to_megapascals(78900.0), 7.89, 0.01
+    assert_in_delta PutridParrot.Units.Hectopascals.to_megapascals(33300.0), 3.33, 0.01
+  end
+
+  test "Convert known Hectopascals to Millimetres Of Mercury" do
+    assert_in_delta PutridParrot.Units.Hectopascals.to_millimetresofmercury(12.0),
+                    9.000738910148,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Hectopascals.to_millimetresofmercury(333.0),
+                    249.7705047566,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Hectopascals.to_millimetresofmercury(98.76),
+                    74.07608123052,
+                    0.01
+  end
+
+  test "Convert known Hectopascals to Inches Of Mercury" do
+    assert_in_delta PutridParrot.Units.Hectopascals.to_inchesofmercury(199.9),
+                    5.903043661872,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Hectopascals.to_inchesofmercury(42.195),
+                    1.246017645386,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Hectopascals.to_inchesofmercury(50.8), 1.500123151691, 0.01
+  end
+
+  test "Convert known Inches Of Mercury to Pascals" do
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_pascals(25.0), 84659.71600853, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_pascals(3.3), 11175.08251313, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_pascals(17.0), 57568.6068858, 0.01
+  end
+
+  test "Convert known Inches Of Mercury to Bars" do
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_bars(170.0), 5.75686068858, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_bars(42.195), 1.428886686792, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_bars(199.9), 6.769390892042, 0.01
+  end
+
+  test "Convert known Inches Of Mercury to Atmospheres" do
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_atmospheres(78.9), 2.636921428304, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_atmospheres(45.0), 1.503947582683, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_atmospheres(55.55), 1.856539738179, 0.01
+  end
+
+  test "Convert known Inches Of Mercury to Torrs" do
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_torrs(4.5), 114.3000162839, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_torrs(90.9), 2308.860328935, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_torrs(812.5), 20637.50294015, 0.01
+  end
+
+  test "Convert known Inches Of Mercury to Psi" do
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_psi(36.6), 17.97624179741, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_psi(42.195), 20.72424925251, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_psi(55.55), 27.28361289198, 0.01
+  end
+
+  test "Convert known Inches Of Mercury to Kilopascals" do
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_kilopascals(2.5), 8.465971600853, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_kilopascals(150.0), 507.9582960512, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_kilopascals(98.76), 334.4397421201, 0.01
+  end
+
+  test "Convert known Inches Of Mercury to Hectopascals" do
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_hectopascals(42.195),
+                    1428.886686792,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_hectopascals(71.3), 2414.495100563, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_hectopascals(25.0), 846.5971600853, 0.01
+  end
+
+  test "Convert known Inches Of Mercury to Megapascals" do
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_megapascals(366.0), 1.239418242365, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_megapascals(555.5), 1.881138889709, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_megapascals(987.6), 3.344397421201, 0.01
+  end
+
+  test "Convert known Inches Of Mercury to Millimetres Of Mercury" do
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_millimetresofmercury(64.0), 1625.6, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_millimetresofmercury(0.7), 17.78, 0.01
+    assert_in_delta PutridParrot.Units.InchesOfMercury.to_millimetresofmercury(25.0), 635.0, 0.01
+  end
+
+  test "Convert known Kilopascals to Pascals" do
+    assert_in_delta PutridParrot.Units.Kilopascals.to_pascals(98.76), 98760.0, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_pascals(8.1), 8100.0, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_pascals(90.9), 90900.0, 0.01
+  end
+
+  test "Convert known Kilopascals to Bars" do
+    assert_in_delta PutridParrot.Units.Kilopascals.to_bars(333.0), 3.33, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_bars(640.0), 6.4, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_bars(150.0), 1.5, 0.01
+  end
+
+  test "Convert known Kilopascals to Atmospheres" do
+    assert_in_delta PutridParrot.Units.Kilopascals.to_atmospheres(700.0), 6.908462867012, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_atmospheres(120.0), 1.184307920059, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_atmospheres(150.0), 1.480384900074, 0.01
+  end
+
+  test "Convert known Kilopascals to Torrs" do
+    assert_in_delta PutridParrot.Units.Kilopascals.to_torrs(3.3), 24.75203552924, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_torrs(98.76), 740.7609178386, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_torrs(55.55), 416.6592647422, 0.01
+  end
+
+  test "Convert known Kilopascals to Psi" do
+    assert_in_delta PutridParrot.Units.Kilopascals.to_psi(71.3), 10.34119070016, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_psi(25.0), 3.625943443255, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_psi(150.0), 21.75566065953, 0.01
+  end
+
+  test "Convert known Kilopascals to Hectopascals" do
+    assert_in_delta PutridParrot.Units.Kilopascals.to_hectopascals(36.6), 366.0, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_hectopascals(7.89), 78.9, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_hectopascals(123.4), 1234.0, 0.01
+  end
+
+  test "Convert known Kilopascals to Megapascals" do
+    assert_in_delta PutridParrot.Units.Kilopascals.to_megapascals(3300.0), 3.3, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_megapascals(6400.0), 6.4, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_megapascals(7000.0), 7.0, 0.01
+  end
+
+  test "Convert known Kilopascals to Millimetres Of Mercury" do
+    assert_in_delta PutridParrot.Units.Kilopascals.to_millimetresofmercury(55.55),
+                    416.6592053823,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Kilopascals.to_millimetresofmercury(19.99),
+                    149.9373090115,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Kilopascals.to_millimetresofmercury(812.5),
+                    6094.250303746,
+                    0.01
+  end
+
+  test "Convert known Kilopascals to Inches Of Mercury" do
+    assert_in_delta PutridParrot.Units.Kilopascals.to_inchesofmercury(12.0), 3.543597996121, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_inchesofmercury(333.0), 98.33484439236, 0.01
+    assert_in_delta PutridParrot.Units.Kilopascals.to_inchesofmercury(25.0), 7.382495825253, 0.01
+  end
+
+  test "Convert known Megapascals to Pascals" do
+    assert_in_delta PutridParrot.Units.Megapascals.to_pascals(0.67), 670_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_pascals(0.8125), 812_500.0, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_pascals(0.9876), 987_600.0, 0.01
+  end
+
+  test "Convert known Megapascals to Bars" do
+    assert_in_delta PutridParrot.Units.Megapascals.to_bars(123.4), 1234.0, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_bars(333.0), 3330.0, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_bars(64.0), 640.0, 0.01
+  end
+
+  test "Convert known Megapascals to Atmospheres" do
+    assert_in_delta PutridParrot.Units.Megapascals.to_atmospheres(64.0), 631.6308906982, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_atmospheres(6.7), 66.12385886997, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_atmospheres(12.0), 118.4307920059, 0.01
+  end
+
+  test "Convert known Megapascals to Torrs" do
+    assert_in_delta PutridParrot.Units.Megapascals.to_torrs(123.4), 925_576.1164569, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_torrs(4.5), 33752.77572169, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_torrs(3.3), 24752.03552924, 0.01
+  end
+
+  test "Convert known Megapascals to Psi" do
+    assert_in_delta PutridParrot.Units.Megapascals.to_psi(1.1), 159.5415115032, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_psi(17.0), 2465.641541414, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_psi(98.76), 14323.92697824, 0.01
+  end
+
+  test "Convert known Megapascals to Kilopascals" do
+    assert_in_delta PutridParrot.Units.Megapascals.to_kilopascals(64.0), 64000.0, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_kilopascals(333.0), 333_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_kilopascals(8.1), 8100.0, 0.01
+  end
+
+  test "Convert known Megapascals to Hectopascals" do
+    assert_in_delta PutridParrot.Units.Megapascals.to_hectopascals(12.34), 123_400.0, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_hectopascals(90.9), 909_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_hectopascals(3.3), 33000.0, 0.01
+  end
+
+  test "Convert known Megapascals to Millimetres Of Mercury" do
+    assert_in_delta PutridParrot.Units.Megapascals.to_millimetresofmercury(123.4),
+                    925_575.9845935,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Megapascals.to_millimetresofmercury(17.0),
+                    127_510.4678938,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Megapascals.to_millimetresofmercury(8.1),
+                    60754.9876435,
+                    0.01
+  end
+
+  test "Convert known Megapascals to Inches Of Mercury" do
+    assert_in_delta PutridParrot.Units.Megapascals.to_inchesofmercury(5.08), 1500.123151691, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_inchesofmercury(8.1), 2391.928647382, 0.01
+    assert_in_delta PutridParrot.Units.Megapascals.to_inchesofmercury(123.4), 36439.99939345, 0.01
+  end
+
+  test "Convert known Millimetres Of Mercury to Pascals" do
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_pascals(42.195),
+                    5625.538136976,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_pascals(123.4),
+                    16451.98260701,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_pascals(19.99),
+                    2665.114524426,
+                    0.01
+  end
+
+  test "Convert known Millimetres Of Mercury to Bars" do
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_bars(5555.0), 7.406058620903, 0.01
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_bars(1999.0), 2.665114524426, 0.01
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_bars(3330.0), 4.43963550092, 0.01
+  end
+
+  test "Convert known Millimetres Of Mercury to Atmospheres" do
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_atmospheres(5555.0),
+                    7.309211567632,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_atmospheres(2500.0),
+                    3.28947415285,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_atmospheres(6700.0),
+                    8.815790729637,
+                    0.01
+  end
+
+  test "Convert known Millimetres Of Mercury to Torrs" do
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_torrs(90.9), 90.90001295019, 0.01
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_torrs(333.0), 333.0000474413, 0.01
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_torrs(25.0), 25.00000356166, 0.01
+  end
+
+  test "Convert known Millimetres Of Mercury to Psi" do
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_psi(123.4), 2.386158338498, 0.01
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_psi(250.0), 4.834194364866, 0.01
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_psi(70.0), 1.353574422162, 0.01
+  end
+
+  test "Convert known Millimetres Of Mercury to Kilopascals" do
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_kilopascals(150.0),
+                    19.99835811225,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_kilopascals(8.1),
+                    1.079911338062,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_kilopascals(812.5),
+                    108.3244397747,
+                    0.01
+  end
+
+  test "Convert known Millimetres Of Mercury to Hectopascals" do
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_hectopascals(19.99),
+                    26.65114524426,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_hectopascals(55.55),
+                    74.06058620903,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_hectopascals(3.3),
+                    4.399638784695,
+                    0.01
+  end
+
+  test "Convert known Millimetres Of Mercury to Megapascals" do
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_megapascals(33000.0),
+                    4.399638784695,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_megapascals(25000.0),
+                    3.333059685375,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_megapascals(19990.0),
+                    2.665114524426,
+                    0.01
+  end
+
+  test "Convert known Millimetres Of Mercury to Inches Of Mercury" do
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_inchesofmercury(250.0),
+                    9.842519685039,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_inchesofmercury(81.0),
+                    3.188976377953,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.MillimetresOfMercury.to_inchesofmercury(78.9),
+                    3.106299212598,
+                    0.01
   end
 
   test "Convert known Pascals to Atmospheres" do
@@ -79,6 +498,44 @@ defmodule PutridParrot.Units.Pressure do
     assert_in_delta PutridParrot.Units.Pascals.to_psi(1000.0), 0.145038, 0.01
   end
 
+  test "Convert known Pascals to Kilopascals" do
+    assert_in_delta PutridParrot.Units.Pascals.to_kilopascals(7130.0), 7.13, 0.01
+    assert_in_delta PutridParrot.Units.Pascals.to_kilopascals(1100.0), 1.1, 0.01
+    assert_in_delta PutridParrot.Units.Pascals.to_kilopascals(1999.0), 1.999, 0.01
+  end
+
+  test "Convert known Pascals to Hectopascals" do
+    assert_in_delta PutridParrot.Units.Pascals.to_hectopascals(250.0), 2.5, 0.01
+    assert_in_delta PutridParrot.Units.Pascals.to_hectopascals(508.0), 5.08, 0.01
+    assert_in_delta PutridParrot.Units.Pascals.to_hectopascals(812.5), 8.125, 0.01
+  end
+
+  test "Convert known Pascals to Megapascals" do
+    assert_in_delta PutridParrot.Units.Pascals.to_megapascals(2.5e+6), 2.5, 0.01
+    assert_in_delta PutridParrot.Units.Pascals.to_megapascals(5.08e+6), 5.08, 0.01
+    assert_in_delta PutridParrot.Units.Pascals.to_megapascals(3.66e+6), 3.66, 0.01
+  end
+
+  test "Convert known Pascals to Millimetres Of Mercury" do
+    assert_in_delta PutridParrot.Units.Pascals.to_millimetresofmercury(909.0),
+                    6.818059724437,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Pascals.to_millimetresofmercury(366.0),
+                    2.745225367595,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Pascals.to_millimetresofmercury(333.0),
+                    2.497705047566,
+                    0.01
+  end
+
+  test "Convert known Pascals to Inches Of Mercury" do
+    assert_in_delta PutridParrot.Units.Pascals.to_inchesofmercury(3660.0), 1.080797388817, 0.01
+    assert_in_delta PutridParrot.Units.Pascals.to_inchesofmercury(5555.0), 1.640390572371, 0.01
+    assert_in_delta PutridParrot.Units.Pascals.to_inchesofmercury(15000.0), 4.429497495152, 0.01
+  end
+
   test "Convert known Psi to Bars" do
     assert_in_delta PutridParrot.Units.Psi.to_bars(900.0), 62.0528, 0.01
     assert_in_delta PutridParrot.Units.Psi.to_bars(134.0), 9.23897, 0.01
@@ -103,6 +560,36 @@ defmodule PutridParrot.Units.Pressure do
     assert_in_delta PutridParrot.Units.Psi.to_torrs(0.5), 25.8575, 0.01
   end
 
+  test "Convert known Psi to Kilopascals" do
+    assert_in_delta PutridParrot.Units.Psi.to_kilopascals(3.3), 22.75269906746, 0.01
+    assert_in_delta PutridParrot.Units.Psi.to_kilopascals(17.0), 117.2108739839, 0.01
+    assert_in_delta PutridParrot.Units.Psi.to_kilopascals(25.0), 172.3689323292, 0.01
+  end
+
+  test "Convert known Psi to Hectopascals" do
+    assert_in_delta PutridParrot.Units.Psi.to_hectopascals(2.5), 172.3689323292, 0.01
+    assert_in_delta PutridParrot.Units.Psi.to_hectopascals(19.99), 1378.261982904, 0.01
+    assert_in_delta PutridParrot.Units.Psi.to_hectopascals(17.0), 1172.108739839, 0.01
+  end
+
+  test "Convert known Psi to Megapascals" do
+    assert_in_delta PutridParrot.Units.Psi.to_megapascals(1234.0), 8.50813049977, 0.01
+    assert_in_delta PutridParrot.Units.Psi.to_megapascals(670.0), 4.619487386423, 0.01
+    assert_in_delta PutridParrot.Units.Psi.to_megapascals(555.5), 3.830037676355, 0.01
+  end
+
+  test "Convert known Psi to Millimetres Of Mercury" do
+    assert_in_delta PutridParrot.Units.Psi.to_millimetresofmercury(812.5), 42018.37672815, 0.01
+    assert_in_delta PutridParrot.Units.Psi.to_millimetresofmercury(36.6), 1892.766262462, 0.01
+    assert_in_delta PutridParrot.Units.Psi.to_millimetresofmercury(17.0), 879.1537284658, 0.01
+  end
+
+  test "Convert known Psi to Inches Of Mercury" do
+    assert_in_delta PutridParrot.Units.Psi.to_inchesofmercury(55.55), 113.100948625, 0.01
+    assert_in_delta PutridParrot.Units.Psi.to_inchesofmercury(98.76), 201.0774020919, 0.01
+    assert_in_delta PutridParrot.Units.Psi.to_inchesofmercury(17.0), 34.6123515144, 0.01
+  end
+
   test "Convert known Torrs to Bars" do
     assert_in_delta PutridParrot.Units.Torrs.to_bars(100.0), 0.133322, 0.01
     assert_in_delta PutridParrot.Units.Torrs.to_bars(9000.1), 11.9991465, 0.01
@@ -125,5 +612,35 @@ defmodule PutridParrot.Units.Pressure do
     assert_in_delta PutridParrot.Units.Torrs.to_psi(4500.0), 87.01549, 0.01
     assert_in_delta PutridParrot.Units.Torrs.to_psi(1234.0), 23.86158, 0.01
     assert_in_delta PutridParrot.Units.Torrs.to_psi(900.0), 17.4031, 0.01
+  end
+
+  test "Convert known Torrs to Kilopascals" do
+    assert_in_delta PutridParrot.Units.Torrs.to_kilopascals(71.3), 9.505884868421, 0.01
+    assert_in_delta PutridParrot.Units.Torrs.to_kilopascals(98.76), 13.16691710526, 0.01
+    assert_in_delta PutridParrot.Units.Torrs.to_kilopascals(50.8), 6.772776315789, 0.01
+  end
+
+  test "Convert known Torrs to Hectopascals" do
+    assert_in_delta PutridParrot.Units.Torrs.to_hectopascals(98.76), 131.6691710526, 0.01
+    assert_in_delta PutridParrot.Units.Torrs.to_hectopascals(3.3), 4.399638157895, 0.01
+    assert_in_delta PutridParrot.Units.Torrs.to_hectopascals(7.89), 10.51913486842, 0.01
+  end
+
+  test "Convert known Torrs to Megapascals" do
+    assert_in_delta PutridParrot.Units.Torrs.to_megapascals(70000.0), 9.332565789474, 0.01
+    assert_in_delta PutridParrot.Units.Torrs.to_megapascals(12340.0), 1.645198026316, 0.01
+    assert_in_delta PutridParrot.Units.Torrs.to_megapascals(11000.0), 1.466546052632, 0.01
+  end
+
+  test "Convert known Torrs to Millimetres Of Mercury" do
+    assert_in_delta PutridParrot.Units.Torrs.to_millimetresofmercury(8.1), 8.099998846023, 0.01
+    assert_in_delta PutridParrot.Units.Torrs.to_millimetresofmercury(7.0), 6.999999002736, 0.01
+    assert_in_delta PutridParrot.Units.Torrs.to_millimetresofmercury(4.5), 4.499999358902, 0.01
+  end
+
+  test "Convert known Torrs to Inches Of Mercury" do
+    assert_in_delta PutridParrot.Units.Torrs.to_inchesofmercury(250.0), 9.842518282812, 0.01
+    assert_in_delta PutridParrot.Units.Torrs.to_inchesofmercury(812.5), 31.98818441914, 0.01
+    assert_in_delta PutridParrot.Units.Torrs.to_inchesofmercury(45.0), 1.771653290906, 0.01
   end
 end

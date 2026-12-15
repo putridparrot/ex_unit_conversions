@@ -25,6 +25,18 @@ defmodule PutridParrot.Units.Force do
     assert_in_delta PutridParrot.Units.Dynes.to_kilogramforce(987_654_321.0), 1007.12712394, 0.01
   end
 
+  test "Convert known Dynes to Pounds Force" do
+    assert_in_delta PutridParrot.Units.Dynes.to_poundsforce(812_500.0), 1.826572662685, 0.01
+    assert_in_delta PutridParrot.Units.Dynes.to_poundsforce(4_219_500.0), 9.485813354092, 0.01
+    assert_in_delta PutridParrot.Units.Dynes.to_poundsforce(1.1e+6), 2.472898374097, 0.01
+  end
+
+  test "Convert known Dynes to Kilonewtons" do
+    assert_in_delta PutridParrot.Units.Dynes.to_kilonewtons(6.7e+8), 6.7, 0.01
+    assert_in_delta PutridParrot.Units.Dynes.to_kilonewtons(1.234e+8), 1.234, 0.01
+    assert_in_delta PutridParrot.Units.Dynes.to_kilonewtons(3.66e+8), 3.66, 0.01
+  end
+
   test "Convert known Kilogram-force to Newtons" do
     assert_in_delta PutridParrot.Units.Kilogramforce.to_newtons(16.0), 156.906, 0.01
     assert_in_delta PutridParrot.Units.Kilogramforce.to_newtons(9.3), 91.2018, 0.01
@@ -41,6 +53,48 @@ defmodule PutridParrot.Units.Force do
     assert_in_delta PutridParrot.Units.Kilogramforce.to_poundals(2.0), 141.863, 0.01
     assert_in_delta PutridParrot.Units.Kilogramforce.to_poundals(8.4), 595.826, 0.01
     assert_in_delta PutridParrot.Units.Kilogramforce.to_poundals(0.9), 63.8385, 0.01
+  end
+
+  test "Convert known Kilogram-force to Pounds Force" do
+    assert_in_delta PutridParrot.Units.Kilogramforce.to_poundsforce(150.0), 330.6933932773, 0.01
+    assert_in_delta PutridParrot.Units.Kilogramforce.to_poundsforce(3.3), 7.275254652101, 0.01
+    assert_in_delta PutridParrot.Units.Kilogramforce.to_poundsforce(71.3), 157.1895929378, 0.01
+  end
+
+  test "Convert known Kilogram-force to Kilonewtons" do
+    assert_in_delta PutridParrot.Units.Kilogramforce.to_kilonewtons(366.0), 3.5892339, 0.01
+    assert_in_delta PutridParrot.Units.Kilogramforce.to_kilonewtons(987.6), 9.68504754, 0.01
+    assert_in_delta PutridParrot.Units.Kilogramforce.to_kilonewtons(713.0), 6.99214145, 0.01
+  end
+
+  test "Convert known Kilonewtons to Newtons" do
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_newtons(25.0), 25000.0, 0.01
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_newtons(12.0), 12000.0, 0.01
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_newtons(150.0), 150_000.0, 0.01
+  end
+
+  test "Convert known Kilonewtons to Dynes" do
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_dynes(0.001234), 123_400.0, 0.01
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_dynes(0.00713), 713_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_dynes(0.0025), 250_000.0, 0.01
+  end
+
+  test "Convert known Kilonewtons to Poundals" do
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_poundals(1.1), 7956.315236331, 0.01
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_poundals(123.4), 892_553.9092393, 0.01
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_poundals(7.89), 57068.47928605, 0.01
+  end
+
+  test "Convert known Kilonewtons to Kilogram-force" do
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_kilogramforce(6.7), 683.2098626952, 0.01
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_kilogramforce(64.0), 6526.183763059, 0.01
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_kilogramforce(4.5), 458.8722958401, 0.01
+  end
+
+  test "Convert known Kilonewtons to Pounds Force" do
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_poundsforce(55.55), 12488.13678919, 0.01
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_poundsforce(2.5), 562.0223577493, 0.01
+    assert_in_delta PutridParrot.Units.Kilonewtons.to_poundsforce(123.4), 27741.4235785, 0.01
   end
 
   test "Convert known Newtons to Dynes" do
@@ -61,6 +115,18 @@ defmodule PutridParrot.Units.Force do
     assert_in_delta PutridParrot.Units.Newtons.to_kilogramforce(6.9), 0.703604, 0.01
   end
 
+  test "Convert known Newtons to Pounds Force" do
+    assert_in_delta PutridParrot.Units.Newtons.to_poundsforce(17.0), 3.821752032695, 0.01
+    assert_in_delta PutridParrot.Units.Newtons.to_poundsforce(8.1), 1.820952439108, 0.01
+    assert_in_delta PutridParrot.Units.Newtons.to_poundsforce(33.0), 7.41869512229, 0.01
+  end
+
+  test "Convert known Newtons to Kilonewtons" do
+    assert_in_delta PutridParrot.Units.Newtons.to_kilonewtons(1200.0), 1.2, 0.01
+    assert_in_delta PutridParrot.Units.Newtons.to_kilonewtons(4219.5), 4.2195, 0.01
+    assert_in_delta PutridParrot.Units.Newtons.to_kilonewtons(5080.0), 5.08, 0.01
+  end
+
   test "Convert known Poundals to Newtons" do
     assert_in_delta PutridParrot.Units.Poundals.to_newtons(800.0), 110.604, 0.01
     assert_in_delta PutridParrot.Units.Poundals.to_newtons(8.2), 1.13369, 0.01
@@ -77,5 +143,47 @@ defmodule PutridParrot.Units.Force do
     assert_in_delta PutridParrot.Units.Poundals.to_kilogramforce(34.0), 0.479335, 0.01
     assert_in_delta PutridParrot.Units.Poundals.to_kilogramforce(101.1), 1.4253161, 0.01
     assert_in_delta PutridParrot.Units.Poundals.to_kilogramforce(9.5), 0.133932, 0.01
+  end
+
+  test "Convert known Poundals to Pounds Force" do
+    assert_in_delta PutridParrot.Units.Poundals.to_poundsforce(36.6), 1.137562776279, 0.01
+    assert_in_delta PutridParrot.Units.Poundals.to_poundsforce(110.0), 3.418904518872, 0.01
+    assert_in_delta PutridParrot.Units.Poundals.to_poundsforce(45.0), 1.398642757721, 0.01
+  end
+
+  test "Convert known Poundals to Kilonewtons" do
+    assert_in_delta PutridParrot.Units.Poundals.to_kilonewtons(11000.0), 1.520804498136, 0.01
+    assert_in_delta PutridParrot.Units.Poundals.to_kilonewtons(50800.0), 7.023351682301, 0.01
+    assert_in_delta PutridParrot.Units.Poundals.to_kilonewtons(64000.0), 8.848317080064, 0.01
+  end
+
+  test "Convert known Pounds Force to Newtons" do
+    assert_in_delta PutridParrot.Units.PoundsForce.to_newtons(42.195), 187.6927110559, 0.01
+    assert_in_delta PutridParrot.Units.PoundsForce.to_newtons(6.7), 29.80308482225, 0.01
+    assert_in_delta PutridParrot.Units.PoundsForce.to_newtons(90.9), 404.3433448272, 0.01
+  end
+
+  test "Convert known Pounds Force to Dynes" do
+    assert_in_delta PutridParrot.Units.PoundsForce.to_dynes(0.45), 200_169.9726867, 0.01
+    assert_in_delta PutridParrot.Units.PoundsForce.to_dynes(0.9876), 439_306.3667231, 0.01
+    assert_in_delta PutridParrot.Units.PoundsForce.to_dynes(1.7), 756_197.6745943, 0.01
+  end
+
+  test "Convert known Pounds Force to Poundals" do
+    assert_in_delta PutridParrot.Units.PoundsForce.to_poundals(333.0), 10713.95816929, 0.01
+    assert_in_delta PutridParrot.Units.PoundsForce.to_poundals(42.195), 1357.583978839, 0.01
+    assert_in_delta PutridParrot.Units.PoundsForce.to_poundals(36.6), 1177.570177165, 0.01
+  end
+
+  test "Convert known Pounds Force to Kilogram-force" do
+    assert_in_delta PutridParrot.Units.PoundsForce.to_kilogramforce(3.3), 1.496854821, 0.01
+    assert_in_delta PutridParrot.Units.PoundsForce.to_kilogramforce(36.6), 16.601480742, 0.01
+    assert_in_delta PutridParrot.Units.PoundsForce.to_kilogramforce(7.89), 3.5788437993, 0.01
+  end
+
+  test "Convert known Pounds Force to Kilonewtons" do
+    assert_in_delta PutridParrot.Units.PoundsForce.to_kilonewtons(713.0), 3.171582011681, 0.01
+    assert_in_delta PutridParrot.Units.PoundsForce.to_kilonewtons(1200.0), 5.337865938313, 0.01
+    assert_in_delta PutridParrot.Units.PoundsForce.to_kilonewtons(812.5), 3.614180062399, 0.01
   end
 end

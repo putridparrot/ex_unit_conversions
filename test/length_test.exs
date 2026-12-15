@@ -55,6 +55,18 @@ defmodule PutridParrot.Units.Length do
     assert_in_delta PutridParrot.Units.Centimetres.to_nauticalmiles(100_200.0), 0.541036717, 0.01
   end
 
+  test "Convert known Centimetres to Micrometres" do
+    assert_in_delta PutridParrot.Units.Centimetres.to_micrometres(64.0), 640_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Centimetres.to_micrometres(12.0), 120_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Centimetres.to_micrometres(55.55), 555_500.0, 0.01
+  end
+
+  test "Convert known Centimetres to Nanometres" do
+    assert_in_delta PutridParrot.Units.Centimetres.to_nanometres(0.011), 110_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Centimetres.to_nanometres(0.0789), 789_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Centimetres.to_nanometres(0.042195), 421_950.0, 0.01
+  end
+
   test "Convert known Feet to Millimetres" do
     assert_in_delta PutridParrot.Units.Feet.to_millimetres(0.3), 91.44, 0.01
     assert_in_delta PutridParrot.Units.Feet.to_millimetres(2.0), 609.6, 0.01
@@ -101,6 +113,18 @@ defmodule PutridParrot.Units.Length do
     assert_in_delta PutridParrot.Units.Feet.to_nauticalmiles(8765.0), 1.442533, 0.01
     assert_in_delta PutridParrot.Units.Feet.to_nauticalmiles(19000.0), 3.1269978, 0.01
     assert_in_delta PutridParrot.Units.Feet.to_nauticalmiles(1000.0), 0.164579, 0.01
+  end
+
+  test "Convert known Feet to Micrometres" do
+    assert_in_delta PutridParrot.Units.Feet.to_micrometres(0.713), 217_322.4, 0.01
+    assert_in_delta PutridParrot.Units.Feet.to_micrometres(2.5), 762_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Feet.to_micrometres(0.42195), 128_610.36, 0.01
+  end
+
+  test "Convert known Feet to Nanometres" do
+    assert_in_delta PutridParrot.Units.Feet.to_nanometres(0.0009876), 301_020.48, 0.01
+    assert_in_delta PutridParrot.Units.Feet.to_nanometres(0.00067), 204_216.0, 0.01
+    assert_in_delta PutridParrot.Units.Feet.to_nanometres(0.0005555), 169_316.4, 0.01
   end
 
   test "Convert known Inches to Millimetres" do
@@ -151,6 +175,18 @@ defmodule PutridParrot.Units.Length do
     assert_in_delta PutridParrot.Units.Inches.to_nauticalmiles(100_200.0), 1.37423326, 0.01
   end
 
+  test "Convert known Inches to Micrometres" do
+    assert_in_delta PutridParrot.Units.Inches.to_micrometres(9.09), 230_886.0, 0.01
+    assert_in_delta PutridParrot.Units.Inches.to_micrometres(4.2195), 107_175.3, 0.01
+    assert_in_delta PutridParrot.Units.Inches.to_micrometres(17.0), 431_800.0, 0.01
+  end
+
+  test "Convert known Inches to Nanometres" do
+    assert_in_delta PutridParrot.Units.Inches.to_nanometres(0.00909), 230_886.0, 0.01
+    assert_in_delta PutridParrot.Units.Inches.to_nanometres(0.0081), 205_740.0, 0.01
+    assert_in_delta PutridParrot.Units.Inches.to_nanometres(0.0042195), 107_175.3, 0.01
+  end
+
   test "Convert known Kilometres to Millimetres" do
     assert_in_delta PutridParrot.Units.Kilometres.to_millimetres(0.09), 90000.0, 0.01
     assert_in_delta PutridParrot.Units.Kilometres.to_millimetres(0.12), 120_000.0, 0.01
@@ -197,6 +233,18 @@ defmodule PutridParrot.Units.Length do
     assert_in_delta PutridParrot.Units.Kilometres.to_nauticalmiles(1.2), 0.647948, 0.01
     assert_in_delta PutridParrot.Units.Kilometres.to_nauticalmiles(0.2), 0.107991, 0.01
     assert_in_delta PutridParrot.Units.Kilometres.to_nauticalmiles(99.9), 53.94168, 0.01
+  end
+
+  test "Convert known Kilometres to Micrometres" do
+    assert_in_delta PutridParrot.Units.Kilometres.to_micrometres(0.00045), 450_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Kilometres.to_micrometres(0.000909), 909_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Kilometres.to_micrometres(0.0008125), 812_500.0, 0.01
+  end
+
+  test "Convert known Kilometres to Nanometres" do
+    assert_in_delta PutridParrot.Units.Kilometres.to_nanometres(1.1e-7), 110_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Kilometres.to_nanometres(3.3e-7), 330_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Kilometres.to_nanometres(3.66e-7), 366_000.0, 0.01
   end
 
   test "Convert known Metres to Millimetres" do
@@ -247,6 +295,81 @@ defmodule PutridParrot.Units.Length do
     assert_in_delta PutridParrot.Units.Metres.to_nauticalmiles(123_456.0), 66.6609071, 0.01
   end
 
+  test "Convert known Metres to Micrometres" do
+    assert_in_delta PutridParrot.Units.Metres.to_micrometres(0.64), 640_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Metres.to_micrometres(0.5555), 555_500.0, 0.01
+    assert_in_delta PutridParrot.Units.Metres.to_micrometres(0.909), 909_000.0, 0.01
+  end
+
+  test "Convert known Metres to Nanometres" do
+    assert_in_delta PutridParrot.Units.Metres.to_nanometres(0.00017), 170_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Metres.to_nanometres(0.00033), 330_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Metres.to_nanometres(0.00015), 150_000.0, 0.01
+  end
+
+  test "Convert known Micrometres to Millimetres" do
+    assert_in_delta PutridParrot.Units.Micrometres.to_millimetres(1200.0), 1.2, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_millimetres(1100.0), 1.1, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_millimetres(4500.0), 4.5, 0.01
+  end
+
+  test "Convert known Micrometres to Centimetres" do
+    assert_in_delta PutridParrot.Units.Micrometres.to_centimetres(70000.0), 7.0, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_centimetres(12000.0), 1.2, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_centimetres(98760.0), 9.876, 0.01
+  end
+
+  test "Convert known Micrometres to Metres" do
+    assert_in_delta PutridParrot.Units.Micrometres.to_metres(7.0e+6), 7.0, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_metres(1.234e+6), 1.234, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_metres(6.7e+6), 6.7, 0.01
+  end
+
+  test "Convert known Micrometres to Kilometres" do
+    assert_in_delta PutridParrot.Units.Micrometres.to_kilometres(9.09e+9), 9.09, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_kilometres(7.89e+9), 7.89, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_kilometres(7.13e+9), 7.13, 0.01
+  end
+
+  test "Convert known Micrometres to Inches" do
+    assert_in_delta PutridParrot.Units.Micrometres.to_inches(55550.0), 2.187007874016, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_inches(170_000.0), 6.692913385827, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_inches(36600.0), 1.44094488189, 0.01
+  end
+
+  test "Convert known Micrometres to Feet" do
+    assert_in_delta PutridParrot.Units.Micrometres.to_feet(421_950.0), 1.384350393701, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_feet(713_000.0), 2.339238845144, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_feet(987_600.0), 3.240157480315, 0.01
+  end
+
+  test "Convert known Micrometres to Yards" do
+    assert_in_delta PutridParrot.Units.Micrometres.to_yards(7.13e+6), 7.797462817148, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_yards(8.125e+6), 8.885608048994, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_yards(6.4e+6), 6.999125109361, 0.01
+  end
+
+  test "Convert known Micrometres to Miles" do
+    assert_in_delta PutridParrot.Units.Micrometres.to_miles(3.3e+9), 2.050524934383, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_miles(1.7e+9), 1.056331026803, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_miles(4_219_500_000.0), 2.621875745645, 0.01
+  end
+
+  test "Convert known Micrometres to Nautical Miles" do
+    assert_in_delta PutridParrot.Units.Micrometres.to_nauticalmiles(2.5e+9), 1.349892008639, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_nauticalmiles(6.4e+9), 3.455723542117, 0.01
+
+    assert_in_delta PutridParrot.Units.Micrometres.to_nauticalmiles(8.125e+9),
+                    4.387149028078,
+                    0.01
+  end
+
+  test "Convert known Micrometres to Nanometres" do
+    assert_in_delta PutridParrot.Units.Micrometres.to_nanometres(8.1), 8100.0, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_nanometres(7.89), 7890.0, 0.01
+    assert_in_delta PutridParrot.Units.Micrometres.to_nanometres(6.7), 6700.0, 0.01
+  end
+
   test "Convert known Miles to Millimetres" do
     assert_in_delta PutridParrot.Units.Miles.to_millimetres(0.09), 144_840.95999, 0.01
     assert_in_delta PutridParrot.Units.Miles.to_millimetres(0.001), 1609.344, 0.01
@@ -293,6 +416,18 @@ defmodule PutridParrot.Units.Length do
     assert_in_delta PutridParrot.Units.Miles.to_nauticalmiles(8.1), 7.03871, 0.01
     assert_in_delta PutridParrot.Units.Miles.to_nauticalmiles(0.8), 0.695181, 0.01
     assert_in_delta PutridParrot.Units.Miles.to_nauticalmiles(1.2), 1.04277, 0.01
+  end
+
+  test "Convert known Miles to Micrometres" do
+    assert_in_delta PutridParrot.Units.Miles.to_micrometres(0.00008125), 130_759.2, 0.01
+    assert_in_delta PutridParrot.Units.Miles.to_micrometres(0.0000713), 114_746.2272, 0.01
+    assert_in_delta PutridParrot.Units.Miles.to_micrometres(0.00012), 193_121.28, 0.01
+  end
+
+  test "Convert known Miles to Nanometres" do
+    assert_in_delta PutridParrot.Units.Miles.to_nanometres(1.234e-7), 198_593.0496, 0.01
+    assert_in_delta PutridParrot.Units.Miles.to_nanometres(7.0e-8), 112_654.08, 0.01
+    assert_in_delta PutridParrot.Units.Miles.to_nanometres(5.08e-7), 817_546.752, 0.01
   end
 
   test "Convert known Millimetres to Centimetres" do
@@ -349,6 +484,81 @@ defmodule PutridParrot.Units.Length do
     assert_in_delta PutridParrot.Units.Millimetres.to_nauticalmiles(926_000.0), 0.5, 0.01
   end
 
+  test "Convert known Millimetres to Micrometres" do
+    assert_in_delta PutridParrot.Units.Millimetres.to_micrometres(6.7), 6700.0, 0.01
+    assert_in_delta PutridParrot.Units.Millimetres.to_micrometres(90.9), 90900.0, 0.01
+    assert_in_delta PutridParrot.Units.Millimetres.to_micrometres(12.0), 12000.0, 0.01
+  end
+
+  test "Convert known Millimetres to Nanometres" do
+    assert_in_delta PutridParrot.Units.Millimetres.to_nanometres(0.713), 713_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Millimetres.to_nanometres(0.33), 330_000.0, 0.01
+    assert_in_delta PutridParrot.Units.Millimetres.to_nanometres(0.64), 640_000.0, 0.01
+  end
+
+  test "Convert known Nanometres to Millimetres" do
+    assert_in_delta PutridParrot.Units.Nanometres.to_millimetres(6.4e+6), 6.4, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_millimetres(9.09e+6), 9.09, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_millimetres(3.66e+6), 3.66, 0.01
+  end
+
+  test "Convert known Nanometres to Centimetres" do
+    assert_in_delta PutridParrot.Units.Nanometres.to_centimetres(8.1e+7), 8.1, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_centimetres(1.7e+7), 1.7, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_centimetres(9.876e+7), 9.876, 0.01
+  end
+
+  test "Convert known Nanometres to Metres" do
+    assert_in_delta PutridParrot.Units.Nanometres.to_metres(7.89e+9), 7.89, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_metres(5.08e+9), 5.08, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_metres(8.1e+9), 8.1, 0.01
+  end
+
+  test "Convert known Nanometres to Kilometres" do
+    assert_in_delta PutridParrot.Units.Nanometres.to_kilometres(5.555e+12), 5.555, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_kilometres(1.2e+12), 1.2, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_kilometres(4_219_500_000_000.0), 4.2195, 0.01
+  end
+
+  test "Convert known Nanometres to Inches" do
+    assert_in_delta PutridParrot.Units.Nanometres.to_inches(1.234e+8), 4.858267716535, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_inches(1.7e+8), 6.692913385827, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_inches(6.7e+7), 2.637795275591, 0.01
+  end
+
+  test "Convert known Nanometres to Feet" do
+    assert_in_delta PutridParrot.Units.Nanometres.to_feet(1.2e+9), 3.937007874016, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_feet(5.555e+8), 1.82250656168, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_feet(2.5e+9), 8.202099737533, 0.01
+  end
+
+  test "Convert known Nanometres to Yards" do
+    assert_in_delta PutridParrot.Units.Nanometres.to_yards(1.1e+9), 1.202974628171, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_yards(4_219_500_000.0), 4.614501312336, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_yards(3.3e+9), 3.608923884514, 0.01
+  end
+
+  test "Convert known Nanometres to Miles" do
+    assert_in_delta PutridParrot.Units.Nanometres.to_miles(9.09e+12), 5.648264137437, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_miles(9.876e+12), 6.136661894536, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_miles(8.1e+12), 5.033106657122, 0.01
+  end
+
+  test "Convert known Nanometres to Nautical Miles" do
+    assert_in_delta PutridParrot.Units.Nanometres.to_nauticalmiles(5.08e+12), 2.742980561555, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_nauticalmiles(7.0e+12), 3.77969762419, 0.01
+
+    assert_in_delta PutridParrot.Units.Nanometres.to_nauticalmiles(9.876e+12),
+                    5.332613390929,
+                    0.01
+  end
+
+  test "Convert known Nanometres to Micrometres" do
+    assert_in_delta PutridParrot.Units.Nanometres.to_micrometres(8100.0), 8.1, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_micrometres(7890.0), 7.89, 0.01
+    assert_in_delta PutridParrot.Units.Nanometres.to_micrometres(5555.0), 5.555, 0.01
+  end
+
   test "Convert known Nautical Miles to Millimetres" do
     assert_in_delta PutridParrot.Units.NauticalMiles.to_millimetres(0.08), 148_160.0, 0.01
     assert_in_delta PutridParrot.Units.NauticalMiles.to_millimetres(0.001), 1852.0, 0.01
@@ -397,6 +607,18 @@ defmodule PutridParrot.Units.Length do
     assert_in_delta PutridParrot.Units.NauticalMiles.to_miles(8.2), 9.43639, 0.01
   end
 
+  test "Convert known Nautical Miles to Micrometres" do
+    assert_in_delta PutridParrot.Units.NauticalMiles.to_micrometres(0.00025), 463_000.0, 0.01
+    assert_in_delta PutridParrot.Units.NauticalMiles.to_micrometres(0.0001234), 228_536.8, 0.01
+    assert_in_delta PutridParrot.Units.NauticalMiles.to_micrometres(0.00012), 222_240.0, 0.01
+  end
+
+  test "Convert known Nautical Miles to Nanometres" do
+    assert_in_delta PutridParrot.Units.NauticalMiles.to_nanometres(1.5e-7), 277_800.0, 0.01
+    assert_in_delta PutridParrot.Units.NauticalMiles.to_nanometres(3.3e-7), 611_160.0, 0.01
+    assert_in_delta PutridParrot.Units.NauticalMiles.to_nanometres(8.125e-8), 150_475.0, 0.01
+  end
+
   test "Convert known Yards to Millimetres" do
     assert_in_delta PutridParrot.Units.Yards.to_millimetres(34.0), 31089.6, 0.01
     assert_in_delta PutridParrot.Units.Yards.to_millimetres(0.9), 822.96, 0.01
@@ -443,5 +665,17 @@ defmodule PutridParrot.Units.Length do
     assert_in_delta PutridParrot.Units.Yards.to_nauticalmiles(1000.0), 0.493737, 0.01
     assert_in_delta PutridParrot.Units.Yards.to_nauticalmiles(202_020.0), 99.7446479, 0.01
     assert_in_delta PutridParrot.Units.Yards.to_nauticalmiles(71928.0), 35.513479, 0.01
+  end
+
+  test "Convert known Yards to Micrometres" do
+    assert_in_delta PutridParrot.Units.Yards.to_micrometres(0.7), 640_080.0, 0.01
+    assert_in_delta PutridParrot.Units.Yards.to_micrometres(0.713), 651_967.2, 0.01
+    assert_in_delta PutridParrot.Units.Yards.to_micrometres(0.789), 721_461.6, 0.01
+  end
+
+  test "Convert known Yards to Nanometres" do
+    assert_in_delta PutridParrot.Units.Yards.to_nanometres(0.00017), 155_448.0, 0.01
+    assert_in_delta PutridParrot.Units.Yards.to_nanometres(0.00025), 228_600.0, 0.01
+    assert_in_delta PutridParrot.Units.Yards.to_nanometres(0.000909), 831_189.6, 0.01
   end
 end

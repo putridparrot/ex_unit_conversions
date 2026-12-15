@@ -28,6 +28,31 @@ defmodule PutridParrot.Units.Atmospheres do
   Converts the supplied Atmospheres value to Psi
   """
   def to_psi(value), do: value * 14.69596432068
+
+  @doc """
+  Converts the supplied Atmospheres value to Kilopascals
+  """
+  def to_kilopascals(value), do: value * 101.325
+
+  @doc """
+  Converts the supplied Atmospheres value to Hectopascals
+  """
+  def to_hectopascals(value), do: value * 1013.25
+
+  @doc """
+  Converts the supplied Atmospheres value to Megapascals
+  """
+  def to_megapascals(value), do: value * 0.101325
+
+  @doc """
+  Converts the supplied Atmospheres value to Millimetres Of Mercury
+  """
+  def to_millimetresofmercury(value), do: value * 759.99989172561128
+
+  @doc """
+  Converts the supplied Atmospheres value to Inches Of Mercury
+  """
+  def to_inchesofmercury(value), do: value * 29.921255579748476
 end
 
 defmodule PutridParrot.Units.Bars do
@@ -54,6 +79,286 @@ defmodule PutridParrot.Units.Bars do
   Converts the supplied Bars value to Psi
   """
   def to_psi(value), do: value * 14.50378911491
+
+  @doc """
+  Converts the supplied Bars value to Kilopascals
+  """
+  def to_kilopascals(value), do: value * 100.0
+
+  @doc """
+  Converts the supplied Bars value to Hectopascals
+  """
+  def to_hectopascals(value), do: value * 1000.0
+
+  @doc """
+  Converts the supplied Bars value to Megapascals
+  """
+  def to_megapascals(value), do: value / 10.0
+
+  @doc """
+  Converts the supplied Bars value to Millimetres Of Mercury
+  """
+  def to_millimetresofmercury(value), do: value / 0.00133322387415
+
+  @doc """
+  Converts the supplied Bars value to Inches Of Mercury
+  """
+  def to_inchesofmercury(value), do: value / 0.03386388640341
+end
+
+defmodule PutridParrot.Units.Hectopascals do
+  @moduledoc """
+  Hectopascals conversion functions
+  """
+
+  @doc """
+  Converts the supplied Hectopascals value to Pascals
+  """
+  def to_pascals(value), do: value * 100.0
+
+  @doc """
+  Converts the supplied Hectopascals value to Bars
+  """
+  def to_bars(value), do: value / 1000.0
+
+  @doc """
+  Converts the supplied Hectopascals value to Atmospheres
+  """
+  def to_atmospheres(value), do: value / 1013.25
+
+  @doc """
+  Converts the supplied Hectopascals value to Torrs
+  """
+  def to_torrs(value), do: value / 1.3332236842105263
+
+  @doc """
+  Converts the supplied Hectopascals value to Psi
+  """
+  def to_psi(value), do: value / 68.947572931683613
+
+  @doc """
+  Converts the supplied Hectopascals value to Kilopascals
+  """
+  def to_kilopascals(value), do: value / 10.0
+
+  @doc """
+  Converts the supplied Hectopascals value to Megapascals
+  """
+  def to_megapascals(value), do: value / 10000.0
+
+  @doc """
+  Converts the supplied Hectopascals value to Millimetres Of Mercury
+  """
+  def to_millimetresofmercury(value), do: value / 1.33322387415
+
+  @doc """
+  Converts the supplied Hectopascals value to Inches Of Mercury
+  """
+  def to_inchesofmercury(value), do: value / 33.86388640341
+end
+
+defmodule PutridParrot.Units.InchesOfMercury do
+  @moduledoc """
+  Inches Of Mercury conversion functions
+  """
+
+  @doc """
+  Converts the supplied Inches Of Mercury value to Pascals
+  """
+  def to_pascals(value), do: value * 3386.388640341
+
+  @doc """
+  Converts the supplied Inches Of Mercury value to Bars
+  """
+  def to_bars(value), do: value * 0.03386388640341
+
+  @doc """
+  Converts the supplied Inches Of Mercury value to Atmospheres
+  """
+  def to_atmospheres(value), do: value / 29.921255579748476
+
+  @doc """
+  Converts the supplied Inches Of Mercury value to Torrs
+  """
+  def to_torrs(value), do: value * 25.40000361864456
+
+  @doc """
+  Converts the supplied Inches Of Mercury value to Psi
+  """
+  def to_psi(value), do: value / 2.0360206773177925
+
+  @doc """
+  Converts the supplied Inches Of Mercury value to Kilopascals
+  """
+  def to_kilopascals(value), do: value * 3.386388640341
+
+  @doc """
+  Converts the supplied Inches Of Mercury value to Hectopascals
+  """
+  def to_hectopascals(value), do: value * 33.86388640341
+
+  @doc """
+  Converts the supplied Inches Of Mercury value to Megapascals
+  """
+  def to_megapascals(value), do: value * 0.003386388640341
+
+  @doc """
+  Converts the supplied Inches Of Mercury value to Millimetres Of Mercury
+  """
+  def to_millimetresofmercury(value), do: value * 25.4
+end
+
+defmodule PutridParrot.Units.Kilopascals do
+  @moduledoc """
+  Kilopascals conversion functions
+  """
+
+  @doc """
+  Converts the supplied Kilopascals value to Pascals
+  """
+  def to_pascals(value), do: value * 1000.0
+
+  @doc """
+  Converts the supplied Kilopascals value to Bars
+  """
+  def to_bars(value), do: value / 100.0
+
+  @doc """
+  Converts the supplied Kilopascals value to Atmospheres
+  """
+  def to_atmospheres(value), do: value / 101.325
+
+  @doc """
+  Converts the supplied Kilopascals value to Torrs
+  """
+  def to_torrs(value), do: value * 7.5006168270416975
+
+  @doc """
+  Converts the supplied Kilopascals value to Psi
+  """
+  def to_psi(value), do: value / 6.8947572931683613
+
+  @doc """
+  Converts the supplied Kilopascals value to Hectopascals
+  """
+  def to_hectopascals(value), do: value * 10.0
+
+  @doc """
+  Converts the supplied Kilopascals value to Megapascals
+  """
+  def to_megapascals(value), do: value / 1000.0
+
+  @doc """
+  Converts the supplied Kilopascals value to Millimetres Of Mercury
+  """
+  def to_millimetresofmercury(value), do: value / 0.133322387415
+
+  @doc """
+  Converts the supplied Kilopascals value to Inches Of Mercury
+  """
+  def to_inchesofmercury(value), do: value / 3.386388640341
+end
+
+defmodule PutridParrot.Units.Megapascals do
+  @moduledoc """
+  Megapascals conversion functions
+  """
+
+  @doc """
+  Converts the supplied Megapascals value to Pascals
+  """
+  def to_pascals(value), do: value * 1.0e+6
+
+  @doc """
+  Converts the supplied Megapascals value to Bars
+  """
+  def to_bars(value), do: value * 10.0
+
+  @doc """
+  Converts the supplied Megapascals value to Atmospheres
+  """
+  def to_atmospheres(value), do: value / 0.101325
+
+  @doc """
+  Converts the supplied Megapascals value to Torrs
+  """
+  def to_torrs(value), do: value * 7500.6168270416975
+
+  @doc """
+  Converts the supplied Megapascals value to Psi
+  """
+  def to_psi(value), do: value * 145.03773773020922
+
+  @doc """
+  Converts the supplied Megapascals value to Kilopascals
+  """
+  def to_kilopascals(value), do: value * 1000.0
+
+  @doc """
+  Converts the supplied Megapascals value to Hectopascals
+  """
+  def to_hectopascals(value), do: value * 10000.0
+
+  @doc """
+  Converts the supplied Megapascals value to Millimetres Of Mercury
+  """
+  def to_millimetresofmercury(value), do: value / 0.000133322387415
+
+  @doc """
+  Converts the supplied Megapascals value to Inches Of Mercury
+  """
+  def to_inchesofmercury(value), do: value / 0.003386388640341
+end
+
+defmodule PutridParrot.Units.MillimetresOfMercury do
+  @moduledoc """
+  Millimetres Of Mercury conversion functions
+  """
+
+  @doc """
+  Converts the supplied Millimetres Of Mercury value to Pascals
+  """
+  def to_pascals(value), do: value * 133.322387415
+
+  @doc """
+  Converts the supplied Millimetres Of Mercury value to Bars
+  """
+  def to_bars(value), do: value * 0.00133322387415
+
+  @doc """
+  Converts the supplied Millimetres Of Mercury value to Atmospheres
+  """
+  def to_atmospheres(value), do: value / 759.99989172561128
+
+  @doc """
+  Converts the supplied Millimetres Of Mercury value to Torrs
+  """
+  def to_torrs(value), do: value * 1.0000001424663212
+
+  @doc """
+  Converts the supplied Millimetres Of Mercury value to Psi
+  """
+  def to_psi(value), do: value / 51.71492520387193
+
+  @doc """
+  Converts the supplied Millimetres Of Mercury value to Kilopascals
+  """
+  def to_kilopascals(value), do: value * 0.133322387415
+
+  @doc """
+  Converts the supplied Millimetres Of Mercury value to Hectopascals
+  """
+  def to_hectopascals(value), do: value * 1.33322387415
+
+  @doc """
+  Converts the supplied Millimetres Of Mercury value to Megapascals
+  """
+  def to_megapascals(value), do: value * 0.000133322387415
+
+  @doc """
+  Converts the supplied Millimetres Of Mercury value to Inches Of Mercury
+  """
+  def to_inchesofmercury(value), do: value / 25.4
 end
 
 defmodule PutridParrot.Units.Pascals do
@@ -80,6 +385,31 @@ defmodule PutridParrot.Units.Pascals do
   Converts the supplied Pascals value to Psi
   """
   def to_psi(value), do: value * 0.0001450378911491
+
+  @doc """
+  Converts the supplied Pascals value to Kilopascals
+  """
+  def to_kilopascals(value), do: value / 1000.0
+
+  @doc """
+  Converts the supplied Pascals value to Hectopascals
+  """
+  def to_hectopascals(value), do: value / 100.0
+
+  @doc """
+  Converts the supplied Pascals value to Megapascals
+  """
+  def to_megapascals(value), do: value / 1.0e+6
+
+  @doc """
+  Converts the supplied Pascals value to Millimetres Of Mercury
+  """
+  def to_millimetresofmercury(value), do: value / 133.322387415
+
+  @doc """
+  Converts the supplied Pascals value to Inches Of Mercury
+  """
+  def to_inchesofmercury(value), do: value / 3386.388640341
 end
 
 defmodule PutridParrot.Units.Psi do
@@ -106,6 +436,31 @@ defmodule PutridParrot.Units.Psi do
   Converts the supplied Psi value to Torrs
   """
   def to_torrs(value), do: value / 0.01933679515879
+
+  @doc """
+  Converts the supplied Psi value to Kilopascals
+  """
+  def to_kilopascals(value), do: value * 6.8947572931683613
+
+  @doc """
+  Converts the supplied Psi value to Hectopascals
+  """
+  def to_hectopascals(value), do: value * 68.947572931683613
+
+  @doc """
+  Converts the supplied Psi value to Megapascals
+  """
+  def to_megapascals(value), do: value / 145.03773773020922
+
+  @doc """
+  Converts the supplied Psi value to Millimetres Of Mercury
+  """
+  def to_millimetresofmercury(value), do: value * 51.71492520387193
+
+  @doc """
+  Converts the supplied Psi value to Inches Of Mercury
+  """
+  def to_inchesofmercury(value), do: value * 2.0360206773177925
 end
 
 defmodule PutridParrot.Units.Torrs do
@@ -132,4 +487,29 @@ defmodule PutridParrot.Units.Torrs do
   Converts the supplied Torrs value to Psi
   """
   def to_psi(value), do: value * 0.01933679515879
+
+  @doc """
+  Converts the supplied Torrs value to Kilopascals
+  """
+  def to_kilopascals(value), do: value / 7.5006168270416975
+
+  @doc """
+  Converts the supplied Torrs value to Hectopascals
+  """
+  def to_hectopascals(value), do: value * 1.3332236842105263
+
+  @doc """
+  Converts the supplied Torrs value to Megapascals
+  """
+  def to_megapascals(value), do: value / 7500.6168270416975
+
+  @doc """
+  Converts the supplied Torrs value to Millimetres Of Mercury
+  """
+  def to_millimetresofmercury(value), do: value / 1.0000001424663212
+
+  @doc """
+  Converts the supplied Torrs value to Inches Of Mercury
+  """
+  def to_inchesofmercury(value), do: value / 25.40000361864456
 end

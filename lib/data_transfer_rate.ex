@@ -30,6 +30,11 @@ defmodule PutridParrot.Units.BitsPerSecond do
   def to_terabitspersecond(value), do: value / 1.0e+12
 
   @doc """
+  Converts the supplied Bits Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value / 1.0e+15
+
+  @doc """
   Converts the supplied Bits Per Second value to KiloBytes Per Second
   """
   def to_kilobytespersecond(value), do: value / 8000.0
@@ -50,6 +55,11 @@ defmodule PutridParrot.Units.BitsPerSecond do
   def to_terabytespersecond(value), do: value / 8.0e+12
 
   @doc """
+  Converts the supplied Bits Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value / 8.0e+15
+
+  @doc """
   Converts the supplied Bits Per Second value to Kibibits Per Second
   """
   def to_kibibitspersecond(value), do: value / 1024.0
@@ -58,6 +68,258 @@ defmodule PutridParrot.Units.BitsPerSecond do
   Converts the supplied Bits Per Second value to Mebibits Per Second
   """
   def to_mebibitspersecond(value), do: value / 1_048_576.0
+
+  @doc """
+  Converts the supplied Bits Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Bits Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 1_099_511_627_776.0
+
+  @doc """
+  Converts the supplied Bits Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 1_125_899_906_842_624.0
+
+  @doc """
+  Converts the supplied Bits Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value / 8192.0
+
+  @doc """
+  Converts the supplied Bits Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value / 8_388_608.0
+
+  @doc """
+  Converts the supplied Bits Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 8_589_934_592.0
+
+  @doc """
+  Converts the supplied Bits Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 8_796_093_022_208.0
+
+  @doc """
+  Converts the supplied Bits Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 9_007_199_254_740_992.0
+end
+
+defmodule PutridParrot.Units.GibibitsPerSecond do
+  @moduledoc """
+  Gibibits Per Second conversion functions
+  """
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to Bits Per Second
+  """
+  def to_bitspersecond(value), do: value * 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to KiloBits Per Second
+  """
+  def to_kilobitspersecond(value), do: value * 1_073_741.824
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to MegaBits Per Second
+  """
+  def to_megabitspersecond(value), do: value * 1073.741824
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to GigaBits Per Second
+  """
+  def to_gigabitspersecond(value), do: value * 1.073741824
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to TeraBits Per Second
+  """
+  def to_terabitspersecond(value), do: value * 0.001073741824
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value * 0.000001073741824
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to KiloBytes Per Second
+  """
+  def to_kilobytespersecond(value), do: value * 134_217.728
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to MegaBytes Per Second
+  """
+  def to_megabytespersecond(value), do: value * 134.217728
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to GigaBytes Per Second
+  """
+  def to_gigabytespersecond(value), do: value * 0.134217728
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to TeraBytes Per Second
+  """
+  def to_terabytespersecond(value), do: value * 0.000134217728
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value * 1.34217728e-7
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to Kibibits Per Second
+  """
+  def to_kibibitspersecond(value), do: value * 1_048_576.0
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to Mebibits Per Second
+  """
+  def to_mebibitspersecond(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 1024.0
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 1_048_576.0
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value * 131_072.0
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value * 128.0
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 8.0
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 8192.0
+
+  @doc """
+  Converts the supplied Gibibits Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 8_388_608.0
+end
+
+defmodule PutridParrot.Units.GibibytesPerSecond do
+  @moduledoc """
+  Gibibytes Per Second conversion functions
+  """
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to Bits Per Second
+  """
+  def to_bitspersecond(value), do: value * 8_589_934_592.0
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to KiloBits Per Second
+  """
+  def to_kilobitspersecond(value), do: value * 8_589_934.592
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to MegaBits Per Second
+  """
+  def to_megabitspersecond(value), do: value * 8589.934592
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to GigaBits Per Second
+  """
+  def to_gigabitspersecond(value), do: value * 8.589934592
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to TeraBits Per Second
+  """
+  def to_terabitspersecond(value), do: value * 0.008589934592
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value * 0.000008589934592
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to KiloBytes Per Second
+  """
+  def to_kilobytespersecond(value), do: value * 1_073_741.824
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to MegaBytes Per Second
+  """
+  def to_megabytespersecond(value), do: value * 1073.741824
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to GigaBytes Per Second
+  """
+  def to_gigabytespersecond(value), do: value * 1.073741824
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to TeraBytes Per Second
+  """
+  def to_terabytespersecond(value), do: value * 0.001073741824
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value * 0.000001073741824
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to Kibibits Per Second
+  """
+  def to_kibibitspersecond(value), do: value * 8_388_608.0
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to Mebibits Per Second
+  """
+  def to_mebibitspersecond(value), do: value * 8192.0
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 128.0
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 131_072.0
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value * 1_048_576.0
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 1024.0
+
+  @doc """
+  Converts the supplied Gibibytes Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 1_048_576.0
 end
 
 defmodule PutridParrot.Units.GigaBitsPerSecond do
@@ -86,6 +348,11 @@ defmodule PutridParrot.Units.GigaBitsPerSecond do
   def to_terabitspersecond(value), do: value / 1000.0
 
   @doc """
+  Converts the supplied GigaBits Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value / 1.0e+6
+
+  @doc """
   Converts the supplied GigaBits Per Second value to KiloBytes Per Second
   """
   def to_kilobytespersecond(value), do: value * 125_000.0
@@ -106,6 +373,11 @@ defmodule PutridParrot.Units.GigaBitsPerSecond do
   def to_terabytespersecond(value), do: value / 8000.0
 
   @doc """
+  Converts the supplied GigaBits Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value / 8.0e+6
+
+  @doc """
   Converts the supplied GigaBits Per Second value to Kibibits Per Second
   """
   def to_kibibitspersecond(value), do: value * 976_562.5
@@ -113,7 +385,47 @@ defmodule PutridParrot.Units.GigaBitsPerSecond do
   @doc """
   Converts the supplied GigaBits Per Second value to Mebibits Per Second
   """
-  def to_mebibitspersecond(value), do: value * 953.67431640625
+  def to_mebibitspersecond(value), do: value / 0.001048576
+
+  @doc """
+  Converts the supplied GigaBits Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 1.073741824
+
+  @doc """
+  Converts the supplied GigaBits Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 1099.511627776
+
+  @doc """
+  Converts the supplied GigaBits Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 1_125_899.906842624
+
+  @doc """
+  Converts the supplied GigaBits Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value / 0.000008192
+
+  @doc """
+  Converts the supplied GigaBits Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value / 0.008388608
+
+  @doc """
+  Converts the supplied GigaBits Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 8.589934592
+
+  @doc """
+  Converts the supplied GigaBits Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 8796.093022208
+
+  @doc """
+  Converts the supplied GigaBits Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 9_007_199.254740992
 end
 
 defmodule PutridParrot.Units.GigaBytesPerSecond do
@@ -147,6 +459,11 @@ defmodule PutridParrot.Units.GigaBytesPerSecond do
   def to_terabitspersecond(value), do: value / 125.0
 
   @doc """
+  Converts the supplied GigaBytes Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value / 125_000.0
+
+  @doc """
   Converts the supplied GigaBytes Per Second value to KiloBytes Per Second
   """
   def to_kilobytespersecond(value), do: value * 1.0e+6
@@ -162,6 +479,11 @@ defmodule PutridParrot.Units.GigaBytesPerSecond do
   def to_terabytespersecond(value), do: value / 1000.0
 
   @doc """
+  Converts the supplied GigaBytes Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value / 1.0e+6
+
+  @doc """
   Converts the supplied GigaBytes Per Second value to Kibibits Per Second
   """
   def to_kibibitspersecond(value), do: value * 7_812_500.0
@@ -169,7 +491,47 @@ defmodule PutridParrot.Units.GigaBytesPerSecond do
   @doc """
   Converts the supplied GigaBytes Per Second value to Mebibits Per Second
   """
-  def to_mebibitspersecond(value), do: value * 7629.39
+  def to_mebibitspersecond(value), do: value / 0.000131072
+
+  @doc """
+  Converts the supplied GigaBytes Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 0.134217728
+
+  @doc """
+  Converts the supplied GigaBytes Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 137.438953472
+
+  @doc """
+  Converts the supplied GigaBytes Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 140_737.488355328
+
+  @doc """
+  Converts the supplied GigaBytes Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value / 0.000001024
+
+  @doc """
+  Converts the supplied GigaBytes Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value / 0.001048576
+
+  @doc """
+  Converts the supplied GigaBytes Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 1.073741824
+
+  @doc """
+  Converts the supplied GigaBytes Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 1099.511627776
+
+  @doc """
+  Converts the supplied GigaBytes Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 1_125_899.906842624
 end
 
 defmodule PutridParrot.Units.KibibitsPerSecond do
@@ -190,7 +552,7 @@ defmodule PutridParrot.Units.KibibitsPerSecond do
   @doc """
   Converts the supplied Kibibits Per Second value to MegaBits Per Second
   """
-  def to_megabitspersecond(value), do: value / 976.563
+  def to_megabitspersecond(value), do: value * 0.001024
 
   @doc """
   Converts the supplied Kibibits Per Second value to GigaBits Per Second
@@ -201,6 +563,11 @@ defmodule PutridParrot.Units.KibibitsPerSecond do
   Converts the supplied Kibibits Per Second value to TeraBits Per Second
   """
   def to_terabitspersecond(value), do: value / 976_562_500.0
+
+  @doc """
+  Converts the supplied Kibibits Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value / 976_562_500_000.0
 
   @doc """
   Converts the supplied Kibibits Per Second value to KiloBytes Per Second
@@ -223,9 +590,160 @@ defmodule PutridParrot.Units.KibibitsPerSecond do
   def to_terabytespersecond(value), do: value / 7_812_500_000.0
 
   @doc """
+  Converts the supplied Kibibits Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value / 7_812_500_000_000.0
+
+  @doc """
   Converts the supplied Kibibits Per Second value to Mebibits Per Second
   """
   def to_mebibitspersecond(value), do: value / 1024.0
+
+  @doc """
+  Converts the supplied Kibibits Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 1_048_576.0
+
+  @doc """
+  Converts the supplied Kibibits Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Kibibits Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 1_099_511_627_776.0
+
+  @doc """
+  Converts the supplied Kibibits Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value / 8.0
+
+  @doc """
+  Converts the supplied Kibibits Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value / 8192.0
+
+  @doc """
+  Converts the supplied Kibibits Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 8_388_608.0
+
+  @doc """
+  Converts the supplied Kibibits Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 8_589_934_592.0
+
+  @doc """
+  Converts the supplied Kibibits Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 8_796_093_022_208.0
+end
+
+defmodule PutridParrot.Units.KibibytesPerSecond do
+  @moduledoc """
+  Kibibytes Per Second conversion functions
+  """
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to Bits Per Second
+  """
+  def to_bitspersecond(value), do: value * 8192.0
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to KiloBits Per Second
+  """
+  def to_kilobitspersecond(value), do: value * 8.192
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to MegaBits Per Second
+  """
+  def to_megabitspersecond(value), do: value * 0.008192
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to GigaBits Per Second
+  """
+  def to_gigabitspersecond(value), do: value * 0.000008192
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to TeraBits Per Second
+  """
+  def to_terabitspersecond(value), do: value * 8.192e-9
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value / 122_070_312_500.0
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to KiloBytes Per Second
+  """
+  def to_kilobytespersecond(value), do: value * 1.024
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to MegaBytes Per Second
+  """
+  def to_megabytespersecond(value), do: value * 0.001024
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to GigaBytes Per Second
+  """
+  def to_gigabytespersecond(value), do: value * 0.000001024
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to TeraBytes Per Second
+  """
+  def to_terabytespersecond(value), do: value / 976_562_500.0
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value / 976_562_500_000.0
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to Kibibits Per Second
+  """
+  def to_kibibitspersecond(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to Mebibits Per Second
+  """
+  def to_mebibitspersecond(value), do: value / 128.0
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 131_072.0
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 134_217_728.0
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 137_438_953_472.0
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value / 1024.0
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 1_048_576.0
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Kibibytes Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 1_099_511_627_776.0
 end
 
 defmodule PutridParrot.Units.KiloBitsPerSecond do
@@ -254,6 +772,11 @@ defmodule PutridParrot.Units.KiloBitsPerSecond do
   def to_terabitspersecond(value), do: value / 1.0e+9
 
   @doc """
+  Converts the supplied KiloBits Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value / 1.0e+12
+
+  @doc """
   Converts the supplied KiloBits Per Second value to KiloBytes Per Second
   """
   def to_kilobytespersecond(value), do: value / 8.0
@@ -274,6 +797,11 @@ defmodule PutridParrot.Units.KiloBitsPerSecond do
   def to_terabytespersecond(value), do: value / 8.0e+9
 
   @doc """
+  Converts the supplied KiloBits Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value / 8.0e+12
+
+  @doc """
   Converts the supplied KiloBits Per Second value to Kibibits Per Second
   """
   def to_kibibitspersecond(value), do: value / 1.024
@@ -281,7 +809,47 @@ defmodule PutridParrot.Units.KiloBitsPerSecond do
   @doc """
   Converts the supplied KiloBits Per Second value to Mebibits Per Second
   """
-  def to_mebibitspersecond(value), do: value / 1048.58
+  def to_mebibitspersecond(value), do: value / 1048.576
+
+  @doc """
+  Converts the supplied KiloBits Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 1_073_741.824
+
+  @doc """
+  Converts the supplied KiloBits Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 1_099_511_627.776
+
+  @doc """
+  Converts the supplied KiloBits Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 1_125_899_906_842.624
+
+  @doc """
+  Converts the supplied KiloBits Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value / 8.192
+
+  @doc """
+  Converts the supplied KiloBits Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value / 8388.608
+
+  @doc """
+  Converts the supplied KiloBits Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 8_589_934.592
+
+  @doc """
+  Converts the supplied KiloBits Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 8_796_093_022.208
+
+  @doc """
+  Converts the supplied KiloBits Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 9_007_199_254_740.992
 end
 
 defmodule PutridParrot.Units.KiloBytesPerSecond do
@@ -315,6 +883,11 @@ defmodule PutridParrot.Units.KiloBytesPerSecond do
   def to_terabitspersecond(value), do: value / 1.25e+8
 
   @doc """
+  Converts the supplied KiloBytes Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value / 1.25e+11
+
+  @doc """
   Converts the supplied KiloBytes Per Second value to MegaBytes Per Second
   """
   def to_megabytespersecond(value), do: value / 1000.0
@@ -330,6 +903,11 @@ defmodule PutridParrot.Units.KiloBytesPerSecond do
   def to_terabytespersecond(value), do: value / 1.0e+9
 
   @doc """
+  Converts the supplied KiloBytes Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value / 1.0e+12
+
+  @doc """
   Converts the supplied KiloBytes Per Second value to Kibibits Per Second
   """
   def to_kibibitspersecond(value), do: value * 7.8125
@@ -337,7 +915,47 @@ defmodule PutridParrot.Units.KiloBytesPerSecond do
   @doc """
   Converts the supplied KiloBytes Per Second value to Mebibits Per Second
   """
-  def to_mebibitspersecond(value), do: value * 0.00762939
+  def to_mebibitspersecond(value), do: value / 131.072
+
+  @doc """
+  Converts the supplied KiloBytes Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 134_217.728
+
+  @doc """
+  Converts the supplied KiloBytes Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 137_438_953.472
+
+  @doc """
+  Converts the supplied KiloBytes Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 140_737_488_355.328
+
+  @doc """
+  Converts the supplied KiloBytes Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value / 1.024
+
+  @doc """
+  Converts the supplied KiloBytes Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value / 1048.576
+
+  @doc """
+  Converts the supplied KiloBytes Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 1_073_741.824
+
+  @doc """
+  Converts the supplied KiloBytes Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 1_099_511_627.776
+
+  @doc """
+  Converts the supplied KiloBytes Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 1_125_899_906_842.624
 end
 
 defmodule PutridParrot.Units.MebibitsPerSecond do
@@ -353,47 +971,203 @@ defmodule PutridParrot.Units.MebibitsPerSecond do
   @doc """
   Converts the supplied Mebibits Per Second value to KiloBits Per Second
   """
-  def to_kilobitspersecond(value), do: value * 1048.58
+  def to_kilobitspersecond(value), do: value * 1048.576
 
   @doc """
   Converts the supplied Mebibits Per Second value to MegaBits Per Second
   """
-  def to_megabitspersecond(value), do: value * 1.04858
+  def to_megabitspersecond(value), do: value * 1.048576
 
   @doc """
   Converts the supplied Mebibits Per Second value to GigaBits Per Second
   """
-  def to_gigabitspersecond(value), do: value / 953.67431640625
+  def to_gigabitspersecond(value), do: value * 0.001048576
 
   @doc """
   Converts the supplied Mebibits Per Second value to TeraBits Per Second
   """
-  def to_terabitspersecond(value), do: value / 953_674.0
+  def to_terabitspersecond(value), do: value * 0.000001048576
+
+  @doc """
+  Converts the supplied Mebibits Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value * 1.048576e-9
 
   @doc """
   Converts the supplied Mebibits Per Second value to KiloBytes Per Second
   """
-  def to_kilobytespersecond(value), do: value / 0.00762939
+  def to_kilobytespersecond(value), do: value * 131.072
 
   @doc """
   Converts the supplied Mebibits Per Second value to MegaBytes Per Second
   """
-  def to_megabytespersecond(value), do: value / 7.62939
+  def to_megabytespersecond(value), do: value * 0.131072
 
   @doc """
   Converts the supplied Mebibits Per Second value to GigaBytes Per Second
   """
-  def to_gigabytespersecond(value), do: value / 7629.39
+  def to_gigabytespersecond(value), do: value * 0.000131072
 
   @doc """
   Converts the supplied Mebibits Per Second value to TeraBytes Per Second
   """
-  def to_terabytespersecond(value), do: value * 0.000000131072
+  def to_terabytespersecond(value), do: value * 1.31072e-7
+
+  @doc """
+  Converts the supplied Mebibits Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value * 1.31072e-10
 
   @doc """
   Converts the supplied Mebibits Per Second value to Kibibits Per Second
   """
   def to_kibibitspersecond(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Mebibits Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 1024.0
+
+  @doc """
+  Converts the supplied Mebibits Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 1_048_576.0
+
+  @doc """
+  Converts the supplied Mebibits Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Mebibits Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value * 128.0
+
+  @doc """
+  Converts the supplied Mebibits Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value / 8.0
+
+  @doc """
+  Converts the supplied Mebibits Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 8192.0
+
+  @doc """
+  Converts the supplied Mebibits Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 8_388_608.0
+
+  @doc """
+  Converts the supplied Mebibits Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 8_589_934_592.0
+end
+
+defmodule PutridParrot.Units.MebibytesPerSecond do
+  @moduledoc """
+  Mebibytes Per Second conversion functions
+  """
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to Bits Per Second
+  """
+  def to_bitspersecond(value), do: value * 8_388_608.0
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to KiloBits Per Second
+  """
+  def to_kilobitspersecond(value), do: value * 8388.608
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to MegaBits Per Second
+  """
+  def to_megabitspersecond(value), do: value * 8.388608
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to GigaBits Per Second
+  """
+  def to_gigabitspersecond(value), do: value * 0.008388608
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to TeraBits Per Second
+  """
+  def to_terabitspersecond(value), do: value * 0.000008388608
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value * 8.388608e-9
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to KiloBytes Per Second
+  """
+  def to_kilobytespersecond(value), do: value * 1048.576
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to MegaBytes Per Second
+  """
+  def to_megabytespersecond(value), do: value * 1.048576
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to GigaBytes Per Second
+  """
+  def to_gigabytespersecond(value), do: value * 0.001048576
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to TeraBytes Per Second
+  """
+  def to_terabytespersecond(value), do: value * 0.000001048576
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value * 1.048576e-9
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to Kibibits Per Second
+  """
+  def to_kibibitspersecond(value), do: value * 8192.0
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to Mebibits Per Second
+  """
+  def to_mebibitspersecond(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 128.0
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 131_072.0
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 134_217_728.0
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 1024.0
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 1_048_576.0
+
+  @doc """
+  Converts the supplied Mebibytes Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 1_073_741_824.0
 end
 
 defmodule PutridParrot.Units.MegaBitsPerSecond do
@@ -422,6 +1196,11 @@ defmodule PutridParrot.Units.MegaBitsPerSecond do
   def to_terabitspersecond(value), do: value / 1.0e+6
 
   @doc """
+  Converts the supplied MegaBits Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value / 1.0e+9
+
+  @doc """
   Converts the supplied MegaBits Per Second value to KiloBytes Per Second
   """
   def to_kilobytespersecond(value), do: value * 125.0
@@ -442,14 +1221,59 @@ defmodule PutridParrot.Units.MegaBitsPerSecond do
   def to_terabytespersecond(value), do: value / 8.0e+6
 
   @doc """
+  Converts the supplied MegaBits Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value / 8.0e+9
+
+  @doc """
   Converts the supplied MegaBits Per Second value to Kibibits Per Second
   """
-  def to_kibibitspersecond(value), do: value * 976.563
+  def to_kibibitspersecond(value), do: value / 0.001024
 
   @doc """
   Converts the supplied MegaBits Per Second value to Mebibits Per Second
   """
-  def to_mebibitspersecond(value), do: value / 1.04858
+  def to_mebibitspersecond(value), do: value / 1.048576
+
+  @doc """
+  Converts the supplied MegaBits Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 1073.741824
+
+  @doc """
+  Converts the supplied MegaBits Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 1_099_511.627776
+
+  @doc """
+  Converts the supplied MegaBits Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 1_125_899_906.842624
+
+  @doc """
+  Converts the supplied MegaBits Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value / 0.008192
+
+  @doc """
+  Converts the supplied MegaBits Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value / 8.388608
+
+  @doc """
+  Converts the supplied MegaBits Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 8589.934592
+
+  @doc """
+  Converts the supplied MegaBits Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 8_796_093.022208
+
+  @doc """
+  Converts the supplied MegaBits Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 9_007_199_254.740992
 end
 
 defmodule PutridParrot.Units.MegaBytesPerSecond do
@@ -483,6 +1307,11 @@ defmodule PutridParrot.Units.MegaBytesPerSecond do
   def to_terabitspersecond(value), do: value / 125_000.0
 
   @doc """
+  Converts the supplied MegaBytes Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value / 1.25e+8
+
+  @doc """
   Converts the supplied MegaBytes Per Second value to KiloBytes Per Second
   """
   def to_kilobytespersecond(value), do: value * 1000.0
@@ -498,6 +1327,11 @@ defmodule PutridParrot.Units.MegaBytesPerSecond do
   def to_terabytespersecond(value), do: value / 1.0e+6
 
   @doc """
+  Converts the supplied MegaBytes Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value / 1.0e+9
+
+  @doc """
   Converts the supplied MegaBytes Per Second value to Kibibits Per Second
   """
   def to_kibibitspersecond(value), do: value * 7812.5
@@ -505,7 +1339,683 @@ defmodule PutridParrot.Units.MegaBytesPerSecond do
   @doc """
   Converts the supplied MegaBytes Per Second value to Mebibits Per Second
   """
-  def to_mebibitspersecond(value), do: value * 7.62939
+  def to_mebibitspersecond(value), do: value / 0.131072
+
+  @doc """
+  Converts the supplied MegaBytes Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 134.217728
+
+  @doc """
+  Converts the supplied MegaBytes Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 137_438.953472
+
+  @doc """
+  Converts the supplied MegaBytes Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 140_737_488.355328
+
+  @doc """
+  Converts the supplied MegaBytes Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value / 0.001024
+
+  @doc """
+  Converts the supplied MegaBytes Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value / 1.048576
+
+  @doc """
+  Converts the supplied MegaBytes Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 1073.741824
+
+  @doc """
+  Converts the supplied MegaBytes Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 1_099_511.627776
+
+  @doc """
+  Converts the supplied MegaBytes Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 1_125_899_906.842624
+end
+
+defmodule PutridParrot.Units.PebibitsPerSecond do
+  @moduledoc """
+  Pebibits Per Second conversion functions
+  """
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to Bits Per Second
+  """
+  def to_bitspersecond(value), do: value * 1_125_899_906_842_624.0
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to KiloBits Per Second
+  """
+  def to_kilobitspersecond(value), do: value * 1_125_899_906_842.624
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to MegaBits Per Second
+  """
+  def to_megabitspersecond(value), do: value * 1_125_899_906.842624
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to GigaBits Per Second
+  """
+  def to_gigabitspersecond(value), do: value * 1_125_899.906842624
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to TeraBits Per Second
+  """
+  def to_terabitspersecond(value), do: value * 1125.899906842624
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value * 1.125899906842624
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to KiloBytes Per Second
+  """
+  def to_kilobytespersecond(value), do: value * 140_737_488_355.328
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to MegaBytes Per Second
+  """
+  def to_megabytespersecond(value), do: value * 140_737_488.355328
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to GigaBytes Per Second
+  """
+  def to_gigabytespersecond(value), do: value * 140_737.488355328
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to TeraBytes Per Second
+  """
+  def to_terabytespersecond(value), do: value * 140.737488355328
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value * 0.140737488355328
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to Kibibits Per Second
+  """
+  def to_kibibitspersecond(value), do: value * 1_099_511_627_776.0
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to Mebibits Per Second
+  """
+  def to_mebibitspersecond(value), do: value * 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value * 1_048_576.0
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value * 137_438_953_472.0
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value * 134_217_728.0
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value * 131_072.0
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value * 128.0
+
+  @doc """
+  Converts the supplied Pebibits Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 8.0
+end
+
+defmodule PutridParrot.Units.PebibytesPerSecond do
+  @moduledoc """
+  Pebibytes Per Second conversion functions
+  """
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to Bits Per Second
+  """
+  def to_bitspersecond(value), do: value * 9_007_199_254_740_992.0
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to KiloBits Per Second
+  """
+  def to_kilobitspersecond(value), do: value * 9_007_199_254_740.992
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to MegaBits Per Second
+  """
+  def to_megabitspersecond(value), do: value * 9_007_199_254.740992
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to GigaBits Per Second
+  """
+  def to_gigabitspersecond(value), do: value * 9_007_199.254740992
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to TeraBits Per Second
+  """
+  def to_terabitspersecond(value), do: value * 9007.199254740992
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value * 9.007199254740992
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to KiloBytes Per Second
+  """
+  def to_kilobytespersecond(value), do: value * 1_125_899_906_842.624
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to MegaBytes Per Second
+  """
+  def to_megabytespersecond(value), do: value * 1_125_899_906.842624
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to GigaBytes Per Second
+  """
+  def to_gigabytespersecond(value), do: value * 1_125_899.906842624
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to TeraBytes Per Second
+  """
+  def to_terabytespersecond(value), do: value * 1125.899906842624
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value * 1.125899906842624
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to Kibibits Per Second
+  """
+  def to_kibibitspersecond(value), do: value * 8_796_093_022_208.0
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to Mebibits Per Second
+  """
+  def to_mebibitspersecond(value), do: value * 8_589_934_592.0
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value * 8_388_608.0
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value * 8192.0
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value * 1_099_511_627_776.0
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value * 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value * 1_048_576.0
+
+  @doc """
+  Converts the supplied Pebibytes Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value * 1024.0
+end
+
+defmodule PutridParrot.Units.PetaBitsPerSecond do
+  @moduledoc """
+  PetaBits Per Second conversion functions
+  """
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to Bits Per Second
+  """
+  def to_bitspersecond(value), do: value * 1.0e+15
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to KiloBits Per Second
+  """
+  def to_kilobitspersecond(value), do: value * 1.0e+12
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to MegaBits Per Second
+  """
+  def to_megabitspersecond(value), do: value * 1.0e+9
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to GigaBits Per Second
+  """
+  def to_gigabitspersecond(value), do: value * 1.0e+6
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to TeraBits Per Second
+  """
+  def to_terabitspersecond(value), do: value * 1000.0
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to KiloBytes Per Second
+  """
+  def to_kilobytespersecond(value), do: value * 1.25e+11
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to MegaBytes Per Second
+  """
+  def to_megabytespersecond(value), do: value * 1.25e+8
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to GigaBytes Per Second
+  """
+  def to_gigabytespersecond(value), do: value * 125_000.0
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to TeraBytes Per Second
+  """
+  def to_terabytespersecond(value), do: value * 125.0
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value / 8.0
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to Kibibits Per Second
+  """
+  def to_kibibitspersecond(value), do: value * 976_562_500_000.0
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to Mebibits Per Second
+  """
+  def to_mebibitspersecond(value), do: value / 1.048576e-9
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 0.000001073741824
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 0.001099511627776
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 1.125899906842624
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value * 122_070_312_500.0
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value / 8.388608e-9
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 0.000008589934592
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 0.008796093022208
+
+  @doc """
+  Converts the supplied PetaBits Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 9.007199254740992
+end
+
+defmodule PutridParrot.Units.PetaBytesPerSecond do
+  @moduledoc """
+  PetaBytes Per Second conversion functions
+  """
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to Bits Per Second
+  """
+  def to_bitspersecond(value), do: value * 8.0e+15
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to KiloBits Per Second
+  """
+  def to_kilobitspersecond(value), do: value * 8.0e+12
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to MegaBits Per Second
+  """
+  def to_megabitspersecond(value), do: value * 8.0e+9
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to GigaBits Per Second
+  """
+  def to_gigabitspersecond(value), do: value * 8.0e+6
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to TeraBits Per Second
+  """
+  def to_terabitspersecond(value), do: value * 8000.0
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to KiloBytes Per Second
+  """
+  def to_kilobytespersecond(value), do: value * 1.0e+12
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to MegaBytes Per Second
+  """
+  def to_megabytespersecond(value), do: value * 1.0e+9
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to GigaBytes Per Second
+  """
+  def to_gigabytespersecond(value), do: value * 1.0e+6
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to TeraBytes Per Second
+  """
+  def to_terabytespersecond(value), do: value * 1000.0
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to Kibibits Per Second
+  """
+  def to_kibibitspersecond(value), do: value * 7_812_500_000_000.0
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to Mebibits Per Second
+  """
+  def to_mebibitspersecond(value), do: value / 1.31072e-10
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 1.34217728e-7
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 0.000137438953472
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 0.140737488355328
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value * 976_562_500_000.0
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value / 1.048576e-9
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 0.000001073741824
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 0.001099511627776
+
+  @doc """
+  Converts the supplied PetaBytes Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 1.125899906842624
+end
+
+defmodule PutridParrot.Units.TebibitsPerSecond do
+  @moduledoc """
+  Tebibits Per Second conversion functions
+  """
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to Bits Per Second
+  """
+  def to_bitspersecond(value), do: value * 1_099_511_627_776.0
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to KiloBits Per Second
+  """
+  def to_kilobitspersecond(value), do: value * 1_099_511_627.776
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to MegaBits Per Second
+  """
+  def to_megabitspersecond(value), do: value * 1_099_511.627776
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to GigaBits Per Second
+  """
+  def to_gigabitspersecond(value), do: value * 1099.511627776
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to TeraBits Per Second
+  """
+  def to_terabitspersecond(value), do: value * 1.099511627776
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value * 0.001099511627776
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to KiloBytes Per Second
+  """
+  def to_kilobytespersecond(value), do: value * 137_438_953.472
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to MegaBytes Per Second
+  """
+  def to_megabytespersecond(value), do: value * 137_438.953472
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to GigaBytes Per Second
+  """
+  def to_gigabytespersecond(value), do: value * 137.438953472
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to TeraBytes Per Second
+  """
+  def to_terabytespersecond(value), do: value * 0.137438953472
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value * 0.000137438953472
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to Kibibits Per Second
+  """
+  def to_kibibitspersecond(value), do: value * 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to Mebibits Per Second
+  """
+  def to_mebibitspersecond(value), do: value * 1_048_576.0
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 1024.0
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value * 134_217_728.0
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value * 131_072.0
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value * 128.0
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 8.0
+
+  @doc """
+  Converts the supplied Tebibits Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 8192.0
+end
+
+defmodule PutridParrot.Units.TebibytesPerSecond do
+  @moduledoc """
+  Tebibytes Per Second conversion functions
+  """
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to Bits Per Second
+  """
+  def to_bitspersecond(value), do: value * 8_796_093_022_208.0
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to KiloBits Per Second
+  """
+  def to_kilobitspersecond(value), do: value * 8_796_093_022.208
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to MegaBits Per Second
+  """
+  def to_megabitspersecond(value), do: value * 8_796_093.022208
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to GigaBits Per Second
+  """
+  def to_gigabitspersecond(value), do: value * 8796.093022208
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to TeraBits Per Second
+  """
+  def to_terabitspersecond(value), do: value * 8.796093022208
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value * 0.008796093022208
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to KiloBytes Per Second
+  """
+  def to_kilobytespersecond(value), do: value * 1_099_511_627.776
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to MegaBytes Per Second
+  """
+  def to_megabytespersecond(value), do: value * 1_099_511.627776
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to GigaBytes Per Second
+  """
+  def to_gigabytespersecond(value), do: value * 1099.511627776
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to TeraBytes Per Second
+  """
+  def to_terabytespersecond(value), do: value * 1.099511627776
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value * 0.001099511627776
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to Kibibits Per Second
+  """
+  def to_kibibitspersecond(value), do: value * 8_589_934_592.0
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to Mebibits Per Second
+  """
+  def to_mebibitspersecond(value), do: value * 8_388_608.0
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value * 8192.0
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value * 8.0
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 128.0
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value * 1_073_741_824.0
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value * 1_048_576.0
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value * 1024.0
+
+  @doc """
+  Converts the supplied Tebibytes Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 1024.0
 end
 
 defmodule PutridParrot.Units.TeraBitsPerSecond do
@@ -534,6 +2044,11 @@ defmodule PutridParrot.Units.TeraBitsPerSecond do
   def to_gigabitspersecond(value), do: value * 1000.0
 
   @doc """
+  Converts the supplied TeraBits Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value / 1000.0
+
+  @doc """
   Converts the supplied TeraBits Per Second value to KiloBytes Per Second
   """
   def to_kilobytespersecond(value), do: value * 1.25e+8
@@ -554,6 +2069,11 @@ defmodule PutridParrot.Units.TeraBitsPerSecond do
   def to_terabytespersecond(value), do: value / 8.0
 
   @doc """
+  Converts the supplied TeraBits Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value / 8000.0
+
+  @doc """
   Converts the supplied TeraBits Per Second value to Kibibits Per Second
   """
   def to_kibibitspersecond(value), do: value * 976_562_500.0
@@ -561,7 +2081,47 @@ defmodule PutridParrot.Units.TeraBitsPerSecond do
   @doc """
   Converts the supplied TeraBits Per Second value to Mebibits Per Second
   """
-  def to_mebibitspersecond(value), do: value * 953_674.0
+  def to_mebibitspersecond(value), do: value / 0.000001048576
+
+  @doc """
+  Converts the supplied TeraBits Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 0.001073741824
+
+  @doc """
+  Converts the supplied TeraBits Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 1.099511627776
+
+  @doc """
+  Converts the supplied TeraBits Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 1125.899906842624
+
+  @doc """
+  Converts the supplied TeraBits Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value / 8.192e-9
+
+  @doc """
+  Converts the supplied TeraBits Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value / 0.000008388608
+
+  @doc """
+  Converts the supplied TeraBits Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 0.008589934592
+
+  @doc """
+  Converts the supplied TeraBits Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 8.796093022208
+
+  @doc """
+  Converts the supplied TeraBits Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 9007.199254740992
 end
 
 defmodule PutridParrot.Units.TeraBytesPerSecond do
@@ -595,6 +2155,11 @@ defmodule PutridParrot.Units.TeraBytesPerSecond do
   def to_terabitspersecond(value), do: value * 8.0
 
   @doc """
+  Converts the supplied TeraBytes Per Second value to PetaBits Per Second
+  """
+  def to_petabitspersecond(value), do: value / 125.0
+
+  @doc """
   Converts the supplied TeraBytes Per Second value to KiloBytes Per Second
   """
   def to_kilobytespersecond(value), do: value * 1.0e+9
@@ -610,6 +2175,11 @@ defmodule PutridParrot.Units.TeraBytesPerSecond do
   def to_gigabytespersecond(value), do: value * 1000.0
 
   @doc """
+  Converts the supplied TeraBytes Per Second value to PetaBytes Per Second
+  """
+  def to_petabytespersecond(value), do: value / 1000.0
+
+  @doc """
   Converts the supplied TeraBytes Per Second value to Kibibits Per Second
   """
   def to_kibibitspersecond(value), do: value * 7_812_500_000.0
@@ -617,5 +2187,45 @@ defmodule PutridParrot.Units.TeraBytesPerSecond do
   @doc """
   Converts the supplied TeraBytes Per Second value to Mebibits Per Second
   """
-  def to_mebibitspersecond(value), do: value / 0.000000131072
+  def to_mebibitspersecond(value), do: value / 1.31072e-7
+
+  @doc """
+  Converts the supplied TeraBytes Per Second value to Gibibits Per Second
+  """
+  def to_gibibitspersecond(value), do: value / 0.000134217728
+
+  @doc """
+  Converts the supplied TeraBytes Per Second value to Tebibits Per Second
+  """
+  def to_tebibitspersecond(value), do: value / 0.137438953472
+
+  @doc """
+  Converts the supplied TeraBytes Per Second value to Pebibits Per Second
+  """
+  def to_pebibitspersecond(value), do: value / 140.737488355328
+
+  @doc """
+  Converts the supplied TeraBytes Per Second value to Kibibytes Per Second
+  """
+  def to_kibibytespersecond(value), do: value * 976_562_500.0
+
+  @doc """
+  Converts the supplied TeraBytes Per Second value to Mebibytes Per Second
+  """
+  def to_mebibytespersecond(value), do: value / 0.000001048576
+
+  @doc """
+  Converts the supplied TeraBytes Per Second value to Gibibytes Per Second
+  """
+  def to_gibibytespersecond(value), do: value / 0.001073741824
+
+  @doc """
+  Converts the supplied TeraBytes Per Second value to Tebibytes Per Second
+  """
+  def to_tebibytespersecond(value), do: value / 1.099511627776
+
+  @doc """
+  Converts the supplied TeraBytes Per Second value to Pebibytes Per Second
+  """
+  def to_pebibytespersecond(value), do: value / 1125.899906842624
 end

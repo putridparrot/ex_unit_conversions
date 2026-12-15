@@ -7,6 +7,84 @@
 defmodule PutridParrot.Units.Mass do
   use ExUnit.Case
 
+  test "Convert known Atomic Mass Units to Milligrams" do
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_milligrams(8.125e+20),
+                    1.349187993498,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_milligrams(7.13e+20),
+                    1.18396435614,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_milligrams(2.5e+21), 4.1513476723, 0.01
+  end
+
+  test "Convert known Atomic Mass Units to Grams" do
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_grams(9.09e+23), 1.509430013648, 0.01
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_grams(2.5e+24), 4.1513476723, 0.01
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_grams(4.5e+24), 7.47242581014, 0.01
+  end
+
+  test "Convert known Atomic Mass Units to Kilograms" do
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_kilograms(7.0e+26), 1.162377348244, 0.01
+
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_kilograms(5.08e+27),
+                    8.435538470114,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_kilograms(1.1e+27), 1.826592975812, 0.01
+  end
+
+  test "Convert known Atomic Mass Units to Tonnes" do
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_tonnes(3.3e+30), 5.479778927436, 0.01
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_tonnes(7.0e+29), 1.162377348244, 0.01
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_tonnes(3.66e+30), 6.077572992247, 0.01
+  end
+
+  test "Convert known Atomic Mass Units to Ounces" do
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_ounces(4.2195e+25), 2.471521150608, 0.01
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_ounces(5.555e+25), 3.253774141871, 0.01
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_ounces(5.08e+25), 2.97554863019, 0.01
+  end
+
+  test "Convert known Atomic Mass Units to Pounds" do
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_pounds(8.1e+26), 2.965298216602, 0.01
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_pounds(3.66e+26), 1.339875490465, 0.01
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_pounds(4.5e+26), 1.647387898112, 0.01
+  end
+
+  test "Convert known Atomic Mass Units to Stones" do
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_stones(1.999e+28), 5.227187949724, 0.01
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_stones(5.08e+27), 1.328369924192, 0.01
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_stones(2.5e+28), 6.537253563937, 0.01
+  end
+
+  test "Convert known Atomic Mass Units to Carats" do
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_carats(2.5e+23), 2.07567383615, 0.01
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_carats(9.876e+23), 8.199741922327, 0.01
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_carats(1.2e+24), 9.96323441352, 0.01
+  end
+
+  test "Convert known Atomic Mass Units to US Tons" do
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_ustons(7.13e+29), 1.305097301504, 0.01
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_ustons(2.5e+30), 4.576077494756, 0.01
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_ustons(3.33e+30), 6.095335223015, 0.01
+  end
+
+  test "Convert known Atomic Mass Units to Imperial Tons" do
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_imperialtons(9.876e+29),
+                    1.614047904936,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_imperialtons(9.09e+29),
+                    1.485590872405,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.AtomicMassUnits.to_imperialtons(5.555e+30),
+                    9.078610886918,
+                    0.01
+  end
+
   test "Convert known Carats to Milligrams" do
     assert_in_delta PutridParrot.Units.Carats.to_milligrams(2.1), 420.0, 0.01
     assert_in_delta PutridParrot.Units.Carats.to_milligrams(123.0), 24600.0, 0.01
@@ -47,6 +125,24 @@ defmodule PutridParrot.Units.Mass do
     assert_in_delta PutridParrot.Units.Carats.to_stones(9000.0), 0.2834515, 0.01
     assert_in_delta PutridParrot.Units.Carats.to_stones(123_456.0), 3.88819843, 0.01
     assert_in_delta PutridParrot.Units.Carats.to_stones(80000.8), 2.519593906, 0.01
+  end
+
+  test "Convert known Carats to US Tons" do
+    assert_in_delta PutridParrot.Units.Carats.to_ustons(9.876e+6), 2.177285301338, 0.01
+    assert_in_delta PutridParrot.Units.Carats.to_ustons(3.3e+7), 7.275254652101, 0.01
+    assert_in_delta PutridParrot.Units.Carats.to_ustons(5.08e+6), 1.119948291899, 0.01
+  end
+
+  test "Convert known Carats to Imperial Tons" do
+    assert_in_delta PutridParrot.Units.Carats.to_imperialtons(1.2e+7), 2.362095666267, 0.01
+    assert_in_delta PutridParrot.Units.Carats.to_imperialtons(5.08e+7), 9.999538320528, 0.01
+    assert_in_delta PutridParrot.Units.Carats.to_imperialtons(8.1e+6), 1.59441457473, 0.01
+  end
+
+  test "Convert known Carats to Atomic Mass Units" do
+    assert_in_delta PutridParrot.Units.Carats.to_atomicmassunits(4.2195e-18), 508_208.458202, 0.01
+    assert_in_delta PutridParrot.Units.Carats.to_atomicmassunits(1.5e-18), 180_664.22261, 0.01
+    assert_in_delta PutridParrot.Units.Carats.to_atomicmassunits(8.1e-18), 975_586.8020941, 0.01
   end
 
   test "Convert known Grams to Milligrams" do
@@ -91,6 +187,92 @@ defmodule PutridParrot.Units.Mass do
     assert_in_delta PutridParrot.Units.Grams.to_carats(5000.0), 25000.0, 0.01
   end
 
+  test "Convert known Grams to US Tons" do
+    assert_in_delta PutridParrot.Units.Grams.to_ustons(7.89e+6), 8.697236243193, 0.01
+    assert_in_delta PutridParrot.Units.Grams.to_ustons(1.5e+6), 1.653466966387, 0.01
+    assert_in_delta PutridParrot.Units.Grams.to_ustons(4_219_500.0), 4.651202576445, 0.01
+  end
+
+  test "Convert known Grams to Imperial Tons" do
+    assert_in_delta PutridParrot.Units.Grams.to_imperialtons(7.13e+6), 7.017392541867, 0.01
+    assert_in_delta PutridParrot.Units.Grams.to_imperialtons(1.234e+6), 1.214510855072, 0.01
+    assert_in_delta PutridParrot.Units.Grams.to_imperialtons(1.999e+6), 1.967428848695, 0.01
+  end
+
+  test "Convert known Grams to Atomic Mass Units" do
+    assert_in_delta PutridParrot.Units.Grams.to_atomicmassunits(6.4e-19), 385_417.0082347, 0.01
+    assert_in_delta PutridParrot.Units.Grams.to_atomicmassunits(3.33e-19), 200_537.2870971, 0.01
+    assert_in_delta PutridParrot.Units.Grams.to_atomicmassunits(5.555e-19), 334_529.9188662, 0.01
+  end
+
+  test "Convert known Imperial Tons to Milligrams" do
+    assert_in_delta PutridParrot.Units.ImperialTons.to_milligrams(0.00017), 172_727.974496, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_milligrams(0.00025), 254_011.7272, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_milligrams(0.000333), 338_343.6206304, 0.01
+  end
+
+  test "Convert known Imperial Tons to Grams" do
+    assert_in_delta PutridParrot.Units.ImperialTons.to_grams(0.64), 650_270.021632, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_grams(0.713), 724_441.4459744, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_grams(0.333), 338_343.6206304, 0.01
+  end
+
+  test "Convert known Imperial Tons to Kilograms" do
+    assert_in_delta PutridParrot.Units.ImperialTons.to_kilograms(42.195), 42872.09931682, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_kilograms(12.0), 12192.5629056, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_kilograms(25.0), 25401.17272, 0.01
+  end
+
+  test "Convert known Imperial Tons to Tonnes" do
+    assert_in_delta PutridParrot.Units.ImperialTons.to_tonnes(90.9), 92.35866400992, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_tonnes(36.6), 37.18731686208, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_tonnes(2.5), 2.540117272, 0.01
+  end
+
+  test "Convert known Imperial Tons to Ounces" do
+    assert_in_delta PutridParrot.Units.ImperialTons.to_ounces(5.555), 199_091.2, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_ounces(9.09), 325_785.6, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_ounces(2.5), 89600.0, 0.01
+  end
+
+  test "Convert known Imperial Tons to Pounds" do
+    assert_in_delta PutridParrot.Units.ImperialTons.to_pounds(6.7), 15008.0, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_pounds(36.6), 81984.0, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_pounds(123.4), 276_416.0, 0.01
+  end
+
+  test "Convert known Imperial Tons to Stones" do
+    assert_in_delta PutridParrot.Units.ImperialTons.to_stones(333.0), 53280.0, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_stones(98.76), 15801.6, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_stones(2.5), 400.0, 0.01
+  end
+
+  test "Convert known Imperial Tons to Carats" do
+    assert_in_delta PutridParrot.Units.ImperialTons.to_carats(0.045), 228_610.55448, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_carats(0.033), 167_647.739952, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_carats(0.0713), 362_220.7229872, 0.01
+  end
+
+  test "Convert known Imperial Tons to US Tons" do
+    assert_in_delta PutridParrot.Units.ImperialTons.to_ustons(123.4), 138.208, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_ustons(2.5), 2.8, 0.01
+    assert_in_delta PutridParrot.Units.ImperialTons.to_ustons(1.1), 1.232, 0.01
+  end
+
+  test "Convert known Imperial Tons to Atomic Mass Units" do
+    assert_in_delta PutridParrot.Units.ImperialTons.to_atomicmassunits(8.1e-25),
+                    495_620.9772669,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.ImperialTons.to_atomicmassunits(6.7e-25),
+                    409_958.0923072,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.ImperialTons.to_atomicmassunits(3.33e-25),
+                    203_755.2906542,
+                    0.01
+  end
+
   test "Convert known Kilograms to Milligrams" do
     assert_in_delta PutridParrot.Units.Kilograms.to_milligrams(0.9), 900_000.0, 0.01
     assert_in_delta PutridParrot.Units.Kilograms.to_milligrams(0.56), 560_000.0, 0.01
@@ -131,6 +313,32 @@ defmodule PutridParrot.Units.Mass do
     assert_in_delta PutridParrot.Units.Kilograms.to_carats(0.1), 500.0, 0.01
     assert_in_delta PutridParrot.Units.Kilograms.to_carats(0.08), 400.0, 0.01
     assert_in_delta PutridParrot.Units.Kilograms.to_carats(2.0), 10000.0, 0.01
+  end
+
+  test "Convert known Kilograms to US Tons" do
+    assert_in_delta PutridParrot.Units.Kilograms.to_ustons(1700.0), 1.873929228571, 0.01
+    assert_in_delta PutridParrot.Units.Kilograms.to_ustons(6700.0), 7.385485783193, 0.01
+    assert_in_delta PutridParrot.Units.Kilograms.to_ustons(8125.0), 8.956279401261, 0.01
+  end
+
+  test "Convert known Kilograms to Imperial Tons" do
+    assert_in_delta PutridParrot.Units.Kilograms.to_imperialtons(4219.5), 4.152859443255, 0.01
+    assert_in_delta PutridParrot.Units.Kilograms.to_imperialtons(1700.0), 1.673151096939, 0.01
+    assert_in_delta PutridParrot.Units.Kilograms.to_imperialtons(1999.0), 1.967428848695, 0.01
+  end
+
+  test "Convert known Kilograms to Atomic Mass Units" do
+    assert_in_delta PutridParrot.Units.Kilograms.to_atomicmassunits(6.7e-22),
+                    403_483.4304957,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Kilograms.to_atomicmassunits(1.5e-21),
+                    903_321.1130501,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Kilograms.to_atomicmassunits(9.876e-22),
+                    594_746.6208322,
+                    0.01
   end
 
   test "Convert known Milligrams to Grams" do
@@ -175,6 +383,32 @@ defmodule PutridParrot.Units.Mass do
     assert_in_delta PutridParrot.Units.Milligrams.to_carats(9090.0), 45.45, 0.01
   end
 
+  test "Convert known Milligrams to US Tons" do
+    assert_in_delta PutridParrot.Units.Milligrams.to_ustons(1.2e+9), 1.322773573109, 0.01
+    assert_in_delta PutridParrot.Units.Milligrams.to_ustons(7.0e+9), 7.716179176471, 0.01
+    assert_in_delta PutridParrot.Units.Milligrams.to_ustons(5.555e+9), 6.123339332185, 0.01
+  end
+
+  test "Convert known Milligrams to Imperial Tons" do
+    assert_in_delta PutridParrot.Units.Milligrams.to_imperialtons(6.7e+9), 6.594183734994, 0.01
+    assert_in_delta PutridParrot.Units.Milligrams.to_imperialtons(5.08e+9), 4.999769160264, 0.01
+    assert_in_delta PutridParrot.Units.Milligrams.to_imperialtons(1.5e+9), 1.476309791417, 0.01
+  end
+
+  test "Convert known Milligrams to Atomic Mass Units" do
+    assert_in_delta PutridParrot.Units.Milligrams.to_atomicmassunits(1.999e-16),
+                    120_382.5936658,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Milligrams.to_atomicmassunits(3.33e-16),
+                    200_537.2870971,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Milligrams.to_atomicmassunits(9.09e-16),
+                    547_412.5945084,
+                    0.01
+  end
+
   test "Convert known Ounces to Milligrams" do
     assert_in_delta PutridParrot.Units.Ounces.to_milligrams(0.2), 5669.9, 0.01
     assert_in_delta PutridParrot.Units.Ounces.to_milligrams(12.0), 340_194.2772, 0.01
@@ -215,6 +449,24 @@ defmodule PutridParrot.Units.Mass do
     assert_in_delta PutridParrot.Units.Ounces.to_carats(0.0012), 0.170097139, 0.01
     assert_in_delta PutridParrot.Units.Ounces.to_carats(4.0), 566.99, 0.01
     assert_in_delta PutridParrot.Units.Ounces.to_carats(1.4), 198.447, 0.01
+  end
+
+  test "Convert known Ounces to US Tons" do
+    assert_in_delta PutridParrot.Units.Ounces.to_ustons(67000.0), 2.09375, 0.01
+    assert_in_delta PutridParrot.Units.Ounces.to_ustons(78900.0), 2.465625, 0.01
+    assert_in_delta PutridParrot.Units.Ounces.to_ustons(123_400.0), 3.85625, 0.01
+  end
+
+  test "Convert known Ounces to Imperial Tons" do
+    assert_in_delta PutridParrot.Units.Ounces.to_imperialtons(98760.0), 2.755580357143, 0.01
+    assert_in_delta PutridParrot.Units.Ounces.to_imperialtons(67000.0), 1.869419642857, 0.01
+    assert_in_delta PutridParrot.Units.Ounces.to_imperialtons(81250.0), 2.267020089286, 0.01
+  end
+
+  test "Convert known Ounces to Atomic Mass Units" do
+    assert_in_delta PutridParrot.Units.Ounces.to_atomicmassunits(8.125e-21), 138_713.9150785, 0.01
+    assert_in_delta PutridParrot.Units.Ounces.to_atomicmassunits(7.89e-21), 134_701.8818423, 0.01
+    assert_in_delta PutridParrot.Units.Ounces.to_atomicmassunits(4.5e-20), 768_261.6835114, 0.01
   end
 
   test "Convert known Pounds to Milligrams" do
@@ -259,6 +511,28 @@ defmodule PutridParrot.Units.Mass do
     assert_in_delta PutridParrot.Units.Pounds.to_carats(0.9), 2041.17, 0.01
   end
 
+  test "Convert known Pounds to US Tons" do
+    assert_in_delta PutridParrot.Units.Pounds.to_ustons(7130.0), 3.565, 0.01
+    assert_in_delta PutridParrot.Units.Pounds.to_ustons(4219.5), 2.10975, 0.01
+    assert_in_delta PutridParrot.Units.Pounds.to_ustons(3300.0), 1.65, 0.01
+  end
+
+  test "Convert known Pounds to Imperial Tons" do
+    assert_in_delta PutridParrot.Units.Pounds.to_imperialtons(2500.0), 1.116071428571, 0.01
+    assert_in_delta PutridParrot.Units.Pounds.to_imperialtons(19990.0), 8.924107142857, 0.01
+    assert_in_delta PutridParrot.Units.Pounds.to_imperialtons(9876.0), 4.408928571429, 0.01
+  end
+
+  test "Convert known Pounds to Atomic Mass Units" do
+    assert_in_delta PutridParrot.Units.Pounds.to_atomicmassunits(2.5e-21), 682_899.2742324, 0.01
+
+    assert_in_delta PutridParrot.Units.Pounds.to_atomicmassunits(4.2195e-22),
+                    115_259.7395049,
+                    0.01
+
+    assert_in_delta PutridParrot.Units.Pounds.to_atomicmassunits(1.5e-21), 409_739.5645394, 0.01
+  end
+
   test "Convert known Stones to Milligrams" do
     assert_in_delta PutridParrot.Units.Stones.to_milligrams(0.009), 57152.63861, 0.01
     assert_in_delta PutridParrot.Units.Stones.to_milligrams(0.002), 12700.586, 0.01
@@ -301,6 +575,24 @@ defmodule PutridParrot.Units.Mass do
     assert_in_delta PutridParrot.Units.Stones.to_carats(2.1), 66677.25, 0.01
   end
 
+  test "Convert known Stones to US Tons" do
+    assert_in_delta PutridParrot.Units.Stones.to_ustons(1200.0), 8.4, 0.01
+    assert_in_delta PutridParrot.Units.Stones.to_ustons(330.0), 2.31, 0.01
+    assert_in_delta PutridParrot.Units.Stones.to_ustons(150.0), 1.05, 0.01
+  end
+
+  test "Convert known Stones to Imperial Tons" do
+    assert_in_delta PutridParrot.Units.Stones.to_imperialtons(1500.0), 9.375, 0.01
+    assert_in_delta PutridParrot.Units.Stones.to_imperialtons(250.0), 1.5625, 0.01
+    assert_in_delta PutridParrot.Units.Stones.to_imperialtons(713.0), 4.45625, 0.01
+  end
+
+  test "Convert known Stones to Atomic Mass Units" do
+    assert_in_delta PutridParrot.Units.Stones.to_atomicmassunits(1.7e-22), 650_120.1090692, 0.01
+    assert_in_delta PutridParrot.Units.Stones.to_atomicmassunits(6.7e-23), 256_223.807692, 0.01
+    assert_in_delta PutridParrot.Units.Stones.to_atomicmassunits(5.555e-23), 212_436.3062282, 0.01
+  end
+
   test "Convert known Tonnes to Milligrams" do
     assert_in_delta PutridParrot.Units.Tonnes.to_milligrams(0.009), 9_000_000.0, 0.01
     assert_in_delta PutridParrot.Units.Tonnes.to_milligrams(0.00081), 810_000.0, 0.01
@@ -341,5 +633,83 @@ defmodule PutridParrot.Units.Mass do
     assert_in_delta PutridParrot.Units.Tonnes.to_carats(0.003), 15000.0, 0.01
     assert_in_delta PutridParrot.Units.Tonnes.to_carats(0.09), 450_000.0, 0.01
     assert_in_delta PutridParrot.Units.Tonnes.to_carats(0.0012), 6000.0, 0.01
+  end
+
+  test "Convert known Tonnes to US Tons" do
+    assert_in_delta PutridParrot.Units.Tonnes.to_ustons(71.3), 78.59479646891, 0.01
+    assert_in_delta PutridParrot.Units.Tonnes.to_ustons(19.99), 22.03520310538, 0.01
+    assert_in_delta PutridParrot.Units.Tonnes.to_ustons(123.4), 136.0252157681, 0.01
+  end
+
+  test "Convert known Tonnes to Imperial Tons" do
+    assert_in_delta PutridParrot.Units.Tonnes.to_imperialtons(42.195), 41.52859443255, 0.01
+    assert_in_delta PutridParrot.Units.Tonnes.to_imperialtons(55.55), 54.67267260879, 0.01
+    assert_in_delta PutridParrot.Units.Tonnes.to_imperialtons(12.0), 11.81047833133, 0.01
+  end
+
+  test "Convert known Tonnes to Atomic Mass Units" do
+    assert_in_delta PutridParrot.Units.Tonnes.to_atomicmassunits(5.08e-25), 305_924.7502863, 0.01
+    assert_in_delta PutridParrot.Units.Tonnes.to_atomicmassunits(3.3e-25), 198_730.644871, 0.01
+    assert_in_delta PutridParrot.Units.Tonnes.to_atomicmassunits(7.0e-25), 421_549.8527567, 0.01
+  end
+
+  test "Convert known US Tons to Milligrams" do
+    assert_in_delta PutridParrot.Units.USTons.to_milligrams(0.0008125), 737_087.60125, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_milligrams(0.0007), 635_029.318, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_milligrams(0.00012), 108_862.1688, 0.01
+  end
+
+  test "Convert known US Tons to Grams" do
+    assert_in_delta PutridParrot.Units.USTons.to_grams(0.7), 635_029.318, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_grams(0.42195), 382_786.601043, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_grams(0.366), 332_029.61484, 0.01
+  end
+
+  test "Convert known US Tons to Kilograms" do
+    assert_in_delta PutridParrot.Units.USTons.to_kilograms(2.5), 2267.96185, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_kilograms(25.0), 22679.6185, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_kilograms(7.89), 7157.6875986, 0.01
+  end
+
+  test "Convert known US Tons to Tonnes" do
+    assert_in_delta PutridParrot.Units.USTons.to_tonnes(6.7), 6.078137758, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_tonnes(36.6), 33.202961484, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_tonnes(19.99), 18.1346229526, 0.01
+  end
+
+  test "Convert known US Tons to Ounces" do
+    assert_in_delta PutridParrot.Units.USTons.to_ounces(12.0), 384_000.0, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_ounces(15.0), 480_000.0, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_ounces(8.1), 259_200.0, 0.01
+  end
+
+  test "Convert known US Tons to Pounds" do
+    assert_in_delta PutridParrot.Units.USTons.to_pounds(6.7), 13400.0, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_pounds(36.6), 73200.0, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_pounds(71.3), 142_600.0, 0.01
+  end
+
+  test "Convert known US Tons to Stones" do
+    assert_in_delta PutridParrot.Units.USTons.to_stones(8.1), 1157.142857143, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_stones(0.7), 100.0, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_stones(19.99), 2855.714285714, 0.01
+  end
+
+  test "Convert known US Tons to Carats" do
+    assert_in_delta PutridParrot.Units.USTons.to_carats(0.15), 680_388.555, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_carats(0.1999), 906_731.14763, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_carats(0.0508), 230_424.92396, 0.01
+  end
+
+  test "Convert known US Tons to Imperial Tons" do
+    assert_in_delta PutridParrot.Units.USTons.to_imperialtons(6.7), 5.982142857143, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_imperialtons(812.5), 725.4464285714, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_imperialtons(55.55), 49.59821428571, 0.01
+  end
+
+  test "Convert known US Tons to Atomic Mass Units" do
+    assert_in_delta PutridParrot.Units.USTons.to_atomicmassunits(1.1e-24), 600_951.3613245, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_atomicmassunits(4.5e-25), 245_843.7387237, 0.01
+    assert_in_delta PutridParrot.Units.USTons.to_atomicmassunits(2.5e-25), 136_579.8548465, 0.01
   end
 end
