@@ -13,6 +13,7 @@ jobs:
   publish:
 
     runs-on: ubuntu-24.04
+    environment: hex # Must match the environment in the workload identity on hex.pm
 
     steps:
     - uses: actions/checkout@v7
